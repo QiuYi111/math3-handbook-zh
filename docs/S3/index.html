@@ -1,0 +1,1780 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S3 · 乘法和除法</title><style>body{font:18px/1.85 "PingFang SC","Microsoft YaHei",sans-serif;color:#203745;background:#fffdf7;margin:auto;max-width:39em;padding:0 5vw 5em;overflow-wrap:anywhere}
+a{color:#006c69;text-decoration:underline;text-underline-offset:.2em}h1,h2,h3{line-height:1.4;break-after:avoid}h1{font-size:1.85em;margin:1.8em 0 .7em}h2{font-size:1.45em;margin:2em 0 .7em}h3{font-size:1.14em;color:#126563;margin-top:1.65em}p{margin:.65em 0}figure{margin:1.35em 0;text-align:center;break-inside:avoid}img{max-width:100%;height:auto;background:white}figcaption,small{font-size:.88em;color:#526670}strong,.label{color:#006963;font-weight:600}.label{break-after:avoid}.box{border-left:3px solid #78b7a9;padding:.35em 1em;margin:1.1em 0;background:#f0f6f2;break-inside:avoid}.pitfall,.hint{background:#fff4df;border-color:#dc8736}.solution,.answer,.exercise{background:transparent;border:0;border-top:1px solid #cadbd6;padding:.5em 0 0}.box p:last-child{margin-bottom:.2em}ol,ul{padding-left:1.6em}table{width:100%;border-collapse:collapse;font-size:.9em}td,th{padding:.35em;border-bottom:1px solid #b2c6c1;text-align:left}tr{break-inside:avoid}nav ol{list-style:none;padding:0}nav li{padding:.35em 0;border-bottom:1px solid #bfd3cf}nav a{text-decoration:none;display:block}.cover{padding:2.5em 0 1em}.cover h1{font-size:2.1em;margin:.6em 0}.tag{letter-spacing:.14em;font-weight:bold;color:#946027}.bar{position:sticky;top:0;background:#fffdf7;padding:.65em 0;border-bottom:1px solid #cbd4ce;font-size:.88em;display:flex;justify-content:space-between}.bar a{text-decoration:none}section,div,figure,h1,h2{scroll-margin-top:4em}.art{width:100%;max-width:22em;display:block;margin:1.8em auto} 
+@media print{body{font-size:11.5pt;line-height:1.65;background:white;padding:0}.bar{display:none}section,nav{break-before:page}h1{margin-top:.25em}h2{margin-top:1em}figure{margin:.8em auto}figure img{max-height:90mm;object-fit:contain}.box{margin:.7em 0}a{text-decoration:none}nav li{padding:.15em 0}.cover{padding-top:1.5em}.art{max-width:19em}@page{size:170mm 240mm;margin:17mm 16mm 19mm;@bottom-center{content:counter(page);font:10pt Arial;color:#506876}}}
+</style><body><div class="bar"><a href="../">全部书目</a><a href="#toc">S3 · 目录</a><a href="S3.epub">EPUB</a><a href="S3.pdf">PDF</a></div><div class="cover"><div class="tag">数学手册 3.0　／　S3</div><h1>乘法和除法</h1><img class="art" src="fig/cover.svg" alt="十行十列，共一百个点" /><small>原著 © 2026 Duc-Tam Nguyen · <a href="https://github.com/tamnd/math3-handbook/tree/71da642a2c97b36b0f2e2cb32bba8946bb9c0d1e">Math 3.0</a><br />简体中文译本 · AI 辅助翻译与排版 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a><br />原图中的 Lan、Ben、Kim 分别是兰兰、本和小金。</small></div><nav id="toc"><h1>目录</h1><ol><li><a href="#c0">读前准备</a></li><li><a href="#c1">第 1 章　每组一样多</a></li><li><a href="#c2">第 2 章　阵列</a></li><li><a href="#c3">第 3 章　2、5和10的乘法表</a></li><li><a href="#c4">第 4 章　为什么 3 × 7 和 7 × 3 一样？</a></li><li><a href="#c5">第 5 章　3、4、6、7、8和9的乘法表</a></li><li><a href="#c6">第 6 章　平均分与除法</a></li><li><a href="#c7">第 7 章　分完还剩多少？认识余数</a></li><li><a href="#c8">第 8 章　用一个大数乘一个小数</a></li><li><a href="#c9">第 9 章　数方格：面积</a></li><li><a href="#c10">第 10 章　条形图</a></li><li><a href="#c11">第 11 章　两步应用题</a></li><li><a href="#c99">综合自测</a></li><li><a href="#c100">参考文献</a></li></ol></nav><section id="c0"><h1 id="sec-s3-how-to-use">这本书怎么用</h1><p>这本书讲一种新的快速计数方法。当你有几个相等的组时，不用一个一个地数，你可以用乘法。当你公平地分东西时，你可以用除法。一开始请和一位大人一起读。大人读出声，你看图片。以后你可以自己多读一些。</p>
+<h3>为什么要读它</h3>
+<p>乘法是把相等的组加起来的快速方法。你会学着用规律认识乘法表。你会公平地分东西，还会找出剩下多少。你也会用加、减、乘、除四种运算来解故事题。</p>
+<p>读完这本书，你会认识到10 × 10的乘法表。你会做有余数的除法。画成条形图，你还能解两步应用题题。</p>
+<h3>再认识兰兰、本和小金</h3>
+<p>你在前两本书里已经认识了兰兰、本和小金。<a href="#fig-s3-friends">图1</a>画的就是他们。在这本书里，他们把蛋糕放在盘子上，把种子种成一行行，分贴纸，还用卡片和骰子做游戏。</p>
+<figure id="fig-s3-friends"><img src="fig/s3-meet-friends.svg" alt="图1" /><figcaption>图1　兰兰、本和小金。</figcaption></figure><p>三个朋友不总是能得到正确答案。他们中有人出错时，你去找一找。说出哪里错了，再说说怎么改正。</p>
+<h3>手边要准备的东西</h3>
+<p>用真的东西，不要只看图片。<a href="#fig-s3-things">图2</a>画出了有帮助的东西。</p>
+<figure id="fig-s3-things"><img src="fig/s3-things-to-have.svg" alt="图2" /><figcaption>图2　读这本书时，手边要准备的东西。</figcaption></figure><ul>
+<li>计数物：纽扣、豆子或小石子，大约50个。</li>
+<li>一些纸盘或纸杯，这样你可以做出相等的组。</li>
+<li>方格纸和一支铅笔。在方格纸上，你可以画一行行和一列列。</li>
+<li>一颗骰子，和一套写着1到10的卡片。</li>
+<li>一些硬币。写着1、2、5和10的纸硬币也可以。</li>
+<li>一把有厘米刻度的尺子。</li>
+</ul>
+<h3>一章是怎样展开的</h3>
+<p>每一章的部分，都和前面几本书里的一样。</p>
+<ol>
+<li>一个问题，和一幅大图。这一章会给出答案。</li>
+<li>目标。这个列表告诉你将学到什么。</li>
+<li>开始之前。这一部分告诉你先得知道什么。</li>
+<li>给陪你读书的大人的说明。</li>
+<li>各小节。每一小节教一件新东西。小节结束时，做一做名叫“自己检查”的题目。答案在这一章的末尾。</li>
+<li>名叫“陷阱”的框。陷阱是很多孩子会犯的错误。知道了它，你就能留意它。</li>
+<li>名叫“为什么是对的”的框。它们用图画说明，为什么某种做法能得到正确的答案。</li>
+<li>一个游戏。和朋友或家人一起玩。</li>
+<li>一个名叫“你知道吗？”的框。它告诉你很久以前或其他国家的数学。</li>
+<li>总结。它列出你学到的东西。</li>
+<li>练习。一颗星★表示容易的练习，两颗星★★表示难一些的练习。三颗星★★★表示一个长任务、一个谜题或一个游戏。书后有每道练习的解答或提示。</li>
+<li>说一说。这些是你可以和家人或朋友聊一聊的事情。</li>
+</ol>
+<p>开始之前，先做一做本书这一部分里名叫“你准备好了吗？”的测试。书末还有第二个测试，<a href="#sec-s3-milestone-check">阶段检查</a>。它让你看看读完这本书后你能做什么。</p>
+<p>不要着急。一天学一小节就够了。把乘法表读出声来，每天读几张。如果某一部分比较难，第二天再回头做，并用上你的计数物。</p>
+<h2 id="sec-s3-for-parents">给家长和老师的说明</h2><p>这本书适合读完本系列第二本书的小学二年级或三年级孩子。孩子能加减1000以内的数，能两个两个、五个五个、十个十个地数，还能把一个简单的故事画成条形图。一开始你读出声，孩子看图片并回答。后来，许多孩子会自己读这本书的一些部分。</p>
+<h3>这本书教什么</h3>
+<p>这本书分三部分。第1到第5章建立乘法。第1章从相等的组开始，第2章把组排成一行行和一列列，也就是一个阵列。第3章和第5章学习乘法表，每张表都有它自己的规律，第4章用阵列说明为什么3 × 7和7 × 3是一样的。有了这条规律，要记的算式大约少了一半。</p>
+<p>第6章和第7章建立除法。第6章说明除法的两种意思：平均分成给定数量的相等组，以及按给定的大小来分组。两者都是乘法的逆运算。第7章处理剩下的部分。</p>
+<p>第8章到第11章运用这些新运算。第8章把大数拆成十位和个位，用100以内的数乘9以内的数。第9章数方格来求面积。第10章画条形图。第11章用第二本书里的条形模型，解两步应用题题。</p>
+<p>在书的末尾，孩子知道了10 × 10的乘法表，会做有余数的除法，还能用条形模型解两步应用题题。</p>
+<h3>怎样一起读</h3>
+<ul>
+<li>一次读一小节。每天短时间读一段，比每周长时间读一次更有用。</li>
+<li>每一个新想法都要用计数物和盘子。一个孩子如果摆出4个盘子、每盘3个蛋糕，他就懂了4 × 3是什么意思。</li>
+<li>每天练一点乘法表，读出声来，也玩游戏。孩子理解了、经常说出口的乘法表，才记得牢。</li>
+<li>多问“你怎么知道的？”，少问“这对吗？”</li>
+<li>让孩子找出兰兰、本和小金的错误。他们犯的错误，是这个年龄的孩子常犯的错误。</li>
+<li>游戏要多玩几次。每一轮都会给出新的数来练习。</li>
+</ul>
+<p>每一章开头都有一段给你的说明，标题是“给家长的话”。它说明这一章的目标、常见的错误，以及怎样帮助。每一章末尾的说明给出这些想法出自哪里。</p>
+<h3>三个常见的困难</h3>
+<p>这本书特别针对三个困难。它们很常见，并不说明孩子差。</p>
+<h3>没有规律的乘法表</h3>
+<p>把乘法表当成100个单独的事实来学的孩子，会觉得难，也会忘。可是乘法表里充满了规律。5的乘法表末尾是5和0。4的乘法表里每个数都是2的乘法表里相应数的两倍。还有，9 × 6比10 × 6少了一个6。日本和中国的孩子用唱的方式学乘法表，边唱边读出声来。这本书把规律和歌诀放在一起，这样，忘了某个事实的孩子，能从一个他知道的事实里把它找出来。</p>
+<h3>除法的两种意思</h3>
+<p>“12个蛋糕，3个盘子：每盘几个？”和“12个蛋糕，每盘3个：几个盘子？”都是12 ÷ 3。第一种是平均分成3组。第二种是每3个分一组。孩子常常只知道第一种意思<a href="#ref-vandewalle2019">〔1〕</a>。第6章用同样的计数物说明这两种意思。</p>
+<h3>余数怎么办</h3>
+<p>在“23个孩子，每辆车坐5个：要几辆车？”里，答案是5辆车，不是4辆，因为最后的3个孩子也需要一辆车。在“23个蛋糕，每盒装5个：能装满几盒？”里，答案是4。除法是一样的，由故事来决定。第7章请孩子在除完之后把问题再读一遍。</p>
+<h3>答案</h3>
+<p>本书这一部分里“你准备好了吗？”的测试，其答案在它的末尾。每个答案都给出第二本书里孩子可以再练的小节。“自己检查”的答案在每一章的末尾。练习的解答在书的后面。</p>
+<h2 id="sec-s3-are-you-ready">你准备好了吗？</h2><p>这本书从第二本书结束的地方接着往下讲。在开始之前，先做一做这 13 道题。把答案写在纸上。然后看看这一页末尾的答案。</p>
+<p>如果你几乎全做对了，就说明你准备好了。如果有些题做错了，每道题的答案都会告诉你去前面的书里该练习哪里。回到那一部分学几天，然后再试着做一做这道题。第 1、11 和 12 题要用到 <a href="#fig-s3-ready">图3</a> 中的图片。</p>
+<figure id="fig-s3-ready"><img src="fig/s3-ready-pictures.svg" alt="图3" /><figcaption>图3　第 1、11 和 12 题用的图片。</figcaption></figure><h3>题目</h3>
+<ol>
+<li><a href="#fig-s3-ready">图3</a> 中 (a) 的积木表示什么数？</li>
+<li>507 中的 0 表示多少？507 里有多少个十？</li>
+<li>两个两个地数：14、16、18，以及接下来的两个数。</li>
+<li>五个五个地数：35、40、45，以及接下来的两个数。</li>
+<li>十个十个地数：270、280、290，以及接下来的两个数。</li>
+<li>算出 5 + 5 + 5 + 5。然后再算出 10 + 10 + 10。</li>
+<li>7 的 2 倍是多少？然后算 15 的 2 倍。</li>
+<li>心算 36 + 28。</li>
+<li>用竖式算出 245 + 178。</li>
+<li>用竖式算出 402 − 165。</li>
+<li><a href="#fig-s3-ready">图3</a> 中 (b) 的钟表显示几点？</li>
+<li><a href="#fig-s3-ready">图3</a> 中 (c) 有多少钱？</li>
+<li>本有 48 张贴纸。他给小金 19 张贴纸。本现在有多少张贴纸？先画一个长条图。</li>
+</ol>
+<h3>答案</h3>
+<ol>
+<li>346。有 3 个百、4 个十和 6 个一。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-three-places">S2《百位》</a>。</li>
+<li>0 表示什么也没有：它让十位空着。507 的十位上是 0 个十。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-zero-keeps-a-place">S2《零能占住一个数位》</a>。</li>
+<li>20 和 22。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-skip-count">S1《跳着数》</a>。</li>
+<li>50 和 55。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-skip-count">S1《跳着数》</a>。</li>
+<li>300 和 310。290 之后，再加十就是 300。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-steps-of-ten-hundred">S2《十个十个地数，一百一百地数》</a>。</li>
+<li>5 + 5 + 5 + 5 = 20 和 10 + 10 + 10 = 30。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-skip-count">S1《跳着数》</a>。</li>
+<li>7 + 7 = 14 和 15 + 15 = 30。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-zero-and-doubles">S1《加零和两个相同的数相加》</a>。</li>
+<li>64。先加 30 得到 66，再减去 2。或者先凑满十：36 + 4 = 40，以及 40 + 24 = 64。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-nearby-ten">S2《用附近的整十》</a>。</li>
+<li>423。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-carry-a-hundred">S2《进一个百》</a>。</li>
+<li>237。这里没有十可以拆，所以先拆一个百。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-zeros-on-top">S2《最上面是 0》</a>。</li>
+<li>4:35，也就是 4 点 35 分。分针指向 7。五个五个地数到 7：5、10、15、20、25、30、35。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-minutes-and-hours">S2《分钟和小时》</a>。</li>
+<li>28。从最大的硬币开始数：10、20、25、27、28。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-count-money">S2《数钱》</a>。</li>
+<li>48 − 19 = 29 张贴纸。表示 48 的长条是整体，19 是一部分，另一部分不知道。要练习，请看 <a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-find-a-part">S2《找出缺少的一部分》</a>。</li>
+</ol>
+</section><section id="c1"><h1 id="part-1-index">第 1 章　每组一样多</h1><p>今天是本的生日。妈妈在聚会上把蛋糕放在盘子上。有4块盘子，每块盘子上有3块蛋糕，如<a href="#fig-eqg-opening">图 1.1</a>。一共有多少块蛋糕？兰兰一个一个地数：1、2、3，一直数到12。小金说：“我可以数得更快。每块盘子上有3块。所以我数3、6、9、12。”</p>
+<figure id="fig-eqg-opening"><img src="fig/s3-eqg-opening.svg" alt="图 1.1" /><figcaption>图 1.1　本的生日：4块盘子，每块盘子上有3块蛋糕。</figcaption></figure><p>小金没有一块一块地数蛋糕。她数的是盘子，每次数3块蛋糕。在这一章里，你将学会看出大小相同的组，并用一个新符号把它们简短地写出来：乘号。</p>
+<h3>目标</h3>
+<p>在这一章里，你将学会：</p>
+<ul>
+<li>分辨等组和不相等的组；</li>
+<li>把等组写成加法和乘法，例如4 × 3；</li>
+<li>通过一步步数来求出积；</li>
+<li>知道1组和0组的情况；</li>
+<li>在你周围的世界里找出等组。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你会按2、5和10来数（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-skip-count">S1《跳着数》</a>）。你会把同一个数加很多次，例如5 + 5 + 5（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-zero-and-doubles">S1《加零和两个相同的数相加》</a>）。你会心算两个数相加（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-fill-the-ten">S2《凑满下一个十》</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>乘法从这里开始，它是一种简短的说法，用来表达“这么多的等组”。孩子必须看到两个数有不同的作用：组数，以及每组的个数。本书把4组3写成4 × 3，和新加坡一样。有些国家，例如日本和越南，先写每组的个数：在那里，3取4次写成3 × 4。第四章会说明，两种顺序都得到相同的答案。常见的错误有三种。孩子把两个数相加（4 × 3 = 7）。孩子对不相等的组用了乘法。孩子数着数着忘了已经数了几组。怎样帮助：用实物摆出等组（盘子上的勺子、成双的袜子），并问“有几组？每组有几个？一共有多少个？”</p>
+</div><h2 id="sec-same-size-groups">1.1　大小相同的组</h2><p>看 <a href="#fig-eqg-equal">图 1.2</a> 中的盘子。在 (a) 中，每个盘子里有 3 块蛋糕。这些组的大小相同。每组的数量都一样，我们就说它们是<strong>等组</strong>。在 (b) 中，一个盘子里有 2 块蛋糕，一个有 4 块，还有一个有 3 块。这些组不相等。</p>
+<figure id="fig-eqg-equal"><img src="fig/s3-eqg-equal.svg" alt="图 1.2" /><figcaption>图 1.2　(a) 三个等组，每组 3 个。(b) 三个不相等的组：2、4 和 3。</figcaption></figure><p>对于等组，你只需要知道两个数。有多少组？每组里有多少个？在 (a) 中，有 3 组，每组有 3 个。</p>
+<div class="box proposition" id="prop-eqg-add-groups"><div class="label">命题 1.1　把同一个数再加一次</div><p>要知道等组里一共有多少东西，就把每组里的个数相加，每有一组就加一次。</p>
+</div><div class="box proof"><div class="label">为什么这样做</div><p>所有东西都在这些组里，而且每组里的东西一样多。所以整体就是这些组的和，和里的每一部分都是同一个数。3 组 3 个得到 3 + 3 + 3 = 9。</p>
+</div><div class="box example" id="ex-eqg-socks"><div class="label">例 1.1　一双双袜子</div><p>兰兰有 5 双袜子。一双就是一组 2 只。所以有 5 个等组，每组 2 只。她这样加：2 + 2 + 2 + 2 + 2 = 10。兰兰有 10 只袜子。</p>
+</div><div class="box pitfall" id="pit-eqg-not-equal"><div class="label">易错点 1.1　检查各组是否相等</div><p>本看到 <a href="#fig-eqg-equal">图 1.2</a> (b) 中的盘子。他说：“3 个盘子，第一个盘子里有 2 块。所以是 2 + 2 + 2 = 6 块蛋糕。”可是这些盘子里的蛋糕并不一样多。数一数：2 + 4 + 3 = 9。只有当每一组的大小都相同时，才可以把同一个数再加一次。</p>
+</div><div class="box check" id="chk-eqg-equal"><div class="label">自测 1.1　<a href="#answer-chk-eqg-equal">自测答案</a></div><ol>
+<li>4 个袋子，每个袋子里有 5 个苹果，它们是等组吗？</li>
+<li>三个盒子里分别有 6 支、6 支和 5 支铅笔。它们是等组吗？</li>
+<li>3 只小狗一共有多少条腿？每只小狗有 4 条腿。</li>
+</ol>
+</div><h2 id="sec-times-sign">1.2　乘号</h2><p>小金把本聚会上的蛋糕写成加法：3 + 3 + 3 + 3 = 12。这样写太长了。如果有 10 个盘子，就更长了。有一种简短的写法：4 × 3 = 12。读作：“4 乘 3 等于 12。”符号 × 是乘号。<a href="#fig-eqg-times">图 1.3</a> 展示了两种写法。</p>
+<figure id="fig-eqg-times"><img src="fig/s3-eqg-times.svg" alt="图 1.3" /><figcaption>图 1.3　4 组 3 个：加法 3 + 3 + 3 + 3 和乘法 4 × 3 说的是同一件事。</figcaption></figure><p>把等组合在一起，并用乘号写出来，就是<strong>乘法</strong>。在这本书里，第一个数表示有几组。第二个数表示每组里有多少个。所以 4 × 3 表示 4 组 3 个。</p>
+<div class="box proposition" id="prop-eqg-times-meaning"><div class="label">命题 1.2　乘就是几组</div><p>4 × 3 表示 4 组 3 个。它和把 3 加四次是一样的：4 × 3 = 3 + 3 + 3 + 3。</p>
+</div><div class="box proof"><div class="label">为什么这样做</div><p>这就是乘号的意思。每有一组，和里就多一个 3。有 4 组时，3 在和里出现了 4 次。对任何数都是一样的：6 组 2 个就是 6 × 2 = 2 + 2 + 2 + 2 + 2 + 2。</p>
+</div><div class="box example" id="ex-eqg-write"><div class="label">例 1.2　两种写法都写一写</div><p>有 5 个花瓶，每个花瓶里有 2 朵花。那就是 5 组 2 个。写成加法：2 + 2 + 2 + 2 + 2 = 10。写成乘法：5 × 2 = 10。读作：“5 乘 2 等于 10。”</p>
+</div><div class="box pitfall" id="pit-eqg-not-plus"><div class="label">易错点 1.2　乘不是加</div><p>本读到 4 × 3，写出 7。他把 4 和 3 加了起来。但是 4 × 3 是 4 组 3 个，不是 4 再加 3。画一画：4 个盘子，每个盘子里有 3 块蛋糕，一共是 12 块蛋糕。乘号和加号看起来很像，所以要仔细看这个符号。</p>
+</div><div class="box check" id="chk-eqg-times"><div class="label">自测 1.2　<a href="#answer-chk-eqg-times">自测答案</a></div><ol>
+<li>用乘号写出 6 + 6 + 6。</li>
+<li>把 3 × 5 写成加法。它等于多少？</li>
+<li>2 × 7 是什么意思？用文字说一说。</li>
+</ol>
+</div><h2 id="sec-count-the-groups">1.3　按步数数</h2><p>六个孩子每人举起一只手。每只手有 5 根手指。一共举起了多少根手指？就是 6 × 5。你不需要一步一步地加 5 + 5 + 5 + 5 + 5 + 5。五个五个地数，每组走一步：5、10、15、20、25、30。<a href="#fig-eqg-skip">图 1.4</a> 在数轴上展示了这些组和这些步子。</p>
+<figure id="fig-eqg-skip"><img src="fig/s3-eqg-skip.svg" alt="图 1.4" /><figcaption>图 1.4　(a) 6 组 5 个。(b) 同样的数法，在数轴上就是 6 次跳 5：5、10、15、20、25、30。</figcaption></figure><p>所以 6 × 5 = 30。乘法的结果叫做<strong>积</strong>。6 和 5 的积是 30。</p>
+<div class="box proposition" id="prop-eqg-step-count"><div class="label">命题 1.3　按步数数</div><p>要算出 6 × 5，五个五个地数，走 6 步。停下来的那个数就是积。同样地，要算出 4 × 2，两个两个地数，走 4 步：2、4、6、8。</p>
+</div><div class="box proof"><div class="label">为什么这样做</div><p>每一步都给数数加上一组。走完第一步，你数了 1 组；走完第二步，数了 2 组；依此类推。走了 6 次 5，你就数完了全部 6 组 5 个。在数轴上，每一组就是一次同样长度的跳。</p>
+</div><div class="box example" id="ex-eqg-tens"><div class="label">例 1.3　装十颗的袋子</div><p>小金有 7 袋弹珠，每袋有 10 颗。十个十个地数，数 7 步：10、20、30、40、50、60、70。所以 7 × 10 = 70。积是 70。</p>
+</div><div class="box pitfall" id="pit-eqg-lose-count"><div class="label">易错点 1.3　记住数了几步</div><p>兰兰五个五个地数 6 × 5：5、10、15、20、25、30、35。她说 35。可是那是 7 步，不是 6 步。按步数数的时候，每走一步就伸出一根手指。当手指表示的个数等于组的数量时，就停下来。</p>
+</div><div class="box check" id="chk-eqg-count"><div class="label">自测 1.3　<a href="#answer-chk-eqg-count">自测答案</a></div><ol>
+<li>两个两个地数，算出 5 × 2。</li>
+<li>五个五个地数，算出 4 × 5。</li>
+<li>3 和 10 的积是多少？</li>
+</ol>
+</div><h2 id="sec-one-and-zero">1.4　一组和零组</h2><p>如果只有一块盘子呢？在<a href="#fig-eqg-one-zero">图 1.5</a>(a)中，1块盘子上有5块蛋糕。那就是1 × 5。所有蛋糕都在一块盘子上，所以有5块蛋糕：1 × 5 = 5。在(b)中，5块盘子上各有1块蛋糕。那就是5 × 1 = 5。在(c)中，孩子们把蛋糕都吃光了。3块盘子都是空的：3 × 0 = 0。</p>
+<figure id="fig-eqg-one-zero"><img src="fig/s3-eqg-one-zero.svg" alt="图 1.5" /><figcaption>图 1.5　(a) 1组5。(b) 5组1。(c) 3组0：三块空盘子。</figcaption></figure><div class="box proposition" id="prop-eqg-one-zero"><div class="label">命题 1.4　乘1和乘0</div><p>1组某个数，就是那个数：1 × 5 = 5。每组有1个，就得到组数：5 × 1 = 5。每组的个数是0，就得到0：3 × 0 = 0。一组也没有，也得到0：0 × 4 = 0。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>1组5就是那一组里的5个东西，没有别的。5组1就是每组1个东西，所以数一数组数。空组里什么也没有，合起来也什么都没有。没有组时，没有什么可以数。</p>
+</div><div class="box example" id="ex-eqg-empty"><div class="label">例 1.4　空盒子</div><p>本有4个盒子装玩具小汽车，但所有小汽车都在地板上。盒子里有几辆小汽车？那是4 × 0 = 0。盒子里有0辆小汽车。</p>
+</div><div class="box pitfall" id="pit-eqg-times-zero"><div class="label">易错点 1.4　零组不是那个数</div><p>小金写了3 × 0 = 3。她想到的是3块盘子。但问题问的是有多少块蛋糕，不是有多少块盘子。每块盘子上有0块蛋糕，而0 + 0 + 0 = 0。所以3 × 0 = 0。</p>
+</div><h3>游戏：盘子和蛋糕</h3>
+<p>这是一个两人游戏。你需要两枚骰子、一些纸盘子和大约40个计数圆片。掷第一枚骰子：它告诉你摆出几块盘子。掷第二枚骰子：它告诉你每块盘子上放几块蛋糕。把计数圆片放在盘子上。然后说出乘法和积。在<a href="#fig-eqg-game">图 1.6</a>中，骰子显示5和2。那就是5块盘子，每块放2块蛋糕，而5 × 2 = 10。每位玩家玩一轮，积较大的人得1分。先得到5分的人获胜。</p>
+<figure id="fig-eqg-game"><img src="fig/s3-eqg-game.svg" alt="图 1.6" /><figcaption>图 1.6　游戏“盘子和蛋糕”：骰子显示5和2，所以摆出5块盘子，每块盘子上放2块蛋糕。</figcaption></figure><div class="box check" id="chk-eqg-one-zero"><div class="label">自测 1.4　<a href="#answer-chk-eqg-one-zero">自测答案</a></div><ol>
+<li>求1 × 8和8 × 1。</li>
+<li>求6 × 0。</li>
+<li>本有0个袋子，每个袋子能装5个苹果。他一共有多少个苹果？</li>
+</ol>
+</div><h2 id="sec-groups-around-us">1.5　我们身边的组</h2><p>许多东西都是等组出现的。鞋子成双出现，一双就是1组2。鸡蛋每盒装6个。酸奶每包4盒。<a href="#fig-eqg-around">图 1.7</a>展示了两种。</p>
+<figure id="fig-eqg-around"><img src="fig/s3-eqg-around.svg" alt="图 1.7" /><figcaption>图 1.7　(a) 3盒鸡蛋，每盒6个。(b) 3包酸奶，每包4盒。</figcaption></figure><p>要把一个生活情境写成乘法，先问两个问题。有几组？每组有几个？然后先写组数，再写每组有几个。</p>
+<div class="box proposition" id="prop-eqg-story"><div class="label">命题 1.5　先写组数，再写每组的个数</div><p>在等组的情境中，东西的总数是组数乘以每组的个数。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>这就是<a href="#prop-eqg-times-meaning">命题 1.2</a>中乘号的含义。东西的总数就是把各组放在一起，组数告诉你把一组的个数加了几次。</p>
+</div><div class="box example" id="ex-eqg-eggs"><div class="label">例 1.5　一盒盒鸡蛋</div><p>看<a href="#fig-eqg-around">图 1.7</a>(a)。有3盒，每盒有6个鸡蛋。那是3组6，或3 × 6。按6来数：6、12、18。所以有18个鸡蛋。在(b)中，有3包酸奶，每包4盒：3 × 4 = 12盒酸奶。</p>
+</div><div class="box pitfall" id="pit-eqg-first-number"><div class="label">易错点 1.5　情境中的第一个数</div><p>情境说：“每盒有6个鸡蛋。小金买了3盒。”本写了6 × 3，因为6在情境中最先出现。但这里有3组6，所以在本节中你写3 × 6。不管词语的顺序如何，都要先找出组数。（在第四章你会看到，两种写法都得到18，但含义是3组6。）</p>
+</div><div class="box check" id="chk-eqg-around"><div class="label">自测 1.5　<a href="#answer-chk-eqg-around">自测答案</a></div><ol>
+<li>一辆自行车有2个车轮。把4辆自行车的车轮写成乘法，并求出积。</li>
+<li>一只蜘蛛有8条腿。2只蜘蛛有多少条腿？</li>
+<li>为5 × 10写一个情境。</li>
+</ol>
+</div><h2 id="part-1-summary">本章小结</h2><ul>
+<li>在这一章的开头，小金三个三个地数 4 个盘子里的蛋糕，每个盘子里有 3 个蛋糕：3、6、9、12。她没有一个一个地数。</li>
+<li>相等的组里，东西的个数相同。要求一共有多少个，就有一组，就把一组里的个数加一次（<a href="#prop-eqg-add-groups">命题 1.1</a>）。</li>
+<li>4 × 3 表示 4 组 3 个，和 3 + 3 + 3 + 3 相同（<a href="#prop-eqg-times-meaning">命题 1.2</a>）。乘号不是加号。</li>
+<li>要求积，就一步一步地数：每一组走一步（<a href="#prop-eqg-step-count">命题 1.3</a>）。</li>
+<li>一个数的一组就是这个数本身，而 0 组得到 0（<a href="#prop-eqg-one-zero">命题 1.4</a>）。</li>
+<li>在应用题里，先找出有多少组、每组有多少个，再把组的个数写在前面（<a href="#prop-eqg-story">命题 1.5</a>）。</li>
+</ul>
+<h2 id="part-1-exercises">练习</h2><div class="box exercise" id="exr-eqg-pictures"><div class="label">练习 1.1　<a href="#solution-exr-eqg-pictures">解答</a></div><p>看图 <a href="#fig-eqg-practice">图 1.8</a> 中的每幅图。每组数量相等吗？如果相等，写出一道乘法算式，并求出积。如果不相等，求出一共有多少个。</p>
+</div><figure id="fig-eqg-practice"><img src="fig/s3-eqg-practice.svg" alt="图 1.8" /><figcaption>图 1.8　四幅分组图：(a)、(b)、(c)和(d)。</figcaption></figure><div class="box exercise" id="exr-eqg-add-to-times"><div class="label">练习 1.2　<a href="#solution-exr-eqg-add-to-times">解答</a></div><p>用乘号写出来。(a) 2 + 2 + 2 (b) 10 + 10 + 10 + 10 (c) 5 + 5 + 5 + 5 + 5 + 5</p>
+</div><div class="box exercise" id="exr-eqg-times-to-add"><div class="label">练习 1.3　<a href="#solution-exr-eqg-times-to-add">解答</a></div><p>写成加法算式，并求出积。(a) 3 × 2 (b) 2 × 5 (c) 4 × 10</p>
+</div><div class="box exercise" id="exr-eqg-twos"><div class="label">练习 1.4　<a href="#solution-exr-eqg-twos">解答</a></div><p>两个两个地数，求出 6 × 2 和 9 × 2。</p>
+</div><div class="box exercise" id="exr-eqg-fives"><div class="label">练习 1.5　<a href="#solution-exr-eqg-fives">解答</a></div><p>五个五个地数，求出 3 × 5 和 7 × 5。</p>
+</div><div class="box exercise" id="exr-eqg-zero-one"><div class="label">练习 1.6　<a href="#solution-exr-eqg-zero-one">解答</a></div><p>求出 1 × 9、9 × 1、9 × 0 和 0 × 9。</p>
+</div><div class="box exercise" id="exr-eqg-hands"><div class="label">练习 1.7　<a href="#solution-exr-eqg-hands">解答</a></div><p>八个小朋友每人举起两只手。一共举起多少只手？一共举起多少根手指？</p>
+</div><div class="box exercise" id="exr-eqg-wheels"><div class="label">练习 1.8　<a href="#solution-exr-eqg-wheels">解答</a></div><p>一辆汽车有 4 个轮子。5 辆汽车有多少个轮子？四个四个地数。</p>
+</div><div class="box exercise" id="exr-eqg-plates"><div class="label">练习 1.9　<a href="#solution-exr-eqg-plates">解答</a></div><p>小金把 15 块蛋糕放在盘子上，每个盘子放 5 块蛋糕。她需要多少个盘子？用计数圆片，或者五个五个地数。</p>
+</div><div class="box exercise" id="exr-eqg-coins"><div class="label">练习 1.10　<a href="#solution-exr-eqg-coins">解答</a></div><p>本有 6 枚 10 元的硬币。他有多少钱？</p>
+</div><div class="box exercise" id="exr-eqg-bigger"><div class="label">练习 1.11　<a href="#solution-exr-eqg-bigger">解答</a></div><p>4 × 5 和 5 × 3 哪个多？多多少？</p>
+</div><div class="box exercise" id="exr-eqg-make-12"><div class="label">练习 1.12　<a href="#solution-exr-eqg-make-12">解答</a></div><p>把 12 个计数圆片分成数量相等的几组，用尽可能多的方法分。每种分法各写一个乘法算式。</p>
+</div><div class="box exercise" id="exr-eqg-boxes-and-more"><div class="label">练习 1.13　<a href="#solution-exr-eqg-boxes-and-more">解答</a></div><p>一个盒子装 6 个鸡蛋。兰兰有 2 盒装满的鸡蛋，还有 4 个鸡蛋。她一共有多少个鸡蛋？</p>
+</div><div class="box exercise" id="exr-eqg-two-stories"><div class="label">练习 1.14　<a href="#solution-exr-eqg-two-stories">解答</a></div><p>为 4 × 3 写一个故事，再为 3 × 4 写一个故事。把这两个故事都画出来。它们东西的总数相同吗？</p>
+</div><div class="box exercise" id="exr-eqg-game-rolls"><div class="label">练习 1.15　<a href="#solution-exr-eqg-game-rolls">解答</a></div><p>在“盘子和蛋糕”这个游戏中，哪一次掷出的两个骰子得到的积最大？哪一次得到的积最小？</p>
+</div><h3>说一说</h3>
+<ul>
+<li>你在家里的什么地方看到过数量相等的几组？说出三个例子。</li>
+<li>为什么三个三个地数盘子上的蛋糕，比一个一个地数更快？</li>
+<li>4 × 3 和 4 + 3 相等吗？你能怎样用计数圆片表示出来？</li>
+</ul>
+<h2 id="part-1-solutions">答案与解法</h2><div class="box answer" id="answer-chk-eqg-equal"><div class="label"><a href="#chk-eqg-equal">自测 1.1</a> · 自测答案</div><ol>
+<li>对。每个袋子里有 5 个苹果。</li>
+<li>不对。两个盒子里各有 6 支铅笔，还有一个盒子里有 5 支。</li>
+<li>4 + 4 + 4 = 12 条腿。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-eqg-times"><div class="label"><a href="#chk-eqg-times">自测 1.2</a> · 自测答案</div><ol>
+<li>3 × 6.</li>
+<li>5 + 5 + 5 = 15.</li>
+<li>它表示 2 组 7 个，也就是 7 + 7 = 14。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-eqg-count"><div class="label"><a href="#chk-eqg-count">自测 1.3</a> · 自测答案</div><ol>
+<li>2、4、6、8、10。所以是 5 × 2 = 10。</li>
+<li>5、10、15、20。所以是 4 × 5 = 20。</li>
+<li>3 × 10 = 30.</li>
+</ol>
+</div><div class="box answer" id="answer-chk-eqg-one-zero"><div class="label"><a href="#chk-eqg-one-zero">自测 1.4</a> · 自测答案</div><ol>
+<li>1 × 8 = 8 和 8 × 1 = 8。</li>
+<li>6 × 0 = 0.</li>
+<li>0 × 5 = 0。他没有苹果。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-eqg-around"><div class="label"><a href="#chk-eqg-around">自测 1.5</a> · 自测答案</div><ol>
+<li>4 × 2 = 8 个车轮。</li>
+<li>2 × 8 = 16 条腿。</li>
+<li>例如：5 个袋子，每个袋子里有 10 颗弹珠。那就是 50 颗弹珠。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-eqg-pictures"><div class="label"><a href="#exr-eqg-pictures">练习 1.1</a> · 解答</div><p>(a) 相等：5 × 2 = 10。(b) 相等：3 × 4 = 12。(c) 不相等：各组分别有 4 个、3 个和 4 个，所以一共有 4 + 3 + 4 = 11 个。(d) 相等：4 × 5 = 20。</p>
+</div><div class="box solution" id="solution-exr-eqg-add-to-times"><div class="label"><a href="#exr-eqg-add-to-times">练习 1.2</a> · 解答</div><p>(a) 3 × 2 (b) 4 × 10 (c) 6 × 5</p>
+</div><div class="box solution" id="solution-exr-eqg-times-to-add"><div class="label"><a href="#exr-eqg-times-to-add">练习 1.3</a> · 解答</div><p>(a) 2 + 2 + 2 = 6 (b) 5 + 5 = 10 (c) 10 + 10 + 10 + 10 = 40</p>
+</div><div class="box solution" id="solution-exr-eqg-twos"><div class="label"><a href="#exr-eqg-twos">练习 1.4</a> · 解答</div><p>2、4、6、8、10、12：所以是 6 × 2 = 12。再走三步：14、16、18。所以是 9 × 2 = 18。</p>
+</div><div class="box solution" id="solution-exr-eqg-fives"><div class="label"><a href="#exr-eqg-fives">练习 1.5</a> · 解答</div><p>5、10、15：所以是 3 × 5 = 15。再走四步：20、25、30、35。所以是 7 × 5 = 35。</p>
+</div><div class="box solution" id="solution-exr-eqg-zero-one"><div class="label"><a href="#exr-eqg-zero-one">练习 1.6</a> · 解答</div><p>1 × 9 = 9、9 × 1 = 9、9 × 0 = 0 和 0 × 9 = 0。</p>
+</div><div class="box solution" id="solution-exr-eqg-hands"><div class="label"><a href="#exr-eqg-hands">练习 1.7</a> · 解答</div><p>每个孩子举起 2 只手：共有 8 × 2 = 16 只手。每个孩子举起 10 根手指：共有 8 × 10 = 80 根手指。</p>
+</div><div class="box solution" id="solution-exr-eqg-wheels"><div class="label"><a href="#exr-eqg-wheels">练习 1.8</a> · 解答</div><p>4、8、12、16、20。所以是 5 × 4 = 20 个车轮。</p>
+</div><div class="box solution" id="solution-exr-eqg-plates"><div class="label"><a href="#exr-eqg-plates">练习 1.9</a> · 解答</div><p>五个五个地数，一直数到 15：5、10、15。一共走了 3 步，所以她需要 3 个盘子。检查：3 × 5 = 15。</p>
+</div><div class="box solution" id="solution-exr-eqg-coins"><div class="label"><a href="#exr-eqg-coins">练习 1.10</a> · 解答</div><p>6 × 10 = 60.</p>
+</div><div class="box solution" id="solution-exr-eqg-bigger"><div class="label"><a href="#exr-eqg-bigger">练习 1.11</a> · 解答</div><p>4 × 5 = 20 和 5 × 3 = 15。所以 4 × 5 多，多 20 − 15 = 5。</p>
+</div><div class="box solution" id="solution-exr-eqg-make-12"><div class="label"><a href="#exr-eqg-make-12">练习 1.12</a> · 解答</div><p>1 × 12、2 × 6、3 × 4、4 × 3、6 × 2 和 12 × 1。一共有 6 种方法。</p>
+</div><div class="box solution" id="solution-exr-eqg-boxes-and-more"><div class="label"><a href="#exr-eqg-boxes-and-more">练习 1.13</a> · 解答</div><p>装满的盒子能装 2 × 6 = 12 个鸡蛋。再加上 4 个，她就有 12 + 4 = 16 个鸡蛋。</p>
+</div><div class="box solution" id="solution-exr-eqg-two-stories"><div class="label"><a href="#exr-eqg-two-stories">练习 1.14</a> · 解答</div><p>例如：4 个盘子，每个装 3 个蛋糕；3 个盘子，每个装 4 个蛋糕。两种摆法都一共有 12 个蛋糕：3 + 3 + 3 + 3 = 12 和 4 + 4 + 4 = 12。第 4 章会说明为什么总是这样。</p>
+</div><div class="box solution" id="solution-exr-eqg-game-rolls"><div class="label"><a href="#exr-eqg-game-rolls">练习 1.15</a> · 解答</div><p>两个 6 得到的积最大：6 × 6 = 36。两个 1 得到的积最小：1 × 1 = 1。</p>
+</div><h2 id="part-1-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？大约 3700 年前，在埃及，一位名叫阿姆斯的抄写员抄写了一大卷数学题。今天，它被称为莱因德纸草书 <a href="#ref-oconnor1997">〔2〕</a>。这卷纸草书展示了古埃及人是怎样做乘法的：他们只用了加法。要求出一个数的若干组是多少，他们就把这个数加到自身上，再把得到的和加到自身上，依此类推 <a href="#ref-oconnor2000c">〔3〕</a>。所以对他们来说，乘法也是一种把相同加数快速相加的方法。</p>
+</div><h3>接下来学什么</h3>
+<p>在接下来的几章里，你会把相同数量的组排成行和列，并学习乘法口诀表。再往后，你会把东西平均分成几组，这就是除法。更往后，乘法会用到分数、小数和长度上，那时&quot;几组&quot;就变成了&quot;几倍&quot;。</p>
+<h3>写给与孩子一起阅读的家长</h3>
+<p>乘法作为&quot;几个几&quot;（若干个相同大小的组），是孩子最先接触到的含义，它也是后来所有含义的基础 <a href="#ref-vandewalle2019">〔1〕</a>。在乘法里，两个数的作用不同：一个数数有多少组，另一个数数每组里有多少个。这就是为什么这一章一遍又一遍地问&quot;有多少组？每组有多少个？&quot;。不同国家里，这两个数的顺序不同。本书采用新加坡的写法（4 × 3 表示 4 组 3 个）；日本和越南的书先写每组的大小，所以&quot;3 个取 4 次&quot;在那里写作 3 × 4。第 4 章会说明，两种写法得到的积相同，所以来自别所学校的孩子在答案上不会有错。</p>
+</section><section id="c2"><h1 id="part-2-index">第 2 章　阵列</h1><p>班里为一场演出摆椅子。兰兰把椅子摆成几行：3 行，每行 5 把，就像 <a href="#fig-arr-opening">图 2.1</a> 那样。本问：“一共有多少把椅子？”兰兰没有一把一把地数。她看了看这些行。“每一行是一组 5 把。一共有 3 行。所以我数 5、10、15。”</p>
+<figure id="fig-arr-opening"><img src="fig/s3-arr-opening.svg" alt="图 2.1" /><figcaption>图 2.1　演出用的椅子：3 行，每行 5 把椅子。</figcaption></figure><p>排成行和列的东西很容易数，因为每一行都是一组同样多的东西。在这一章里，你要学着看出这些行和列，并把它们写成乘法算式。</p>
+<h3>学习目标</h3>
+<p>在这一章里，你要学会：</p>
+<ul>
+<li>分辨什么是阵列，什么不是按行和列排列的东西；</li>
+<li>把一个阵列写成乘法算式，并求出总数；</li>
+<li>按行和按列来数一个阵列；</li>
+<li>用你有的计数片摆出阵列；</li>
+<li>在方格纸上画出由方格组成的阵列。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你已经知道什么是等组（<a href="#sec-same-size-groups">1.1　大小相同的组</a>），并且能用乘号把它们写出来（<a href="#sec-times-sign">1.2　乘号</a>）。你能一步一步地数，求出一个积（<a href="#sec-count-the-groups">1.3　按步数数</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>阵列是把一组一组同样多的东西排成笔直的行和列。它是乘法的最好图示，这本书会一次又一次地用到它。它会出现在乘法表中，在第 4 章的反转规律中，在第 8 章的大数中，也会在第 9 章的面积中出现。这里，“3 行，每行 5 个”写作 3 × 5：行的数写在前面。常见的错误是把行和列当成东西本身来数，还有把一个角数了两次。怎样帮助：在家里找找阵列（鸡蛋盒、窗户、松饼托盘、一块巧克力），然后问：“有多少行？每行有多少个？”</p>
+</div><h2 id="sec-rows-and-columns">2.1　行和列</h2><p>看 <a href="#fig-arr-rows">图 2.2</a> (a) 里的邮票。它们排成横向的线：这些是行。它们也排成竖向的线：这些是列。每一行都有相同数量的邮票。像这样排成行和列的东西叫做<strong>阵列</strong>。</p>
+<figure id="fig-arr-rows"><img src="fig/s3-arr-rows.svg" alt="图 2.2" /><figcaption>图 2.2　(a) 邮票组成的阵列：3 行，每行 4 张邮票。(b) 纽扣排成交错的行：这不是阵列。</figcaption></figure><p>邮票排成 3 行，每行 4 张。每一行是一组 4 张，所以这个阵列是 3 组 4 张：3 × 4。四个四个地数，每行走一步：4、8、12。一共有 12 张邮票。</p>
+<div class="box proposition" id="prop-arr-rows"><div class="label">命题 2.1　阵列就是相等的组</div><p>一个 3 行、每行 4 个的阵列有 3 × 4 个东西。每一行是一组。行的数量就是组的数量，一行里的数量就是每组的大小。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>在阵列里，每一行都有相同数量的东西。所以每一行就是一组相等的组。每一行对应一组。你在 <a href="#sec-times-sign">1.2　乘号</a> 里学过，3 组 4 个是 3 × 4。</p>
+</div><p><a href="#fig-arr-rows">图 2.2</a> (b) 里的纽扣排成了行，但每行的长度不相同。它们不是阵列。要数它们，就把各行加起来：4 + 2 + 3 = 9。</p>
+<div class="box example" id="ex-arr-window"><div class="label">例 2.1　一扇窗户</div><p>一扇窗户有 2 行小玻璃窗格，每行 3 块。这是一个 2 行 3 个的阵列。所以有 2 × 3 = 6 块窗格。三个三个地数：3、6。</p>
+</div><div class="box pitfall" id="pit-arr-rows-not-things"><div class="label">易错点 2.1　行不是东西的数量</div><p>本看到 3 行 4 张的邮票。他说：&quot;3 和 4，所以有 7 张邮票。&quot;但是 3 是行的数量，4 是每行里的数量。这两个都不是邮票的总数。四个四个地数邮票：4、8、12。</p>
+</div><div class="box check" id="chk-arr-rows"><div class="label">自测 2.1　<a href="#answer-chk-arr-rows">自测答案</a></div><ol>
+<li>一个阵列有 2 行，每行 5 个圆点。写出一个乘法算式。一共有多少个圆点？</li>
+<li>有 3 个、3 个和 2 个计数物的行：这是阵列吗？</li>
+<li>画一个 4 行 2 个圆点的阵列。一共有多少个圆点？</li>
+</ol>
+</div><h2 id="sec-count-by-columns">2.2　按列数</h2><p>阵列有行，也有列。同一个阵列可以用两种方法数。<a href="#fig-arr-count">图 2.3</a> 用计数物表示了演出中的椅子，排成 3 行，每行 5 把。在 (a) 中，兰兰按行数：5、10、15。在 (b) 中，小金按列数。每一列有 3 把椅子，一共有 5 列：3、6、9、12、15。</p>
+<figure id="fig-arr-count"><img src="fig/s3-arr-count.svg" alt="图 2.3" /><figcaption>图 2.3　一个阵列，两种数法。(a) 按行数：3 行，每行 5 把。(b) 按列数：5 列，每列 3 把。</figcaption></figure><p>两个女孩都数出了 15 把椅子。她们数的是同一批椅子，所以一定得到相同的数。兰兰写 3 × 5 = 15。小金写 5 × 3 = 15。</p>
+<div class="box proposition" id="prop-arr-columns"><div class="label">命题 2.2　按行数还是按列数</div><p>一个 3 行 5 个的阵列也有 5 列 3 个。所以 3 × 5 和 5 × 3 数的是相同的东西，并且 3 × 5 = 5 × 3。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>每把椅子既在一行里，也在一列里。按行数的时候，每把椅子数了一次。按列数的时候，每把椅子也数了一次。所以两种数法得到的都是椅子的数量。</p>
+</div><p>第 4 章会说明，这对所有乘法都成立。现在，可以用它来选更容易的数法。4 行 10 个，按行数十个十个地数：10、20、30、40。这比 10 列 4 个数得快。</p>
+<div class="box example" id="ex-arr-muffins"><div class="label">例 2.2　松饼烤盘</div><p>一个松饼烤盘有 2 行，每行 6 个杯子。六个六个地数，走 2 步：6、12。或者按列数：一共有 6 列 2 个，所以两个两个地数：2、4、6、8、10、12。两种方法都得到 12 个杯子。</p>
+</div><div class="box pitfall" id="pit-arr-corner-twice"><div class="label">易错点 2.2　每个东西只数一次</div><p>本先数 3 行 4 个的阵列中第一行的圆点，再数第一列的圆点：4 + 3 = 7。但是角落里的圆点两处都数到了，而其他的圆点两处都没有数到。要把所有的行都数一遍，或者把所有的列都数一遍。</p>
+</div><div class="box check" id="chk-arr-columns"><div class="label">自测 2.2　<a href="#answer-chk-arr-columns">自测答案</a></div><ol>
+<li>一个阵列有 4 行 2 个。有多少列？每列有多少个？</li>
+<li>为一个 2 行 10 个的阵列写出两个乘法算式。一共有多少个？</li>
+<li>5 行 2 个，按行数还是按列数更快？</li>
+</ol>
+</div><h2 id="sec-make-an-array">2.3　摆成一个阵列</h2><p>小金有 12 个计数片。她能把它们摆成一个阵列吗？<a href="#fig-arr-build">图 2.4</a> 展示了三种摆法：2 行，每行 6 个；3 行，每行 4 个；1 行，每行 12 个。每一种摆法都用了全部 12 个计数片。</p>
+<figure id="fig-arr-build"><img src="fig/s3-arr-build.svg" alt="图 2.4" /><figcaption>图 2.4　12 个计数片的阵列：(a) 2 行，每行 6 个；(b) 3 行，每行 4 个；(c) 1 行，每行 12 个。</figcaption></figure><p>要摆成一个阵列，就把计数片一行一行地摆，每行的数量相同。如果最后一行是满的，你就得到了一个阵列。如果最后一行没摆满，就换一种每行的数量试试。</p>
+<div class="box proposition" id="prop-arr-make"><div class="label">命题 2.3　每行都正好摆满时</div><p>你可以把 12 个计数片摆成每行 4 个，因为 3 行，每行 4 个，一共是 12 个。你不能把它们摆成每行 5 个：两行 5 个用了 10 个计数片，最后 2 个摆不满一行。</p>
+</div><div class="box proof"><div class="label">为什么这样可行</div><p>在阵列中，每一行都是满的。一行一行地摆。如果计数片正好在一行结束时用完，那么每一行都是满的，你就得到了一个阵列。如果它们在一行的中间用完，那一行就没有摆满。</p>
+</div><div class="box example" id="ex-arr-seven"><div class="label">例 2.3　七个计数片</div><p>兰兰试着用 7 个计数片摆一个阵列。每行 2 个：2、4、6，还剩 1 个。每行 3 个：3、6，还剩 1 个。每行 4 个、5 个或 6 个：只能摆满一行，剩下的摆不满一行。只有 1 行 7 个才行。有些数，比如 7，只能摆成一条长长的行。</p>
+</div><div class="box pitfall" id="pit-arr-last-row"><div class="label">易错点 2.3　最后一行不满</div><p>本把 10 个计数片摆成每行 3 个：3、3、3，还剩 1 个。他说：“4 行，每行 3 个。”但最后一行只有 1 个计数片，所以这不是阵列。4 行都摆满，每行 3 个，需要 12 个计数片。</p>
+</div><h3>游戏：阵列搭建师</h3>
+<p>这是一个两人游戏。你需要一个骰子、方格纸和两支铅笔。每个玩家掷两次骰子。第一次掷出的点数是多少行，第二次掷出的点数是每行有多少个。在纸上画出你的阵列，并写出它的乘法算式。方块多的玩家赢得这一轮。<a href="#fig-arr-game">图 2.5</a> 展示了一轮游戏：兰兰掷出 3 和 4，本掷出 2 和 5。</p>
+<figure id="fig-arr-game"><img src="fig/s3-arr-game.svg" alt="图 2.5" /><figcaption>图 2.5　阵列搭建师的一轮游戏：(a) 兰兰掷出 3 和 4，得到 3 × 4 = 12 个方块；(b) 本掷出 2 和 5，得到 2 × 5 = 10 个方块。兰兰赢得这一轮。</figcaption></figure><div class="box check" id="chk-arr-make"><div class="label">自测 2.3　<a href="#answer-chk-arr-make">自测答案</a></div><ol>
+<li>你能把 10 个计数片摆成 2 行的阵列吗？摆成 3 行呢？</li>
+<li>找出 8 个计数片的两个阵列。</li>
+<li>兰兰有 6 个计数片。写出她能摆出的所有阵列。</li>
+</ol>
+</div><h2 id="sec-squared-paper">2.4　方格纸上的阵列</h2><p>在方格纸上，你可以画出一个由方格组成的阵列。给 2 行、每行 5 个方格涂色，就像 <a href="#fig-arr-grid">图 2.6</a> (a) 那样。方格彼此相接，所以这个阵列是一个长方形。它有 2 行，每行 5 个方格，所以一共有 2 × 5 = 10 个方格。</p>
+<figure id="fig-arr-grid"><img src="fig/s3-arr-grid.svg" alt="图 2.6" /><figcaption>图 2.6　方格的阵列：(a) 2 行，每行 5 个；(b) 4 行，每行 3 个；(c) 一块 3 行、每行 6 小块的巧克力。</figcaption></figure><p>一块巧克力也是一个方格阵列。<a href="#fig-arr-grid">图 2.6</a> (c) 中的巧克力有 3 行，每行 6 小块。按 6 个 6 个地数：6、12、18。一共有 18 小块。</p>
+<div class="box proposition" id="prop-arr-rectangle"><div class="label">命题 2.4　由方格组成的长方形</div><p>一个 4 行、每行 3 个方格的长方形有 4 × 3 个方格。沿着一边数方格，找出有多少行；沿着顶边数方格，找出每行有多少个。</p>
+</div><div class="box proof"><div class="label">为什么这样可行</div><p>在这个长方形中，方格排成长度相同的行，所以它是一个阵列。一边的方格显示每一行里的一个方格，所以它们的数量就是行数。顶边的方格正好是一整行。</p>
+</div><div class="box example" id="ex-arr-tiles"><div class="label">例 2.4　地砖</div><p>一个地面铺着正方形地砖，共 5 行，每行 4 块。按 4 个 4 个地数，数 5 次：4、8、12、16、20。所以一共有 5 × 4 = 20 块地砖。你不需要一块一块地数。</p>
+</div><div class="box pitfall" id="pit-arr-side-lines"><div class="label">易错点 2.4　数方格，不数线</div><p>为了找出有多少行，本数了长方形侧边的线，他数出 4 行有 5 条线。线总是比方格多一条，因为每个方格的每一边都有一条线。要数方格。</p>
+</div><div class="box check" id="chk-arr-grid"><div class="label">自测 2.4　<a href="#answer-chk-arr-grid">自测答案</a></div><ol>
+<li>一个由方格组成的长方形有 3 行，每行 3 个。一共有多少个方格？</li>
+<li>画一个 2 行、每行 7 个的方格阵列。写出它的乘法算式。</li>
+<li>一块巧克力有 4 行，每行 5 小块。本吃掉了一行。还剩多少小块？</li>
+</ol>
+</div><h2 id="part-2-summary">本章小结</h2><ul>
+<li>在这一章开头，兰兰把3行椅子、每行5把，五个五个地数：5、10、15。</li>
+<li>阵列就是把东西排成行和列，并且每一行的数量都一样。3行，每行4个的阵列有3 × 4个东西（<a href="#prop-arr-rows">命题 2.1</a>）。</li>
+<li>你可以按行数一个阵列，也可以按列数。两种数法得到的结果一样，所以3 × 5 = 5 × 3（<a href="#prop-arr-columns">命题 2.2</a>）。</li>
+<li>用计数器摆阵列时，如果最后一行正好摆满（<a href="#prop-arr-make">命题 2.3</a>），就摆成了一个阵列。有些数，比如7，只能摆成一行。</li>
+<li>用正方形摆成的长方形就是一个阵列。沿着一边往下数正方形，再沿着顶部数过去（<a href="#prop-arr-rectangle">命题 2.4</a>）。</li>
+</ul>
+<h2 id="part-2-exercises">练习</h2><div class="box exercise" id="exr-arr-pictures"><div class="label">练习 2.1　<a href="#solution-exr-arr-pictures">解答</a></div><p>看 <a href="#fig-arr-practice">图 2.7</a> 中的每一幅图。它是阵列吗？如果是，写出一个乘法算式，并求出总数。</p>
+</div><figure id="fig-arr-practice"><img src="fig/s3-arr-practice.svg" alt="图 2.7" /><figcaption>图 2.7　四幅图：(a)、(b)、(c) 和 (d)。</figcaption></figure><div class="box exercise" id="exr-arr-draw"><div class="label">练习 2.2　<a href="#solution-exr-arr-draw">解答</a></div><p>为每个乘法算式画一个由圆点组成的阵列，并求出答案。(a) 2 × 4 (b) 3 × 3 (c) 5 × 2</p>
+</div><div class="box exercise" id="exr-arr-write"><div class="label">练习 2.3　<a href="#solution-exr-arr-write">解答</a></div><p>一个阵列有 4 行，每行 10 个。写出一个乘法算式，并按 10 个 10 个地数，求出总数。</p>
+</div><div class="box exercise" id="exr-arr-two-ways"><div class="label">练习 2.4　<a href="#solution-exr-arr-two-ways">解答</a></div><p>一个阵列有 2 行，每行 3 个。写出一个按行算的乘法算式，再写出一个按列算的乘法算式。</p>
+</div><div class="box exercise" id="exr-arr-eggs"><div class="label">练习 2.5　<a href="#solution-exr-arr-eggs">解答</a></div><p>一个鸡蛋盒有 2 行，每行 5 个鸡蛋。盒子里一共有多少个鸡蛋？</p>
+</div><div class="box exercise" id="exr-arr-squares"><div class="label">练习 2.6　<a href="#solution-exr-arr-squares">解答</a></div><p>在方格纸上给一个 3 行、每行 4 个方格的长方形涂色。你涂了多少个方格？</p>
+</div><div class="box exercise" id="exr-arr-garden"><div class="label">练习 2.7　<a href="#solution-exr-arr-garden">解答</a></div><p>本种豆子，种了 5 行，每行 4 颗。他一共种了多少颗豆子？先按行数，再按列数。</p>
+</div><div class="box exercise" id="exr-arr-chairs-more"><div class="label">练习 2.8　<a href="#solution-exr-arr-chairs-more">解答</a></div><p>现在有 4 行椅子，每行 5 把。老师又加了一行，每行 5 把。现在一共有多少把椅子？</p>
+</div><div class="box exercise" id="exr-arr-ten"><div class="label">练习 2.9　<a href="#solution-exr-arr-ten">解答</a></div><p>找出你能用 10 个计数片摆出的所有阵列。</p>
+</div><div class="box exercise" id="exr-arr-missing"><div class="label">练习 2.10　<a href="#solution-exr-arr-missing">解答</a></div><p>一个阵列有 12 个圆点，排成 3 行。每行有多少个圆点？</p>
+</div><div class="box exercise" id="exr-arr-chocolate"><div class="label">练习 2.11　<a href="#solution-exr-arr-chocolate">解答</a></div><p>一块巧克力有 2 行，每行 6 小块。兰兰和本分着吃，每人得到一行。每人得到多少小块？</p>
+</div><div class="box exercise" id="exr-arr-one-row"><div class="label">练习 2.12　<a href="#solution-exr-arr-one-row">解答</a></div><p>2 到 12 中，哪些数只能摆成一行？用计数片逐个试试每个数。</p>
+</div><div class="box exercise" id="exr-arr-square-array"><div class="label">练习 2.13　<a href="#solution-exr-arr-square-array">解答</a></div><p>一个阵列的行数和列数相同。它有 9 个物品。它有多少行？再找出一个能摆成这种阵列的物品数量。</p>
+</div><div class="box exercise" id="exr-arr-covered"><div class="label">练习 2.14　<a href="#solution-exr-arr-covered">解答</a></div><p>一块布盖住了一部分松饼托盘。你能看到最上面一整行有 6 个松饼，最左边一整列有 3 个松饼。托盘上一共有多少个松饼？</p>
+</div><div class="box exercise" id="exr-arr-stamps"><div class="label">练习 2.15　<a href="#solution-exr-arr-stamps">解答</a></div><p>小金有一张邮票，共 4 行，每行 5 枚。她用掉了整整 2 行。还剩多少枚？为剩下的邮票写出一个乘法算式。</p>
+</div><h3>说一说</h3>
+<ul>
+<li>在家里或学校里，你在哪里看到过阵列？</li>
+<li>为什么摆成阵列比堆成一堆更容易数？</li>
+<li>兰兰说：“在阵列里，行和列是一样的。”她说的对吗？用一个 2 行、每行 5 个的阵列来讨论一下。</li>
+</ul>
+<h2 id="part-2-solutions">答案与解法</h2><div class="box answer" id="answer-chk-arr-rows"><div class="label"><a href="#chk-arr-rows">自测 2.1</a> · 自测答案</div><ol>
+<li>2 × 5。有10个圆点。</li>
+<li>不是。每一行的长度不一样。</li>
+<li>这个阵列有4行，每行2个圆点：一共4 × 2 = 8个圆点。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-arr-columns"><div class="label"><a href="#chk-arr-columns">自测 2.2</a> · 自测答案</div><ol>
+<li>有2列，每列4个。</li>
+<li>2 × 10 = 20和10 × 2 = 20。一共有20个。</li>
+<li>按行数：两个两个地数，数5次：2、4、6、8、10。按列数，五个五个地数：5、10，只数2次。所以按列数更快。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-arr-make"><div class="label"><a href="#chk-arr-make">自测 2.3</a> · 自测答案</div><ol>
+<li>排成2行：可以，2行，每行5个。排成3行：不可以，3行，每行3个用9个，还剩1个。</li>
+<li>比如，2行，每行4个；还有4行，每行2个。也可以1行8个，和8行，每行1个。</li>
+<li>1行，每行6个；2行，每行3个；3行，每行2个；6行，每行1个。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-arr-grid"><div class="label"><a href="#chk-arr-grid">自测 2.4</a> · 自测答案</div><ol>
+<li>3 × 3 = 9个正方形。</li>
+<li>2 × 7 = 14个正方形。</li>
+<li>长条一共有4 × 5 = 20块。一行是5块，所以还剩20 − 5 = 15块。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-arr-pictures"><div class="label"><a href="#exr-arr-pictures">练习 2.1</a> · 解答</div><p>(a) 是的：2行，每行6个，2 × 6 = 12。(b) 不是：每行的个数是5、3和5，所以一共13个。(c) 是的：4行，每行4个，4 × 4 = 16。(d) 是的：3行，每行2个，3 × 2 = 6。</p>
+</div><div class="box solution" id="solution-exr-arr-draw"><div class="label"><a href="#exr-arr-draw">练习 2.2</a> · 解答</div><p>(a) 2行，每行4个圆点：8。(b) 3行，每行3个圆点：9。(c) 5行，每行2个圆点：10。</p>
+</div><div class="box solution" id="solution-exr-arr-write"><div class="label"><a href="#exr-arr-write">练习 2.3</a> · 解答</div><p>4 × 10。十个十个地数：10、20、30、40。一共有40个。</p>
+</div><div class="box solution" id="solution-exr-arr-two-ways"><div class="label"><a href="#exr-arr-two-ways">练习 2.4</a> · 解答</div><p>按行数：2 × 3 = 6。按列数：有3列，每列2个，所以3 × 2 = 6。</p>
+</div><div class="box solution" id="solution-exr-arr-eggs"><div class="label"><a href="#exr-arr-eggs">练习 2.5</a> · 解答</div><p>2 × 5 = 10个鸡蛋。</p>
+</div><div class="box solution" id="solution-exr-arr-squares"><div class="label"><a href="#exr-arr-squares">练习 2.6</a> · 解答</div><p>3 × 4 = 12个正方形。</p>
+</div><div class="box solution" id="solution-exr-arr-garden"><div class="label"><a href="#exr-arr-garden">练习 2.7</a> · 解答</div><p>按行数：5行，每行4个，所以四个四个地数：4、8、12、16、20。按列数：4列，每列5个，所以五个五个地数：5、10、15、20。他种了20颗豆子。</p>
+</div><div class="box solution" id="solution-exr-arr-chairs-more"><div class="label"><a href="#exr-arr-chairs-more">练习 2.8</a> · 解答</div><p>现在有5行椅子，每行5把：5 × 5 = 25。或者：4 × 5 = 20，还有20 + 5 = 25。</p>
+</div><div class="box solution" id="solution-exr-arr-ten"><div class="label"><a href="#exr-arr-ten">练习 2.9</a> · 解答</div><p>1行，每行10个；2行，每行5个；5行，每行2个；10行，每行1个。</p>
+</div><div class="box solution" id="solution-exr-arr-missing"><div class="label"><a href="#exr-arr-missing">练习 2.10</a> · 解答</div><p>一步一步地数，用3步数到12。每次数4个就行：4、8、12。所以每行有4个圆点。</p>
+</div><div class="box solution" id="solution-exr-arr-chocolate"><div class="label"><a href="#exr-arr-chocolate">练习 2.11</a> · 解答</div><p>每个人分到一行，每行6块。</p>
+</div><div class="box solution" id="solution-exr-arr-one-row"><div class="label"><a href="#exr-arr-one-row">练习 2.12</a> · 解答</div><p>2、3、5、7和11都只能摆成一行（如果每行1个不算的话）。比如，4可以摆成2行，每行2个；9可以摆成3行，每行3个。</p>
+</div><div class="box solution" id="solution-exr-arr-square-array"><div class="label"><a href="#exr-arr-square-array">练习 2.13</a> · 解答</div><p>3行，每行3个，一共9个，所以它有3行。别的例子：2行，每行2个，一共4个；4行，每行4个，一共16个。</p>
+</div><div class="box solution" id="solution-exr-arr-covered"><div class="label"><a href="#exr-arr-covered">练习 2.14</a> · 解答</div><p>最上面的一行说明每行有6个松饼。最左边的一列说明有3行。所以一共有3 × 6 = 18个松饼。</p>
+</div><div class="box solution" id="solution-exr-arr-stamps"><div class="label"><a href="#exr-arr-stamps">练习 2.15</a> · 解答</div><p>还剩2行，每行5张：2 × 5 = 10张邮票。或者：20 − 10 = 10。</p>
+</div><h2 id="part-2-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？大约2000年前，中国的官员用一根根小棍子在板上做加法。这些小棍子叫作算筹。一本著名的中国古书《九章算术》里有一章，讲的是他们用排成行和列的算筹来解决的问题<a href="#ref-shen1999">〔4〕</a>。这一章的名字是“方程”，英文里常把它译成“rectangular arrays”（矩形阵列）<a href="#ref-hart2011">〔5〕</a>。同一幅图，也就是把东西排成行和列，在这本书里也会帮到你。</p>
+</div><h3>这部分的内容在哪里用到</h3>
+<p>在前面的章节中，阵列就是乘法的图。在第四章，你可以把一个阵列转一转，看看为什么3 × 7和7 × 3是一样的。在第八章，你把一个大阵列切成几块，来计算大数相乘。在第九章，阵列里的正方形用来测量面积。再往后，把数字排成行和列的阵列叫作矩阵。</p>
+<h3>给陪孩子读书的大人</h3>
+<p>阵列是表示乘法最清楚的图，因为两个数都能看到：一个数沿着一侧，另一个数沿着顶部<a href="#ref-vandewalle2019">〔1〕</a>。盘子上的等组表示不出这一点。先让孩子用实物摆出阵列，再画出来；再让孩子大声说出这句话：“3行，每行5个，一共15个。”如果一个孩子发现7个计数器只能摆成一行，那他就遇到了质数，不过这个词要很久以后才学。不要急着教它。</p>
+</section><section id="c3"><h1 id="part-3-index">第 3 章　2、5和10的乘法表</h1><p>孩子们把鞋脱在教室门口。本看到6双鞋，如 <a href="#fig-tab-opening">图 3.1</a> 所示。“那是多少只鞋？”兰问。本每次数2：2、4、6、8、10、12。小金说：“我知道6个2是12。我不用数。”</p>
+<figure id="fig-tab-opening"><img src="fig/s3-tab-opening.svg" alt="图 3.1" /><figcaption>图 3.1　门口有六双鞋。</figcaption></figure><p>小金能背出一些积。在这一章里，你要学习2、5和10的乘法，还有帮助你记住它们的规律。</p>
+<h3>目标</h3>
+<p>在这一章里，你要学会：</p>
+<ul>
+<li>把2的乘法表当作双倍数来说和写；</li>
+<li>把10的乘法表当作末尾添0的数来说和写；</li>
+<li>把5的乘法表当作十的一半来说和写；</li>
+<li>在百数表上找出这些乘法表的规律；</li>
+<li>用2、5和10的硬币来运用这些乘法表。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你能在百数表上每次数2、5和10（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-skip-count">S1《跳着数》</a>）。你知道双倍数，比如 6 + 6 = 12（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-zero-and-doubles">S1《加零和两个相同的数相加》</a>）。你能为相等的组写一个乘法算式并求出积（<a href="#sec-count-the-groups">1.3　按步数数</a>），你也能把阵列看作几行（<a href="#sec-rows-and-columns">2.1　行和列</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>先学2、5和10的乘法，是因为孩子已经能按这些步长来数。目标是记住这些乘积，但要理解着记住：7 × 2 是7的双倍数，7 × 10 是7个十，7 × 5 是7个十的一半。每天短时间练习，比长时间练习更有帮助。常见的错误是数漏了步数，以及把 6 × 10 = 60 和 6 + 10 = 16 弄混。怎样帮助：和孩子一起数2、5和10的硬币，并问“有多少枚硬币？每枚值多少？一共值多少？”</p>
+</div><h2 id="sec-table-of-two">3.1　2的乘法表</h2><p>鞋子、袜子和手套都是成双的。每一双就是一组2个。1双是2只鞋，2双是4只鞋，3双是6只鞋。<a href="#fig-tab-twos">图 3.2</a>显示从1双到10双，每一双旁边都有一个乘法算式。</p>
+<figure id="fig-tab-twos"><img src="fig/s3-tab-twos.svg" alt="图 3.2" /><figcaption>图 3.2　2的乘法表：从1双到10双。</figcaption></figure><p>把积1 × 2、2 × 2一直列到10 × 2，这个列表就是2的<strong>乘法表</strong>。大声读出来：“一二得2，二二得4，二三得6”，一直读到“二五一十”。</p>
+<div class="box proposition" id="prop-tab-twos"><div class="label">命题 3.1　乘2就是翻倍</div><p>一个数乘2，就是这个数的2倍。比如，7 × 2 = 7 + 7 = 14。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>7 × 2是7双。把每双的左脚鞋放在一行，右脚鞋放在另一行。每行有7只鞋，所以一共有7 + 7只鞋。这就是7的2倍。</p>
+</div><div class="box example" id="ex-tab-gloves"><div class="label">例 3.1　手套</div><p>一个盒子里有9双手套。一共有多少只手套？9 × 2是9的2倍：9 + 9 = 18。所以一共有18只手套。</p>
+</div><div class="box pitfall" id="pit-tab-plus-two"><div class="label">易错点 3.1　乘2不是加2</div><p>本说：“8 × 2 = 10。”他把8加上了2。但是8 × 2是8双，是8的2倍：8 + 8 = 16。</p>
+</div><div class="box check" id="chk-tab-twos"><div class="label">自测 3.1　<a href="#answer-chk-tab-twos">自测答案</a></div><ol>
+<li>从1 × 2到10 × 2，背一遍2的乘法表。</li>
+<li>用翻倍的方法求出6 × 2和9 × 2。</li>
+<li>5双袜子一共有多少只？</li>
+</ol>
+</div><h2 id="sec-table-of-ten">3.2　10的乘法表</h2><p>十格块里的一根长条是10个一。<a href="#fig-tab-tens">图 3.3</a>显示1根、2根和4根长条。4根长条是4组10，所以是4 × 10。不过4根长条也是4个十，4个十是40。所以4 × 10 = 40。</p>
+<figure id="fig-tab-tens"><img src="fig/s3-tab-tens.svg" alt="图 3.3" /><figcaption>图 3.3　十的长条：(a) 1个十，1 × 10 = 10；(b) 2个十，2 × 10 = 20；(c) 4个十，4 × 10 = 40。</figcaption></figure><div class="box proposition" id="prop-tab-tens"><div class="label">命题 3.2　几个十就在末尾添0</div><p>从1到10的一个数乘10，就是几个十。把这个数写下来，再在它的个位上写一个0。比如，6 × 10 = 60和10 × 10 = 100。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>6 × 10是6组10，也就是6个十，一个一也没有。在一个两位数里，十位数字是6，个位数字是0：60。10个十是一百：100。</p>
+</div><div class="box example" id="ex-tab-pencils"><div class="label">例 3.2　一盒一盒的铅笔</div><p>一盒有10支铅笔。班里有8盒。8 × 10 = 80，所以一共有80支铅笔。</p>
+</div><div class="box pitfall" id="pit-tab-ten-plus"><div class="label">易错点 3.2　乘10不是加10</div><p>兰兰写的是6 × 10 = 16。但是16是6 + 10：一个十和6个一。积6 × 10是6个十：60。</p>
+</div><div class="box check" id="chk-tab-tens"><div class="label">自测 3.2　<a href="#answer-chk-tab-tens">自测答案</a></div><ol>
+<li>从1 × 10到10 × 10，背一遍10的乘法表。</li>
+<li>求出3 × 10和9 × 10。</li>
+<li>7个孩子一共有多少根手指？</li>
+</ol>
+</div><h2 id="sec-table-of-five">3.3　5的乘法表</h2><p>在钟面上，分针从一个数字走到下一个数字，走5分钟。当分针指向4时，它走了4步，每步5分钟：5、10、15、20。所以4 × 5 = 20。<a href="#fig-tab-fives">图 3.4</a> (a) 显示带分钟数的钟面。</p>
+<figure id="fig-tab-fives"><img src="fig/s3-tab-fives.svg" alt="图 3.4" /><figcaption>图 3.4　(a) 钟面上的分钟数五个五个地增加。(b) 6个五就是3个十：6 × 5 = 30。</figcaption></figure><p>求几个五还有另一种方法。两个五合起来是一个十。在<a href="#fig-tab-fives">图 3.4</a> (b) 中，6根5的长条可以配成3对，每一对是一个十。所以6个五是3个十：6 × 5 = 30。</p>
+<div class="box proposition" id="prop-tab-fives"><div class="label">命题 3.3　几个五就是几个十的一半</div><p>一个数乘5，就是这个数乘10的一半。比如，6 × 10 = 60，而60的一半是30，所以6 × 5 = 30。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>每个五都是一个十的一半。所以6个五是6个十的一半。在图中，6个五只占满6个十中的3个。</p>
+</div><div class="box example" id="ex-tab-hands"><div class="label">例 3.3　手</div><p>8只手一共有多少根手指？就是8 × 5。先求8 × 10 = 80。80的一半是40。所以8 × 5 = 40。用五个五个地数来检查：5、10、15、20、25、30、35、40。</p>
+</div><div class="box pitfall" id="pit-tab-odd-fives"><div class="label">易错点 3.3　五的个数是奇数</div><p>小金把7 × 5当作70的一半来求。她知道60的一半是30，可是70的一半让她觉得很难。用成对的方法：6个五是3个十，就是30。再加一个五就是35。所以7 × 5 = 35。</p>
+</div><div class="box check" id="chk-tab-fives"><div class="label">自测 3.3　<a href="#answer-chk-tab-fives">自测答案</a></div><ol>
+<li>从1 × 5到10 × 5，背一遍5的乘法表。</li>
+<li>分针指向9。这时整点过后多少分钟了？</li>
+<li>把4 × 5当作4 × 10的一半来求。</li>
+</ol>
+</div><h2 id="sec-hundred-chart-patterns">3.4　百数表上的规律</h2><p>在百数表上给乘法表里的积涂色，你就会发现一个规律。<a href="#fig-tab-chart">图 3.5</a> 展示三张乘法表。在图（a）中，2的乘法填满每隔一格的方格。在图（b）中，5的乘法组成两列，分别在5的正下方和10的正下方。在图（c）中，10的乘法组成最右端的一列。</p>
+<figure id="fig-tab-chart"><img src="fig/s3-tab-chart.svg" alt="图 3.5" /><figcaption>图 3.5　百数表上从1到100的乘法表：（a）每次数2；（b）每次数5；（c）每次数10。</figcaption></figure><div class="box proposition" id="prop-tab-last-digits"><div class="label">命题 3.4　看末位数字</div><p>10的乘法得的积以0结尾。5的乘法得的积以0或5结尾。2的乘法得的积以0、2、4、6或8结尾。</p>
+</div><div class="box proof"><div class="label">为什么是这样</div><p>百数表的每一行有10个方格。所以走一步10就直接向下跳过一行，个位数字保持0不变。走一步5会走到半行，所以个位数字是5、0、5、0。走一步2会跳过一个方格，所以个位数字是2、4、6、8、0，一遍又一遍地重复。</p>
+</div><div class="box example" id="ex-tab-is-it-five"><div class="label">例 3.4　在5的乘法里吗？</div><p>45在5的乘法里吗？它以5结尾，所以在：每次数5数到45，一共走9步，所以 9 × 5 = 45。52在5的乘法里吗？它以2结尾，所以不在。</p>
+</div><div class="box pitfall" id="pit-tab-first-digit"><div class="label">易错点 3.4　看末位数字</div><p>本说：“27以2开头，所以它在2的乘法里。”但开头第一位数字说明不了。看末位数字：27以7结尾，所以每次数2的时候会跳过它：24、26、28。</p>
+</div><h3>游戏：乘法宾果</h3>
+<p>这是一个两人或更多人玩的游戏。每个玩家在一张卡片上画3行3列的9个方格，在里面写下2、5和10的乘法里9个不同的数。掷两枚骰子。第一枚骰子表示步数。第二枚骰子选乘法表：1或2表示2的乘法，3或4表示5的乘法，5或6表示10的乘法。说出积。卡片上有这个数的玩家把它划掉。先划完一整行的玩家获胜。<a href="#fig-tab-game">图 3.6</a> 展示了一张卡片和一次掷骰。</p>
+<figure id="fig-tab-game"><img src="fig/s3-tab-game.svg" alt="图 3.6" /><figcaption>图 3.6　乘法宾果：（a）掷出3和5，表示 3 × 10 = 30；（b）兰的卡片，30已经划掉。</figcaption></figure><div class="box check" id="chk-tab-patterns"><div class="label">自测 3.4　<a href="#answer-chk-tab-patterns">自测答案</a></div><ol>
+<li>这些数中哪些在10的乘法里：40、45、100？</li>
+<li>这些数中哪些在5的乘法里：15、22、35？</li>
+<li>18在2的乘法里吗？每次数2，看要走多少步。</li>
+</ol>
+</div><h2 id="sec-coins-of-one-kind">3.5　2、5和10的硬币</h2><p>本的口袋里有一些硬币，全都是同一种。要想知道它们值多少钱，他用乘法：硬币的枚数乘以一枚硬币的价值。<a href="#fig-tab-coins">图 3.7</a> 展示了三个口袋。</p>
+<figure id="fig-tab-coins"><img src="fig/s3-tab-coins.svg" alt="图 3.7" /><figcaption>图 3.7　同一种硬币：（a）7枚2的硬币；（b）5枚5的硬币；（c）4枚10的硬币。</figcaption></figure><p>在图（a）中，有7枚2的硬币。那是 7 × 2 = 14。在图（b）中，5枚5的硬币是 5 × 5 = 25。在图（c）中，4枚10的硬币是 4 × 10 = 40。</p>
+<div class="box proposition" id="prop-tab-coins"><div class="label">命题 3.5　同一种硬币</div><p>同一种硬币的价值，等于硬币的枚数乘以一枚硬币的价值。</p>
+</div><div class="box proof"><div class="label">为什么是这样</div><p>每枚硬币都是一个数，每个数就是它的价值。所有硬币价值相同，所以是相等的组。组的个数就是硬币的枚数。</p>
+</div><div class="box example" id="ex-tab-two-kinds"><div class="label">例 3.5　两种硬币</div><p>兰有3枚10的硬币和4枚5的硬币。10的硬币值 3 × 10 = 30。5的硬币值 4 × 5 = 20。合起来值 30 + 20 = 50。</p>
+</div><div class="box pitfall" id="pit-tab-count-coins"><div class="label">易错点 3.5　数价值，不是数硬币</div><p>小金有6枚5的硬币。她说：“我有6。”但6是硬币的枚数。每枚硬币值5，所以她有 6 × 5 = 30。</p>
+</div><div class="box check" id="chk-tab-coins"><div class="label">自测 3.5　<a href="#answer-chk-tab-coins">自测答案</a></div><ol>
+<li>8枚2的硬币值多少钱？</li>
+<li>9枚10的硬币值多少钱？</li>
+<li>本用3枚5的硬币和1枚2的硬币付钱。他付了多少钱？</li>
+</ol>
+</div><h2 id="part-3-summary">本章小结</h2><ul>
+<li>在本章开始时，小金不用数就知道 6 双鞋是 12 只鞋。</li>
+<li>一个数的乘法表，就是它从 1 到 10 的积的列表。一个数乘 2 就是它的两倍（<a href="#prop-tab-twos">命题 3.1</a>）。</li>
+<li>一个数乘 10 就是那么多个十：在它的后面写一个 0（<a href="#prop-tab-tens">命题 3.2</a>）。</li>
+<li>一个数乘 5 是这个数乘 10 的一半（<a href="#prop-tab-fives">命题 3.3</a>）。</li>
+<li>10 的积以 0 结尾，5 的积以 0 或 5 结尾，2 的积以 0、2、4、6 或 8 结尾（<a href="#prop-tab-last-digits">命题 3.4</a>）。</li>
+<li>一种硬币的币值等于硬币的枚数乘一枚硬币的面值（<a href="#prop-tab-coins">命题 3.5</a>）。</li>
+</ul>
+<h2 id="part-3-exercises">练习</h2><div class="box exercise" id="exr-tab-pictures"><div class="label">练习 3.1　<a href="#solution-exr-tab-pictures">解答</a></div><p>为 <a href="#fig-tab-practice">图 3.8</a> 中的每幅图写一个乘法算式，并求出积。</p>
+</div><figure id="fig-tab-practice"><img src="fig/s3-tab-practice.svg" alt="图 3.8" /><figcaption>图 3.8　四幅图：（a）一双双袜子；（b）十的长条；（c）手；（d）5的硬币。</figcaption></figure><div class="box exercise" id="exr-tab-fill-twos"><div class="label">练习 3.2　<a href="#solution-exr-tab-fill-twos">解答</a></div><p>填空：3 × 2 = □、5 × 2 = □、8 × 2 = □、10 × 2 = □。</p>
+</div><div class="box exercise" id="exr-tab-fill-tens"><div class="label">练习 3.3　<a href="#solution-exr-tab-fill-tens">解答</a></div><p>填空：2 × 10 = □、5 × 10 = □、7 × 10 = □、9 × 10 = □。</p>
+</div><div class="box exercise" id="exr-tab-fill-fives"><div class="label">练习 3.4　<a href="#solution-exr-tab-fill-fives">解答</a></div><p>填空：2 × 5 = □、3 × 5 = □、6 × 5 = □、9 × 5 = □。</p>
+</div><div class="box exercise" id="exr-tab-clock"><div class="label">练习 3.5　<a href="#solution-exr-tab-clock">解答</a></div><p>分针指向3，然后指向6，然后指向11。每到一处，是整点过后多少分钟？</p>
+</div><div class="box exercise" id="exr-tab-which-table"><div class="label">练习 3.6　<a href="#solution-exr-tab-which-table">解答</a></div><p>看这些数：14、25、30、45、16和70。每次数2能数到其中哪些？每次数5呢？每次数10呢？一个数可以出现在不止一个列表里。</p>
+</div><div class="box exercise" id="exr-tab-bikes"><div class="label">练习 3.7　<a href="#solution-exr-tab-bikes">解答</a></div><p>院子里有8辆自行车。它们一共有多少个车轮？</p>
+</div><div class="box exercise" id="exr-tab-coins-mix"><div class="label">练习 3.8　<a href="#solution-exr-tab-coins-mix">解答</a></div><p>兰有4枚10的硬币、3枚5的硬币和2枚2的硬币。她有多少钱？</p>
+</div><div class="box exercise" id="exr-tab-missing"><div class="label">练习 3.9　<a href="#solution-exr-tab-missing">解答</a></div><p>找出缺少的数：□ × 5 = 35、□ × 10 = 80、□ × 2 = 18。</p>
+</div><div class="box exercise" id="exr-tab-compare"><div class="label">练习 3.10　<a href="#solution-exr-tab-compare">解答</a></div><p>哪个更多：7枚5的硬币，还是4枚10的硬币？多多少？</p>
+</div><div class="box exercise" id="exr-tab-half"><div class="label">练习 3.11　<a href="#solution-exr-tab-half">解答</a></div><p>用10的乘法来求 4 × 5、8 × 5 和 10 × 5。</p>
+</div><div class="box exercise" id="exr-tab-both"><div class="label">练习 3.12　<a href="#solution-exr-tab-both">解答</a></div><p>找出50以内所有既在2的乘法里、又在5的乘法里的数。你发现了什么？</p>
+</div><div class="box exercise" id="exr-tab-pay-exact"><div class="label">练习 3.13　<a href="#solution-exr-tab-pay-exact">解答</a></div><p>一个玩具45。本只有5的硬币。他要付多少枚硬币？小金只有10的硬币。她能正好付45吗？</p>
+</div><div class="box exercise" id="exr-tab-legs"><div class="label">练习 3.14　<a href="#solution-exr-tab-legs">解答</a></div><p>院子里有4只母鸡和3只狗。一只母鸡有2条腿，一只狗有4条腿。一共有多少条腿？</p>
+</div><div class="box exercise" id="exr-tab-ten-fives"><div class="label">练习 3.15　<a href="#solution-exr-tab-ten-fives">解答</a></div><p>本说：“10 × 5 和 5 × 10 都是50。”用硬币说明为什么他说得对。</p>
+</div><h3>说一说</h3>
+<ul>
+<li>哪张乘法表你觉得最容易：2、5还是10？为什么？</li>
+<li>10的乘法怎样帮助你学5的乘法？</li>
+<li>你在家里哪里能看到2、5和10？</li>
+</ul>
+<h2 id="part-3-solutions">答案与解法</h2><div class="box answer" id="answer-chk-tab-twos"><div class="label"><a href="#chk-tab-twos">自测 3.1</a> · 自测答案</div><ol>
+<li>2, 4, 6, 8, 10, 12, 14, 16, 18, 20.</li>
+<li>6 × 2 = 6 + 6 = 12 和 9 × 2 = 9 + 9 = 18。</li>
+<li>5 × 2 = 10 只袜子。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tab-tens"><div class="label"><a href="#chk-tab-tens">自测 3.2</a> · 自测答案</div><ol>
+<li>10, 20, 30, 40, 50, 60, 70, 80, 90, 100.</li>
+<li>3 × 10 = 30 和 9 × 10 = 90。</li>
+<li>7 × 10 = 70 根手指。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tab-fives"><div class="label"><a href="#chk-tab-fives">自测 3.3</a> · 自测答案</div><ol>
+<li>5, 10, 15, 20, 25, 30, 35, 40, 45, 50.</li>
+<li>9 × 5 = 45 分钟。</li>
+<li>4 × 10 = 40，而 40 的一半是 20。所以是 4 × 5 = 20。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tab-patterns"><div class="label"><a href="#chk-tab-patterns">自测 3.4</a> · 自测答案</div><ol>
+<li>40 和 100。45 的最后一位是 5，不是 0。</li>
+<li>15 和 35。22 的最后一位是 2。</li>
+<li>可以：2、4、6、8、10、12、14、16、18。这是 9 步，所以是 9 × 2 = 18。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tab-coins"><div class="label"><a href="#chk-tab-coins">自测 3.5</a> · 自测答案</div><ol>
+<li>8 × 2 = 16.</li>
+<li>9 × 10 = 90.</li>
+<li>3 × 5 = 15，还有 15 + 2 = 17。他付 17。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-tab-pictures"><div class="label"><a href="#exr-tab-pictures">练习 3.1</a> · 解答</div><p>(a) 4 双袜子：4 × 2 = 8。(b) 6 根长条：6 × 10 = 60。(c) 3 只手：3 × 5 = 15。(d) 7 枚面值为 5 的硬币：7 × 5 = 35。</p>
+</div><div class="box solution" id="solution-exr-tab-fill-twos"><div class="label"><a href="#exr-tab-fill-twos">练习 3.2</a> · 解答</div><p>6, 10, 16, 20.</p>
+</div><div class="box solution" id="solution-exr-tab-fill-tens"><div class="label"><a href="#exr-tab-fill-tens">练习 3.3</a> · 解答</div><p>20, 50, 70, 90.</p>
+</div><div class="box solution" id="solution-exr-tab-fill-fives"><div class="label"><a href="#exr-tab-fill-fives">练习 3.4</a> · 解答</div><p>10, 15, 30, 45.</p>
+</div><div class="box solution" id="solution-exr-tab-clock"><div class="label"><a href="#exr-tab-clock">练习 3.5</a> · 解答</div><p>3 × 5 = 15 分钟、6 × 5 = 30 分钟和 11 × 5 = 55 分钟。对于 11，从 50 接着数：55。</p>
+</div><div class="box solution" id="solution-exr-tab-which-table"><div class="label"><a href="#exr-tab-which-table">练习 3.6</a> · 解答</div><p>按 2 数：14、16、30 和 70。按 5 数：25、30、45 和 70。按 10 数：30 和 70。看一看末位数字。</p>
+</div><div class="box solution" id="solution-exr-tab-bikes"><div class="label"><a href="#exr-tab-bikes">练习 3.7</a> · 解答</div><p>8 × 2 = 16 个车轮。</p>
+</div><div class="box solution" id="solution-exr-tab-coins-mix"><div class="label"><a href="#exr-tab-coins-mix">练习 3.8</a> · 解答</div><p>4 × 10 = 40、3 × 5 = 15 和 2 × 2 = 4。一共 40 + 15 + 4 = 59。</p>
+</div><div class="box solution" id="solution-exr-tab-missing"><div class="label"><a href="#exr-tab-missing">练习 3.9</a> · 解答</div><p>7、8 和 9。</p>
+</div><div class="box solution" id="solution-exr-tab-compare"><div class="label"><a href="#exr-tab-compare">练习 3.10</a> · 解答</div><p>7 × 5 = 35 和 4 × 10 = 40。4 枚面值为 10 的硬币更多，多 5。</p>
+</div><div class="box solution" id="solution-exr-tab-half"><div class="label"><a href="#exr-tab-half">练习 3.11</a> · 解答</div><p>4 × 10 = 40，一半是 20。8 × 10 = 80，一半是 40。10 × 10 = 100，一半是 50。</p>
+</div><div class="box solution" id="solution-exr-tab-both"><div class="label"><a href="#exr-tab-both">练习 3.12</a> · 解答</div><p>10、20、30、40、50。它们是以 0 结尾的数：10 的积。</p>
+</div><div class="box solution" id="solution-exr-tab-pay-exact"><div class="label"><a href="#exr-tab-pay-exact">练习 3.13</a> · 解答</div><p>按 5 数到 45：一共 9 步，所以本用 9 枚硬币付钱。小金不行：面值为 10 的硬币凑成 40 或 50，从来凑不成 45。</p>
+</div><div class="box solution" id="solution-exr-tab-legs"><div class="label"><a href="#exr-tab-legs">练习 3.14</a> · 解答</div><p>鸡：4 × 2 = 8 条腿。狗：3 × 4 = 12 条腿。一共 8 + 12 = 20 条腿。</p>
+</div><div class="box solution" id="solution-exr-tab-ten-fives"><div class="label"><a href="#exr-tab-ten-fives">练习 3.15</a> · 解答</div><p>10 枚面值为 5 的硬币凑成 5 对，每一对是 10，所以一共是 50。而 5 枚面值为 10 的硬币也凑成 50。两者都值 50。</p>
+</div><h2 id="part-3-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？人们乘了几千年之后，才用乘号。英国教师威廉·奥特雷德在1631年印行的《数学之钥》（Clavis Mathematicae）一书中，写了一个像 X 的乘号 <a href="#ref-oconnor2017o">〔6〕</a>。别的作者用一个点，或者写出文字。你今天用的符号 × 花了很多年才传开 <a href="#ref-cajori1928">〔7〕</a>。</p>
+</div><h3>以后会怎样</h3>
+<p>在第4章，你会发现把积调换位置就知道自己已经学会了一半乘法表。在第5章，你学习3、4、6、7、8和9的乘法表，并用本章的乘法表来构建它们。再往后，10的乘法表帮助你乘以100和1000，而乘法表的末位数字成了除法检验。</p>
+<h3>给陪孩子阅读的成人</h3>
+<p>把2、5和10的乘积记住，能让孩子把注意力省下来去解决更难的问题，但这些乘积应该建立在理解之上：双倍数、十，以及十的一半 <a href="#ref-vandewalle2019">〔1〕</a>。一个忘了 7 × 5 的孩子，能由 7 × 10 重新推出它。经常玩短小的游戏：说出几枚5的硬币让孩子求总价值，或者散步时每次数2来数鸟的腿。既要表扬答案，也要表扬方法。</p>
+</section><section id="c4"><h1 id="part-4-index">第 4 章　为什么 3 × 7 和 7 × 3 一样？</h1><p>兰兰和本看的是同一盒蜡笔，如 <a href="#fig-trn-opening">图 4.1</a> 所示。蜡笔排成 3 行，每行 7 支。兰兰说：“那是 3 × 7。”本站桌子的一端，所以在他看来，蜡笔排成 7 行，每行 3 支。他说：“不对，是 7 × 3。”谁说得对？</p>
+<figure id="fig-trn-opening"><img src="fig/s3-trn-opening.svg" alt="图 4.1" /><figcaption>图 4.1　一盒蜡笔：兰兰看到 3 行、每行 7 支，本看到 7 行、每行 3 支。</figcaption></figure><p>两人都对。他们看的是同一批蜡笔，所以蜡笔的数量相同：21 支。这一章你会弄明白，为什么两个数的次序从来不会改变乘积，以及为什么这样能让要学的条数减少一半。</p>
+<h3>目标</h3>
+<p>这一章你将学会：</p>
+<ul>
+<li>转动方阵，看出 3 × 7 = 7 × 3；</li>
+<li>说出乘法中的两个数：因数；</li>
+<li>用交换律来学乘法口诀，省一半功夫；</li>
+<li>选择更容易数的次序；</li>
+<li>按其他国家的次序来读乘法。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你已经会 2、5、10 的乘法口诀（<a href="#sec-table-of-two">3.1　2的乘法表</a>、<a href="#sec-table-of-ten">3.2　10的乘法表</a>、<a href="#sec-table-of-five">3.3　5的乘法表</a>）。你会按行和按列数方阵（<a href="#sec-count-by-columns">2.2　按列数</a>）。你知道两个数可以按任意次序相加（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-any-order">S1《谁在前面都一样》</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>交换律（乘法的交换律）对孩子来说并不明显。3 盘、每盘 7 块蛋糕和 7 盘、每盘 3 块蛋糕看起来不一样，但装的蛋糕数量相同。方阵说明了原因：把它转四分之一圈，行就变成了列。有了这条规律，乘法口诀的 100 条就变成了大约 55 条，而 2、5、10 的乘法口诀已经给出了其中很多条。不过，要分清每个次序的不同含义：在应用题里，“3 袋、每袋 7 个”和“7 袋、每袋 3 个”是不同的东西，总数却相同。可以参考这样帮助孩子：用硬币或纽扣摆一个小方阵，数一数，转一下，再数一数。</p>
+</div><h2 id="sec-turn-the-array">4.1　把点子图转一转</h2><p>把 21 个计数片摆成 3 行，每行 7 个，如 <a href="#fig-trn-turn">图 4.2</a> (a) 所示。现在把纸转四分之一圈。计数片在纸上没有移动，但现在它们排成了 7 行，每行 3 个，如 (b) 所示。没有加进计数片，也没有拿走计数片。</p>
+<figure id="fig-trn-turn"><img src="fig/s3-trn-turn.svg" alt="图 4.2" /><figcaption>图 4.2　(a) 3 行，每行 7 个。(b) 同样的点子图转四分之一圈后：7 行，每行 3 个。</figcaption></figure><p>所以两个点子图的计数片数量相同：3 × 7 = 7 × 3。都是 21。</p>
+<div class="box proposition" id="prop-trn-any-order"><div class="label">命题 4.1　按任何顺序相乘</div><p>两个数相乘时，不论哪个数在前，得到的积都相同。例如，3 × 7 = 7 × 3 = 21。我们把这叫作调换规则。</p>
+</div><div class="box proof"><div class="label">为什么这样</div><p>摆一个 3 行、每行 7 个的点子图。它有 3 × 7 个东西。把它转四分之一圈。行变成了列，列变成了行，所以现在它有 7 行，每行 3 个：7 × 3 个东西。转动既没有增加东西，也没有拿走东西，所以两个积相同。这对任何点子图都成立，所以对任何两个数都成立。</p>
+</div><div class="box example" id="ex-trn-big-small"><div class="label">例 4.1　用简便的方法数</div><p>2 × 9 是多少？按 9 数，要数 2 步？那很难。把它调换一下：9 × 2 是 9 的两倍，也就是 18。所以是 2 × 9 = 18。</p>
+</div><div class="box pitfall" id="pit-trn-not-for-minus"><div class="label">易错点 4.1　只适用于乘法和加法</div><p>本说：“我可以把每个加法算式都调换过来。”对于 + 和 ×，顺序不会改变答案。但 7 − 3 = 4，而 3 − 7 不是 4：你不能从 3 个计数片里拿走 7 个。调换规则适用于乘法和加法。</p>
+</div><div class="box check" id="chk-trn-turn"><div class="label">自测 4.1　<a href="#answer-chk-trn-turn">自测答案</a></div><ol>
+<li>4 × 6 = 24。6 × 4 是多少？</li>
+<li>画一个 2 行、每行 5 个的点子图。把它转一转。现在它有几行？</li>
+<li>哪一个更容易数：3 × 10 还是 10 × 3？</li>
+</ol>
+</div><h2 id="sec-name-the-factors">4.2　因数</h2><p>在 3 × 7 = 21 中，数 3 和 7 是<strong>因数</strong>，21 是积。<a href="#fig-trn-factors">图 4.3</a> 展示了点子图边上的因数：一个因数在边上，一个因数在上边。积是点子图中东西的个数。</p>
+<figure id="fig-trn-factors"><img src="fig/s3-trn-factors.svg" alt="图 4.3" /><figcaption>图 4.3　点子图两边的因数是 3 和 7，下面的积是 21。</figcaption></figure><div class="box proposition" id="prop-trn-factors"><div class="label">命题 4.2　交换因数</div><p>你可以交换乘法中的两个因数，积保持不变。</p>
+</div><div class="box proof"><div class="label">为什么这样</div><p>因数是点子图的边。交换它们，就等于把点子图转四分之一圈。根据 <a href="#prop-trn-any-order">命题 4.1</a>，东西的个数保持不变。</p>
+</div><p>一个数可以以不止一种方式成为积。数 12 是 3 × 4，也是 2 × 6 和 1 × 12。在第 2 章中，你用 12 个计数片做过这些点子图（<a href="#sec-make-an-array">2.3　摆成一个阵列</a>）。</p>
+<div class="box example" id="ex-trn-factors-of-ten"><div class="label">例 4.2　10 的因数</div><p>哪些因数的积是 10？从 1 开始一个一个试：1 × 10 = 10、2 × 5 = 10。把它们调换一下：5 × 2 和 10 × 1。10 的因数是 1、2、5 和 10。</p>
+</div><div class="box pitfall" id="pit-trn-same-story"><div class="label">易错点 4.2　积相同，故事不同</div><p>兰兰说：“3 袋 7 颗糖和 7 袋 3 颗糖是一回事。”它们的糖的颗数相同，都是 21。但它们不一样：一个故事里有 3 袋，另一个故事里有 7 袋。积相同，图却不同。</p>
+</div><div class="box check" id="chk-trn-factors"><div class="label">自测 4.2　<a href="#answer-chk-trn-factors">自测答案</a></div><ol>
+<li>说出 5 × 8 = 40 中的因数和积。</li>
+<li>找出两个积是 6 的因数。</li>
+<li>4 是 12 的因数吗？用一个点子图来说明。</li>
+</ol>
+</div><h2 id="sec-half-the-facts">4.3　一半的乘法口诀</h2><p>从 1 到 10 的乘法表有 100 条口诀。要学的口诀很多。调换规则能帮上忙。<a href="#fig-trn-square">图 4.4</a> 展示了正方形里的所有口诀。每条口诀在对角线的另一边都有一个双胞胎：3 × 7 和 7 × 3 在互为镜像的位置上。</p>
+<figure id="fig-trn-square"><img src="fig/s3-trn-square.svg" alt="图 4.4" /><figcaption>图 4.4　从 1 × 1 到 10 × 10 的乘法表。2、5、10 的口诀和它们的双胞胎是深色的。对角线用线框勾了出来。</figcaption></figure><div class="box proposition" id="prop-trn-half"><div class="label">命题 4.3　学一半，懂全部</div><p>如果你知道 3 × 7，你就知道 7 × 3。所以你只需要学对角线一侧的口诀和对角线上的口诀：55 条，而不是 100 条。</p>
+</div><div class="box proof"><div class="label">为什么这样</div><p>对角线下面的一条口诀，比如 7 × 3，它的双胞胎是它上面的 3 × 7，根据 <a href="#prop-trn-any-order">命题 4.1</a>，两者的积相同。在对角线上，两个因数相同，比如 4 × 4：这样的口诀就是它自己的双胞胎。对角线上有 10 条口诀，每侧各有 45 条。所以 10 + 45 = 55 条口诀就能得到全部 100 条。</p>
+</div><p>你已经知道很多口诀了。2、5、10 的乘法表给出正方形中的深色行。它们的双胞胎给出深色列。剩下的口诀在浅色方格里，第 5 章会教它们。</p>
+<div class="box example" id="ex-trn-know-already"><div class="label">例 4.3　你已经知道了</div><p>5 × 7 是多少？那是 5 个 7，你还没学过 7 的乘法表。把它调换一下：7 × 5 是 7 个 5，来自 5 的乘法表，也就是 35。所以是 5 × 7 = 35。</p>
+</div><div class="box pitfall" id="pit-trn-diagonal"><div class="label">易错点 4.3　对角线上的口诀没有双胞胎</div><p>小金以为每条口诀都有一个不同的双胞胎。但 6 × 6 调换过来还是 6 × 6。对角线上的口诀是它们自己的双胞胎，所以每一条都必须单独学。</p>
+</div><div class="box check" id="chk-trn-half"><div class="label">自测 4.3　<a href="#answer-chk-trn-half">自测答案</a></div><ol>
+<li>8 × 2 的双胞胎是什么？它的积是多少？</li>
+<li>说出一条是它自己双胞胎的口诀。</li>
+<li>你知道 10 × 9 = 90。9 × 10 是多少？</li>
+</ol>
+</div><h2 id="sec-easier-order">4.4　选择更容易的次序</h2><p>小金有 5 枚面值 10 的硬币。本有 10 枚面值 5 的硬币。<a href="#fig-trn-coins">图 4.5</a> 把两者都画了出来。谁的钱更多？小金的硬币是 5 个十，也就是 50。本的硬币是 10 个五，也就是 50。他们的钱数相同：5 × 10 = 10 × 5。</p>
+<figure id="fig-trn-coins"><img src="fig/s3-trn-coins.svg" alt="图 4.5" /><figcaption>图 4.5　(a) 小金的 5 枚面值 10 的硬币。(b) 本的 10 枚面值 5 的硬币。两者都值 50。</figcaption></figure><p>算一个乘积时，可以选一个对你来说更容易的次序。10 个 10 个数比 5 个 5 个数容易，数 2 步也比数 9 步容易。</p>
+<div class="box proposition" id="prop-trn-easier"><div class="label">命题 4.4　用更容易的次序</div><p>要求一个乘积，可以把任一个因数作为每步数几个。选一个你熟悉的步子，或者步子更少的次序。</p>
+</div><div class="box proof"><div class="label">为什么这样算是对的</div><p>根据 <a href="#prop-trn-any-order">命题 4.1</a>，两种次序算出的乘积相同。所以答案不受你数数次序的影响。</p>
+</div><div class="box remark" id="rem-trn-two-ways"><div class="label">说明 4.1　两种写法</div><p>本书先写组数：3 盘、每盘 4 块蛋糕，写作 3 × 4。有些书先写每组的数量。比如在日本和越南，3 盘、每盘 4 块蛋糕写作 4 × 3。把 3 行、每行 4 个的方阵转一下，就得到 4 行、每行 3 个，蛋糕还是那些蛋糕。所以无论哪种写法，乘积都是 12（<a href="#prop-trn-any-order">命题 4.1</a>），来自哪种学校的孩子都会得到同一个答案。</p>
+</div><div class="box example" id="ex-trn-ten-sevens"><div class="label">例 4.4　七个十</div><p>一包里有 7 支铅笔，全班有 10 包。那就是 10 × 7。要数 10 次 7 吗？把它转一下：7 × 10 = 70。一共有 70 支铅笔。</p>
+</div><div class="box pitfall" id="pit-trn-story-order"><div class="label">易错点 4.4　先写出题目的意思</div><p>在应用题里，乘法要按题意来写：10 包、每包 7 支，写作 10 × 7。然后可以把它转一下来数。本为这道题写了 7 × 10，接着说有 7 包。要保持题意正确，只在数数时才转。</p>
+</div><h3>游戏：双胞胎卡片</h3>
+<p>这是两人玩的游戏。把 2、3、4、5 的乘法口诀写成卡片，一张卡片写一条，例如 3 × 4 和 4 × 3。两个因数相同的条目不要放进卡片里。把卡片打乱，正面朝下摆好。两人轮流翻开两张卡片。如果它们是一对双胞胎，就说出乘积，并收下这一对。如果不是，就把它们翻回去。收成对数多的人获胜。<a href="#fig-trn-game">图 4.6</a> 画出了一对双胞胎和两张不是双胞胎的卡片。</p>
+<figure id="fig-trn-game"><img src="fig/s3-trn-game.svg" alt="图 4.6" /><figcaption>图 4.6　双胞胎卡片：(a) 一对双胞胎，3 × 4 和 4 × 3；(b) 两张不是双胞胎的卡片，2 × 5 和 5 × 3。</figcaption></figure><div class="box check" id="chk-trn-easier"><div class="label">自测 4.4　<a href="#answer-chk-trn-easier">自测答案</a></div><ol>
+<li>哪一个更容易数：9 × 2 用 2 个 2 个数，还是 2 × 9 用 9 个 9 个数？乘积是多少？</li>
+<li>4 枚面值 10 的硬币和 10 枚面值 4 的硬币，哪一个更值钱？</li>
+<li>把“6 盒、每盒 5 个鸡蛋”写成一个乘法，再用更容易的次序求出它。</li>
+</ol>
+</div><h2 id="part-4-summary">本章小结</h2><ul>
+<li>在这一章开头，兰兰看到 3 行 7 支蜡笔，本看到 7 行 3 支。两人都对：一共有 21 支蜡笔。</li>
+<li>把一个阵列转四分之一圈，它的行就变成了列。所以你可以按任意顺序相乘：3 × 7 = 7 × 3（<a href="#prop-trn-any-order">命题 4.1</a>）。</li>
+<li>相乘的两个数是因数。把它们交换，积不变（<a href="#prop-trn-factors">命题 4.2</a>）。</li>
+<li>用交换折回规律，55 个算式就能给出乘法表中的所有 100 个算式（<a href="#prop-trn-half">命题 4.3</a>）。</li>
+<li>按更容易的顺序数，但按故事本身的顺序写（<a href="#prop-trn-easier">命题 4.4</a>）。</li>
+</ul>
+<h2 id="part-4-exercises">练习</h2><div class="box exercise" id="exr-trn-pictures"><div class="label">练习 4.1　<a href="#solution-exr-trn-pictures">解答</a></div><p>为 <a href="#fig-trn-practice">图 4.7</a> 中的每个方阵写出两个乘法，并求出乘积。</p>
+</div><figure id="fig-trn-practice"><img src="fig/s3-trn-practice.svg" alt="图 4.7" /><figcaption>图 4.7　四个方阵：(a)、(b)、(c) 和 (d)。</figcaption></figure><div class="box exercise" id="exr-trn-twins"><div class="label">练习 4.2　<a href="#solution-exr-trn-twins">解答</a></div><p>写出每条算式的双胞胎，并写出它的乘积。(a) 2 × 7 = 14 (b) 5 × 9 = 45 (c) 10 × 4 = 40</p>
+</div><div class="box exercise" id="exr-trn-fill"><div class="label">练习 4.3　<a href="#solution-exr-trn-fill">解答</a></div><p>填空：6 × 2 = 2 × □，3 × 5 = □ × 3，8 × 10 = 10 × □。</p>
+</div><div class="box exercise" id="exr-trn-name"><div class="label">练习 4.4　<a href="#solution-exr-trn-name">解答</a></div><p>在 6 × 3 = 18 中，哪些数是因数，哪个数是乘积？</p>
+</div><div class="box exercise" id="exr-trn-true"><div class="label">练习 4.5　<a href="#solution-exr-trn-true">解答</a></div><p>对还是错？(a) 4 × 5 = 5 × 4 (b) 9 − 2 = 2 − 9 (c) 3 + 8 = 8 + 3</p>
+</div><div class="box exercise" id="exr-trn-easy"><div class="label">练习 4.6　<a href="#solution-exr-trn-easy">解答</a></div><p>用更容易的次序求出每个乘积。(a) 2 × 8 (b) 5 × 6 (c) 10 × 9</p>
+</div><div class="box exercise" id="exr-trn-factors-twelve"><div class="label">练习 4.7　<a href="#solution-exr-trn-factors-twelve">解答</a></div><p>找出乘积是 12 的所有因数对。</p>
+</div><div class="box exercise" id="exr-trn-cars"><div class="label">练习 4.8　<a href="#solution-exr-trn-cars">解答</a></div><p>停车场里有 4 行，每行 9 辆车。本每步数 4 个。他数了多少步？一共有多少辆车？用 9 × 4。</p>
+</div><div class="box exercise" id="exr-trn-same-money"><div class="label">练习 4.9　<a href="#solution-exr-trn-same-money">解答</a></div><p>小金有 7 袋弹珠，每袋 2 颗。兰兰有 2 袋弹珠，每袋 7 颗。谁的弹珠更多？用交换律解释。</p>
+</div><div class="box exercise" id="exr-trn-how-many"><div class="label">练习 4.10　<a href="#solution-exr-trn-how-many">解答</a></div><p>乘法表里有多少条算式的乘积是 20？把它们说出来。</p>
+</div><div class="box exercise" id="exr-trn-story"><div class="label">练习 4.11　<a href="#solution-exr-trn-story">解答</a></div><p>为 4 × 6 写一道应用题，为 6 × 4 写一道应用题。这两道题一样吗？乘积一样吗？</p>
+</div><div class="box exercise" id="exr-trn-diagonal"><div class="label">练习 4.12　<a href="#solution-exr-trn-diagonal">解答</a></div><p>写出乘法表对角线上 10 条算式。其中哪些你从 2、5、10 的乘法口诀里已经知道了？</p>
+</div><div class="box exercise" id="exr-trn-prime-one"><div class="label">练习 4.13　<a href="#solution-exr-trn-prime-one">解答</a></div><p>在 10 到 20 之间找一个数，它的因数只有 1 和它本身。用计数器摆一摆，说明它只能摆成一行。</p>
+</div><div class="box exercise" id="exr-trn-why"><div class="label">练习 4.14　<a href="#solution-exr-trn-why">解答</a></div><p>本说：“3 × 7 = 7 × 3，因为我检查过了。”兰兰说：“它对所有数都成立。”兰兰怎样说明它对所有数都成立，而不只是对 3 和 7 成立？</p>
+</div><h3>讨论一下</h3>
+<ul>
+<li>为什么把方阵转一下，不会改变里面东西的数量？</li>
+<li>“3 袋、每袋 7 个”和“7 袋、每袋 3 个”一样吗？哪里一样，哪里不一样？</li>
+<li>做减法时，次序重要吗？用计数器讨论一下。</li>
+</ul>
+<h2 id="part-4-solutions">答案与解法</h2><div class="box answer" id="answer-chk-trn-turn"><div class="label"><a href="#chk-trn-turn">自测 4.1</a> · 自测答案</div><ol>
+<li>6 × 4 = 24.</li>
+<li>2 行 5 个转过来，就是 5 行 2 个。现在它有 5 行。</li>
+<li>3 × 10：数 3 步十，10、20、30。两个都是 30。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-trn-factors"><div class="label"><a href="#chk-trn-factors">自测 4.2</a> · 自测答案</div><ol>
+<li>因数是 5 和 8。积是 40。</li>
+<li>例如，2 和 3，或者 1 和 6。</li>
+<li>是的。12 个计数物排成一个 3 行 4 列的长方形阵列。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-trn-half"><div class="label"><a href="#chk-trn-half">自测 4.3</a> · 自测答案</div><ol>
+<li>另一个因数是 2 × 8。积是 16。</li>
+<li>例如，5 × 5。</li>
+<li>9 × 10 = 90.</li>
+</ol>
+</div><div class="box answer" id="answer-chk-trn-easier"><div class="label"><a href="#chk-trn-easier">自测 4.4</a> · 自测答案</div><ol>
+<li>用 9 × 2，两个两个地数更容易，因为 9 个 2 就是 9 的 2 倍。积是 18。</li>
+<li>它们的值相同：4 × 10 = 40 和 10 × 4 = 40。</li>
+<li>6 × 5。按更容易的顺序算，五个五个地数，数 6 步：5、10、15、20、25、30。所以有 30 个鸡蛋。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-trn-pictures"><div class="label"><a href="#exr-trn-pictures">练习 4.1</a> · 解答</div><p>(a) 2 × 8 = 16 和 8 × 2 = 16。(b) 4 × 5 = 20 和 5 × 4 = 20。(c) 3 × 6 = 18 和 6 × 3 = 18。(d) 1 × 7 = 7 和 7 × 1 = 7。</p>
+</div><div class="box solution" id="solution-exr-trn-twins"><div class="label"><a href="#exr-trn-twins">练习 4.2</a> · 解答</div><p>(a) 7 × 2 = 14 (b) 9 × 5 = 45 (c) 4 × 10 = 40</p>
+</div><div class="box solution" id="solution-exr-trn-fill"><div class="label"><a href="#exr-trn-fill">练习 4.3</a> · 解答</div><p>6、5 和 8。</p>
+</div><div class="box solution" id="solution-exr-trn-name"><div class="label"><a href="#exr-trn-name">练习 4.4</a> · 解答</div><p>因数是 6 和 3。积是 18。</p>
+</div><div class="box solution" id="solution-exr-trn-true"><div class="label"><a href="#exr-trn-true">练习 4.5</a> · 解答</div><p>(a) 对。(b) 错：9 − 2 = 7，而且你不能从 2 里取出 9 个。(c) 对。</p>
+</div><div class="box solution" id="solution-exr-trn-easy"><div class="label"><a href="#exr-trn-easy">练习 4.6</a> · 解答</div><p>(a) 8 × 2 = 16，8 的 2 倍。(b) 6 × 5 = 30，6 × 10 的一半。(c) 9 × 10 = 90，9 个十。</p>
+</div><div class="box solution" id="solution-exr-trn-factors-twelve"><div class="label"><a href="#exr-trn-factors-twelve">练习 4.7</a> · 解答</div><p>1 和 12，2 和 6，3 和 4。每一对按两种顺序都成立。</p>
+</div><div class="box solution" id="solution-exr-trn-cars"><div class="label"><a href="#exr-trn-cars">练习 4.8</a> · 解答</div><p>他走 9 步，每步 4 个：4、8、12、16、20、24、28、32、36。有 36 辆小汽车，而且 4 × 9 = 9 × 4 = 36。</p>
+</div><div class="box solution" id="solution-exr-trn-same-money"><div class="label"><a href="#exr-trn-same-money">练习 4.9</a> · 解答</div><p>他们的弹珠数一样：7 × 2 = 14 和 2 × 7 = 14，根据交换规律的折回转换。</p>
+</div><div class="box solution" id="solution-exr-trn-how-many"><div class="label"><a href="#exr-trn-how-many">练习 4.10</a> · 解答</div><p>四个算式：2 × 10、10 × 2、4 × 5 和 5 × 4。</p>
+</div><div class="box solution" id="solution-exr-trn-story"><div class="label"><a href="#exr-trn-story">练习 4.11</a> · 解答</div><p>例如：4 个盒子，每盒 6 个鸡蛋；还有 6 个盘子，每盘 4 块蛋糕。故事不同，但两个积都是 24。</p>
+</div><div class="box solution" id="solution-exr-trn-diagonal"><div class="label"><a href="#exr-trn-diagonal">练习 4.12</a> · 解答</div><p>1 × 1 = 1、2 × 2 = 4、3 × 3 = 9、4 × 4 = 16、5 × 5 = 25、6 × 6 = 36、7 × 7 = 49、8 × 8 = 64、9 × 9 = 81、10 × 10 = 100。从 2 的乘法表、5 的乘法表和 10 的乘法表中，你知道 2 × 2、5 × 5 和 10 × 10。你还知道 1 × 1。</p>
+</div><div class="box solution" id="solution-exr-trn-prime-one"><div class="label"><a href="#exr-trn-prime-one">练习 4.13</a> · 解答</div><p>例如 13。按 2 个一行排，剩 1 个；按 3 个一行排，剩 1 个；按 4 个一行排，剩 1 个；按 5 个一行排，剩 3 个；按 6 个一行排，剩 1 个；再长的行只能排满一行。所以 13 只能排成一行 13 个。11、17 和 19 也可以。</p>
+</div><div class="box solution" id="solution-exr-trn-why"><div class="label"><a href="#exr-trn-why">练习 4.14</a> · 解答</div><p>她可以摆出一个阵列，行数和列数可以是任意多，再把它转四分之一圈。行变成了列，没有增加或减少任何东西。这个理由不依赖于具体的数，所以对所有数都成立。</p>
+</div><h2 id="part-4-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？大约 2300 年前，希腊老师欧几里得写了一本著名的数学书《几何原本》。他在书里证明了，两个数无论按哪种次序相乘，得到的数都相同 <a href="#ref-joyce1996vii16">〔8〕</a>。他不因为一条规律对几个数成立就相信它。他要的是对所有数都成立的理由，就像这一章里转动方阵那样。</p>
+</div><h3>以后会用到</h3>
+<p>每次做乘法都会用到交换律。在第 5 章，它把 3 到 9 的乘法口诀要学的内容减少了一半。在第 8 章，它让你可以写 3 × 40 或 40 × 3，哪个容易就写哪个。到了以后，你会遇到次序确实重要的乘法，比如先把一个图形转一下，再把它翻过来。</p>
+<h3>给陪孩子阅读的成人</h3>
+<p>孩子常常检查两三条算式后就接受交换律，但检查不能算理由。转动方阵是一个对所有数对都成立的理由 <a href="#ref-vandewalle2019">〔1〕</a>。请孩子用计数器解释为什么 4 × 9 等于 9 × 4，不要数数。同时，要保留每种次序的含义：在应用题里，组数和每组的数量是不同的东西。这条规律只说明总数相同。</p>
+</section><section id="c5"><h1 id="part-5-index">第 5 章　3、4、6、7、8和9的乘法表</h1><p>本给娃娃屋做桌子。每张桌子有4条腿，他做了7张，如<a href="#fig-mt-opening">图 5.1</a>。他问：“我得锯多少条腿？”他还不知道7 × 4。兰兰说：“先看前面的腿。每张桌子前面有2条，所以是7 × 2 = 14。后面的腿也是14条。所以14 + 14 = 28。”</p>
+<figure id="fig-mt-opening"><img src="fig/s3-mt-opening.svg" alt="图 5.1" /><figcaption>图 5.1　娃娃屋的7张桌子，每张有4条腿。</figcaption></figure><p>兰兰没有把28条腿全都数一遍。她用了已经会的2的乘法表，再把它加倍。这一章里，你要用同样的方法，从已经会的算式学出别的乘法表。</p>
+<h3>学习目标</h3>
+<p>这一章你要学会：</p>
+<ul>
+<li>把4的乘法表看作2的乘法表的加倍；</li>
+<li>把8的乘法表看作4的乘法表的加倍；</li>
+<li>从2的乘法表学出3的乘法表，把6的乘法表看作3的乘法表的加倍；</li>
+<li>从10的乘法表学出9的乘法表；</li>
+<li>看出7的乘法表只有一道新算式。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你会2、5和10的乘法表（<a href="#sec-table-of-two">3.1　2的乘法表</a>，<a href="#sec-table-of-ten">3.2　10的乘法表</a>，<a href="#sec-table-of-five">3.3　5的乘法表</a>）。你知道积可以反过来写，如3 × 7 = 7 × 3（<a href="#sec-turn-the-array">4.1　把点子图转一转</a>）。你会做加倍，如14 + 14（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-zero-and-doubles">S1《加零和两个相同的数相加》</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>这一章学完到10 × 10的乘法表。每个新乘法表都靠一个旧的乘法表：4是2的加倍，8是4的加倍，3是2再加一组，6是3的加倍，9是10少一组。用反过来想的方法，7的乘法表只有一道新算式，7 × 7 = 49。记住这些算式要花好几个星期的短时间练习，不是一个晚上就能学会的。常见的错误是加倍时出小差错，比如28 + 28 = 46，以及把相邻的算式弄混，比如7 × 8和6 × 9。怎么帮忙：孩子忘了一道算式时，就问：“你会的哪道算式跟它比较近？”</p>
+</div><h2 id="sec-table-of-four">5.1　4 的乘法表</h2><p>6 × 4 是 6 组 4。把它们排成 6 行 4 列，再把每一行从中间分开，如 <a href="#fig-mt-fours">图 5.2</a> 所示。左半边是 6 行 2 列，等于 6 × 2 = 12。右半边也是 6 行 2 列。所以 6 × 4 = 12 + 12 = 24。</p>
+<figure id="fig-mt-fours"><img src="fig/s3-mt-fours.svg" alt="图 5.2" /><figcaption>图 5.2　6 行 4 列，分成两半，每半是 6 行 2 列。</figcaption></figure><div class="box proposition" id="prop-mt-fours"><div class="label">命题 5.1　4 的乘法表是 2 的倍数再翻倍</div><p>一个数乘 4，就是这个数乘 2 的 2 倍。先把这个数翻倍，再翻倍一次。例如，7 × 4：7 的 2 倍是 14，14 的 2 倍是 28。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>一组 4 是两组 2。所以 7 组 4 就是 7 组 2 和另外 7 组 2。也就是 7 × 2 再加 7 × 2，即 7 × 2 的 2 倍。</p>
+</div><div class="box example" id="ex-mt-chairs"><div class="label">例 5.1　椅子的腿</div><p>一个房间里有 9 把椅子，每把椅子有 4 条腿。9 × 2 = 18，18 的 2 倍是 18 + 18 = 36。所以一共有 36 条腿。</p>
+</div><div class="box pitfall" id="pit-mt-double-twice"><div class="label">易错点 5.1　翻倍两次</div><p>小金说：“7 × 4 = 14。”她只把 7 翻倍了一次。但 14 是 7 × 2。要算 7 × 4，需要再翻倍一次：14 + 14 = 28。</p>
+</div><div class="box check" id="chk-mt-fours"><div class="label">自测 5.1　<a href="#answer-chk-mt-fours">自测答案</a></div><ol>
+<li>用翻倍两次的方法求 3 × 4、5 × 4 和 8 × 4。</li>
+<li>一辆小汽车有 4 个车轮。6 辆小汽车有多少个车轮？</li>
+<li>从 1 × 4 到 10 × 4，背出 4 的乘法表。</li>
+</ol>
+</div><h2 id="sec-table-of-eight">5.2　8 的乘法表</h2><p>一组 8 就是两组 4。所以，8 的乘法表是从 4 的乘法表得来的，就像 4 的乘法表是从 2 的乘法表得来的一样。<a href="#fig-mt-eights">图 5.3</a> 显示了 3 组 2，然后是 3 组 4，再然后是 3 组 8。每一行的小方格数都是上面一行的两倍。</p>
+<figure id="fig-mt-eights"><img src="fig/s3-mt-eights.svg" alt="图 5.3" /><figcaption>图 5.3　翻倍三次：3 × 2 = 6、3 × 4 = 12 和 3 × 8 = 24。</figcaption></figure><div class="box proposition" id="prop-mt-eights"><div class="label">命题 5.2　8 是 4 的两倍</div><p>一个数乘 8，就是这个数乘 4 的两倍。所以要翻倍三次。例如 3 × 8：把 3 翻倍得到 6，把 6 翻倍得到 12，再把 12 翻倍得到 24。</p>
+</div><div class="box proof"><div class="label">为什么这样做是对的</div><p>一组 8 就是两组 4。所以 3 组 8 就是 3 组 4，再加 3 组 4。那是 3 × 4 的两倍。而 3 × 4 是 3 × 2 的两倍，后者又是 3 的两倍。</p>
+</div><div class="box example" id="ex-mt-octopus"><div class="label">例 5.2　章鱼的腕</div><p>一只章鱼有 8 条腕。7 只章鱼有多少条腕？把 7 翻倍得到 14，把 14 翻倍得到 28，再把 28 翻倍得到 56。所以是 7 × 8 = 56 条腕。</p>
+</div><div class="box pitfall" id="pit-mt-double-tens"><div class="label">易错点 5.2　给大数翻倍</div><p>本把 28 翻倍，写成了 416。他把 2 个十翻倍得到 4（即 4 个十），把 8 个一翻倍得到 16，然后把 4 和 16 并排写在一起。可是 4 个十和 16 个一合起来是 40 + 16 = 56。</p>
+</div><div class="box check" id="chk-mt-eights"><div class="label">自测 5.2　<a href="#answer-chk-mt-eights">自测答案</a></div><ol>
+<li>求 2 × 8、5 × 8 和 6 × 8。</li>
+<li>一只蜘蛛有 8 条腿。4 只蜘蛛有多少条腿？</li>
+<li>先把 24 翻倍，再把 48 翻倍。</li>
+</ol>
+</div><h2 id="sec-tables-of-three-and-six">5.3　3 和 6 的乘法表</h2><p>一辆三轮车有 3 个轮子。5 辆三轮车有 5 × 3 个轮子。在 <a href="#fig-mt-threes">图 5.4</a> (a) 中，5 组 3 排成 5 行。前两列是 5 行 2，也就是 5 × 2 = 10。最后一列再多 5。所以 5 × 3 = 10 + 5 = 15。</p>
+<figure id="fig-mt-threes"><img src="fig/s3-mt-threes.svg" alt="图 5.4" /><figcaption>图 5.4　(a) 5 行 3 等于 5 行 2 再多 5。(b) 5 行 6 是 5 行 3 的两半。</figcaption></figure><div class="box proposition" id="prop-mt-threes"><div class="label">命题 5.3　乘 3 是乘 2 再多一组</div><p>一个数乘 3，等于这个数乘 2，再加这个数一次。例如，5 × 3 = 5 × 2 + 5 = 10 + 5 = 15。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>一组 3 是一组 2 再多一个东西。所以 5 组 3 就是 5 组 2，再多 5 个东西，每组各多出 1 个。</p>
+</div><p>一组 6 是两组 3。在 <a href="#fig-mt-threes">图 5.4</a> (b) 中，5 行 6 分成两半，每一半都是 5 行 3。所以 5 × 6 = 15 + 15 = 30。</p>
+<div class="box proposition" id="prop-mt-sixes"><div class="label">命题 5.4　乘 6 是把乘 3 加倍</div><p>同一个数乘 6，得到的积是乘 3 时的两倍。例如，4 × 6 是 4 × 3 = 12 的两倍，所以前一个算式的结果是 24。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>一组 6 是两组 3。所以 4 组 6 就是 4 组 3 再加 4 组 3：也就是 4 × 3 的 2 倍。</p>
+</div><div class="box example" id="ex-mt-ladybirds"><div class="label">例 5.3　瓢虫的腿</div><p>一只瓢虫有 6 条腿。7 只瓢虫有多少条腿？先算 7 × 3 = 14 + 7 = 21。再把它加倍：21 + 21 = 42。所以 7 × 6 = 42。</p>
+</div><div class="box pitfall" id="pit-mt-six-sixes"><div class="label">易错点 5.3　六个六不是十二</div><p>兰兰写了 6 × 6 = 12。但 12 是 6 + 6，也就是两个六。六个六是 6 × 3 = 18，把它加倍得到 18 + 18 = 36。</p>
+</div><div class="box check" id="chk-mt-threes"><div class="label">自测 5.3　<a href="#answer-chk-mt-threes">自测答案</a></div><ol>
+<li>求 4 × 3、7 × 3 和 9 × 3。</li>
+<li>求 3 × 6、8 × 6 和 9 × 6。</li>
+<li>8 辆三轮车有多少个轮子？</li>
+</ol>
+</div><h2 id="sec-table-of-nine">5.4　9的乘法表</h2><p>9比10少1。所以4个9就是4个10，从每组里拿走一个。在<a href="#fig-mt-nines">图 5.5</a>（a）中，有4根10的长条，每根长条最上面的一格是白色的。这些长条一共有4 × 10 = 40格，其中有4格是白色的。所以4 × 9 = 40 − 4 = 36。</p>
+<figure id="fig-mt-nines"><img src="fig/s3-mt-nines.svg" alt="图 5.5" /><figcaption>图 5.5　（a）4根表示10的长条，每根留一格白色：4 × 9 = 40 − 4 = 36。（b）9的乘法表。</figcaption></figure><div class="box proposition" id="prop-mt-nines"><div class="label">命题 5.5　9就是10减去一组</div><p>一个数乘9，就是这个数乘10再减去这个数。例如，6 × 9 = 60 − 6 = 54。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>一组9就是一组10拿走一样东西。所以6组9就是6组10拿走6样东西，每组拿走一个。</p>
+</div><p>看<a href="#fig-mt-nines">图 5.5</a>（b）中9的乘法表。每往下一行，十位上的数字加1，个位上的数字减1。在10 × 9以内的积中，两个数字加起来都等于9：36里的3 + 6 = 9，54里的5 + 4 = 9。</p>
+<div class="box example" id="ex-mt-boxes-of-nine"><div class="label">例 5.4　装鸡蛋的盒子</div><p>一盒装9个鸡蛋。8盒里有几个鸡蛋？8 × 10 = 80，还有80 − 8 = 72。所以有72个鸡蛋。检查一下数字：7 + 2 = 9。</p>
+</div><div class="box pitfall" id="pit-mt-take-one"><div class="label">易错点 5.4　要减去这个数，不是减1</div><p>本写成6 × 9 = 59。他从60里减去了1。但是6组每组都少了一样东西，所以要减去6：60 − 6 = 54。</p>
+</div><h3>游戏：四子成行</h3>
+<p>这是两人玩的游戏。棋盘上有4行、每行4个积，还有两摞卡片，上面写着3到9的数。每人拿一种颜色的棋子。从每摞卡片中各翻开一张，把两个数相乘。如果积在棋盘上，就在那一格放一枚棋子。谁先让自己的4枚棋子在横向、纵向或斜向连成一行，谁就赢。<a href="#fig-mt-game">图 5.6</a>显示的是游戏进行到一半时的棋盘。</p>
+<figure id="fig-mt-game"><img src="fig/s3-mt-game.svg" alt="图 5.6" /><figcaption>图 5.6　四子成行：兰兰用深色棋子，本用白色棋子。</figcaption></figure><div class="box check" id="chk-mt-nines"><div class="label">自测 5.4　<a href="#answer-chk-mt-nines">自测答案</a></div><ol>
+<li>从十位来求3 × 9、7 × 9和9 × 9。</li>
+<li>46在9的乘法表里吗？把它的两个数字加起来看看。</li>
+<li>从1 × 9到10 × 9背诵9的乘法表。</li>
+</ol>
+</div><h2 id="sec-weeks-and-sevens">5.5　7的乘法表</h2><p>一星期有7天。<a href="#fig-mt-sevens">图 5.7</a>显示日历上的5个星期，每星期一行。每星期的最后一天是深色的：7、14、21、28和35。这些就是1 × 7到5 × 7的积。</p>
+<figure id="fig-mt-sevens"><img src="fig/s3-mt-sevens.svg" alt="图 5.7" /><figcaption>图 5.7　5个星期的日历。每星期的最后一天都是7的倍数（积）。</figcaption></figure><p>7的乘法表大部分你已经会了。把每道算式反过来看：3 × 7 = 7 × 3，而7 × 3在3的乘法表里。</p>
+<div class="box proposition" id="prop-mt-sevens"><div class="label">命题 5.6　7的乘法表只有一个新算式</div><p>等你学会了2、3、4、5、6、8、9和10的乘法表，7的乘法表里就只剩一道算式不会了。这道新算式是7 × 7 = 49。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>拿一道7的算式来说，比如8 × 7。把它反过来：8 × 7 = 7 × 8，而7 × 8在8的乘法表里。同样的道理，跟1、2、3、4、5、6、9和10有关的算式都在别的乘法表里。只有7 × 7反过来还是它自己，所以它是新算式。</p>
+</div><div class="box example" id="ex-mt-six-weeks"><div class="label">例 5.5　六个月（六周）</div><p>暑假有6个星期长。那是多少天？6 × 7 = 7 × 6，再从6的乘法表里知道7 × 6 = 42。所以假期是42天。</p>
+</div><div class="box pitfall" id="pit-mt-neighbours"><div class="label">易错点 5.5　乘法表里的相邻算式</div><p>小金说：“7 × 8 = 54。”但是54是6 × 9。要检查的话，用加倍：7 × 2 = 14，7 × 4 = 28，7 × 8 = 56。</p>
+</div><div class="box check" id="chk-mt-sevens"><div class="label">自测 5.5　<a href="#answer-chk-mt-sevens">自测答案</a></div><ol>
+<li>把算式反过来，求出4 × 7和9 × 7。</li>
+<li>3个星期有几天？5个星期呢？</li>
+<li>从1 × 7到10 × 7背诵7的乘法表。</li>
+</ol>
+</div><h2 id="part-5-summary">本章小结</h2><ul>
+<li>在本章开头，兰兰用 7 × 2 的加倍求出了 7 × 4：14 + 14 = 28。</li>
+<li>一个数乘4，就是这个数乘2的加倍（<a href="#prop-mt-fours">命题 5.1</a>）。</li>
+<li>一个数乘8，就是这个数乘4的加倍，所以要加倍三次（<a href="#prop-mt-eights">命题 5.2</a>）。</li>
+<li>一个数乘3，就是这个数乘2，再加上这个数（<a href="#prop-mt-threes">命题 5.3</a>）。</li>
+<li>一个数乘6，就是这个数乘3的加倍（<a href="#prop-mt-sixes">命题 5.4</a>）。</li>
+<li>一个数乘9，就是这个数乘10，再减去这个数（<a href="#prop-mt-nines">命题 5.5</a>）。</li>
+<li>有了交换律，7的乘法表里唯一的新乘法结果就是 7 × 7 = 49（<a href="#prop-mt-sevens">命题 5.6</a>）。</li>
+</ul>
+<h2 id="part-5-exercises">练习</h2><div class="box exercise" id="exr-mt-pictures"><div class="label">练习 5.1　<a href="#solution-exr-mt-pictures">解答</a></div><p>看<a href="#fig-mt-practice">图 5.8</a>中的每幅图，写一道乘法算式，并求出积。</p>
+</div><figure id="fig-mt-practice"><img src="fig/s3-mt-practice.svg" alt="图 5.8" /><figcaption>图 5.8　四幅图，画的是放着棋子的盘子：（a）、（b）、（c）和（d）。</figcaption></figure><div class="box exercise" id="exr-mt-fill-fours"><div class="label">练习 5.2　<a href="#solution-exr-mt-fill-fours">解答</a></div><p>填空：2 × 4 = □，4 × 4 = □，6 × 4 = □，9 × 4 = □。</p>
+</div><div class="box exercise" id="exr-mt-fill-threes"><div class="label">练习 5.3　<a href="#solution-exr-mt-fill-threes">解答</a></div><p>填空：3 × 3 = □，6 × 3 = □，8 × 3 = □，10 × 3 = □。</p>
+</div><div class="box exercise" id="exr-mt-fill-nines"><div class="label">练习 5.4　<a href="#solution-exr-mt-fill-nines">解答</a></div><p>填空：2 × 9 = □，4 × 9 = □，5 × 9 = □，8 × 9 = □。</p>
+</div><div class="box exercise" id="exr-mt-days"><div class="label">练习 5.5　<a href="#solution-exr-mt-days">解答</a></div><p>2个星期有几天？4个星期呢？10个星期呢？</p>
+</div><div class="box exercise" id="exr-mt-legs-of-stools"><div class="label">练习 5.6　<a href="#solution-exr-mt-legs-of-stools">解答</a></div><p>一张凳子有3条腿。6张凳子一共有多少条腿？</p>
+</div><div class="box exercise" id="exr-mt-doubling-chain"><div class="label">练习 5.7　<a href="#solution-exr-mt-doubling-chain">解答</a></div><p>填空，完成这个链：6 × 2 = □，6 × 4 = □，6 × 8 = □。每一步是做什么？</p>
+</div><div class="box exercise" id="exr-mt-from-threes"><div class="label">练习 5.8　<a href="#solution-exr-mt-from-threes">解答</a></div><p>用8 × 3 = 24求8 × 6。再用8 × 6求6 × 8。</p>
+</div><div class="box exercise" id="exr-mt-nine-digits"><div class="label">练习 5.9　<a href="#solution-exr-mt-nine-digits">解答</a></div><p>这些数里哪些在9的乘法表里：27、45、52、63、81？先用两个数字相加，再用十位检查。</p>
+</div><div class="box exercise" id="exr-mt-octopus-arms"><div class="label">练习 5.10　<a href="#solution-exr-mt-octopus-arms">解答</a></div><p>章鱼有8条腕(8条触手)。海洋中心有6只章鱼。一共有多少条触手？</p>
+</div><div class="box exercise" id="exr-mt-find-the-error"><div class="label">练习 5.11　<a href="#solution-exr-mt-find-the-error">解答</a></div><p>本写成7 × 6 = 48。找出他的错误，再用3的乘法表求出正确的积。</p>
+</div><div class="box exercise" id="exr-mt-missing-factor"><div class="label">练习 5.12　<a href="#solution-exr-mt-missing-factor">解答</a></div><p>填出缺少的因数：□ × 4 = 32，□ × 9 = 63，7 × □ = 42。</p>
+</div><div class="box exercise" id="exr-mt-eggs-and-boxes"><div class="label">练习 5.13　<a href="#solution-exr-mt-eggs-and-boxes">解答</a></div><p>鸡蛋有6个一盒的，也有9个一盒的。小金买了3盒6个装的，又买了2盒9个装的。她一共买了多少个鸡蛋？</p>
+</div><div class="box exercise" id="exr-mt-two-ways"><div class="label">练习 5.14　<a href="#solution-exr-mt-two-ways">解答</a></div><p>用两种方法求8 × 9：从9 × 4用8的加倍来算，再用十组减去一组来算。两种方法得到的积一样吗？</p>
+</div><div class="box exercise" id="exr-mt-new-facts"><div class="label">练习 5.15　<a href="#solution-exr-mt-new-facts">解答</a></div><p>兰兰会2、5和10的乘法表。在3的乘法表里，从1 × 3到10 × 3，哪些算式对她来说是新的？用反过来想的方法。</p>
+</div><h3>说一说</h3>
+<ul>
+<li>你觉得哪个乘法表最难？你已经会的哪道算式能帮你学它？</li>
+<li>为什么加倍三次和乘8一样？</li>
+<li>你在家里或学校里，在哪里见过3个、4个、6个、7个、8个或9个一组的东西？</li>
+</ul>
+<h2 id="part-5-solutions">答案与解法</h2><div class="box answer" id="answer-chk-mt-fours"><div class="label"><a href="#chk-mt-fours">自测 5.1</a> · 自测答案</div><ol>
+<li>3 × 4：3加倍是6，6加倍是12。5 × 4：10，然后是20。8 × 4：16，然后是32。</li>
+<li>6 × 4 = 24 个轮子。</li>
+<li>4, 8, 12, 16, 20, 24, 28, 32, 36, 40.</li>
+</ol>
+</div><div class="box answer" id="answer-chk-mt-eights"><div class="label"><a href="#chk-mt-eights">自测 5.2</a> · 自测答案</div><ol>
+<li>2 × 8 = 16, 5 × 8 = 40, 6 × 8 = 48.</li>
+<li>4 × 8 = 32 条腿。</li>
+<li>24加倍是48，48加倍是96。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-mt-threes"><div class="label"><a href="#chk-mt-threes">自测 5.3</a> · 自测答案</div><ol>
+<li>4 × 3 = 8 + 4 = 12, 7 × 3 = 14 + 7 = 21, 9 × 3 = 18 + 9 = 27.</li>
+<li>3 × 6 = 9 + 9 = 18, 8 × 6 = 24 + 24 = 48, 9 × 6 = 27 + 27 = 54.</li>
+<li>8 × 3 = 24 个轮子。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-mt-nines"><div class="label"><a href="#chk-mt-nines">自测 5.4</a> · 自测答案</div><ol>
+<li>3 × 9 = 30 − 3 = 27, 7 × 9 = 70 − 7 = 63, 9 × 9 = 90 − 9 = 81.</li>
+<li>不对。是 4 + 6 = 10，不是9。还有 5 × 9 = 45 和 6 × 9 = 54，所以46在两个积的中间。</li>
+<li>9, 18, 27, 36, 45, 54, 63, 72, 81, 90.</li>
+</ol>
+</div><div class="box answer" id="answer-chk-mt-sevens"><div class="label"><a href="#chk-mt-sevens">自测 5.5</a> · 自测答案</div><ol>
+<li>4 × 7 = 7 × 4 = 28 和 9 × 7 = 7 × 9 = 63。</li>
+<li>3 × 7 = 21 天和 5 × 7 = 35 天。</li>
+<li>7, 14, 21, 28, 35, 42, 49, 56, 63, 70.</li>
+</ol>
+</div><div class="box solution" id="solution-exr-mt-pictures"><div class="label"><a href="#exr-mt-pictures">练习 5.1</a> · 解答</div><p>(a) 6盘，每盘4个：6 × 4 = 24。(b) 4盘，每盘6个：4 × 6 = 24。(c) 3盘，每盘9个：3 × 9 = 27。(d) 5盘，每盘7个：5 × 7 = 35。</p>
+</div><div class="box solution" id="solution-exr-mt-fill-fours"><div class="label"><a href="#exr-mt-fill-fours">练习 5.2</a> · 解答</div><p>8, 16, 24, 36.</p>
+</div><div class="box solution" id="solution-exr-mt-fill-threes"><div class="label"><a href="#exr-mt-fill-threes">练习 5.3</a> · 解答</div><p>9, 18, 24, 30.</p>
+</div><div class="box solution" id="solution-exr-mt-fill-nines"><div class="label"><a href="#exr-mt-fill-nines">练习 5.4</a> · 解答</div><p>18, 36, 45, 72.</p>
+</div><div class="box solution" id="solution-exr-mt-days"><div class="label"><a href="#exr-mt-days">练习 5.5</a> · 解答</div><p>2 × 7 = 14 天、4 × 7 = 28 天和 10 × 7 = 70 天。</p>
+</div><div class="box solution" id="solution-exr-mt-legs-of-stools"><div class="label"><a href="#exr-mt-legs-of-stools">练习 5.6</a> · 解答</div><p>6 × 3 = 12 + 6 = 18 条腿。</p>
+</div><div class="box solution" id="solution-exr-mt-doubling-chain"><div class="label"><a href="#exr-mt-doubling-chain">练习 5.7</a> · 解答</div><p>12，24，48。每一步都把积加倍，因为第二个乘数加倍了。</p>
+</div><div class="box solution" id="solution-exr-mt-from-threes"><div class="label"><a href="#exr-mt-from-threes">练习 5.8</a> · 解答</div><p>8 × 6 是 8 × 3 的加倍：24 + 24 = 48。根据交换律，6 × 8 = 48 也是。</p>
+</div><div class="box solution" id="solution-exr-mt-nine-digits"><div class="label"><a href="#exr-mt-nine-digits">练习 5.9</a> · 解答</div><p>27、45、63和81：它们各位上的数字加起来都是9。52不是：5 + 2 = 7。验算：3 × 9 = 27、5 × 9 = 45、7 × 9 = 63、9 × 9 = 81。</p>
+</div><div class="box solution" id="solution-exr-mt-octopus-arms"><div class="label"><a href="#exr-mt-octopus-arms">练习 5.10</a> · 解答</div><p>6 × 8：6加倍是12，12加倍是24，24加倍是48。所以有48条手臂。</p>
+</div><div class="box solution" id="solution-exr-mt-find-the-error"><div class="label"><a href="#exr-mt-find-the-error">练习 5.11</a> · 解答</div><p>48是 6 × 8，不是 7 × 6。7 × 3 = 14 + 7 = 21，而21的加倍是42。所以 7 × 6 = 42。</p>
+</div><div class="box solution" id="solution-exr-mt-missing-factor"><div class="label"><a href="#exr-mt-missing-factor">练习 5.12</a> · 解答</div><p>8 × 4 = 32、7 × 9 = 63、7 × 6 = 42。缺少的乘数是8、7和6。</p>
+</div><div class="box solution" id="solution-exr-mt-eggs-and-boxes"><div class="label"><a href="#exr-mt-eggs-and-boxes">练习 5.13</a> · 解答</div><p>3 × 6 = 18 和 2 × 9 = 18。所以她买了 18 + 18 = 36 个鸡蛋。</p>
+</div><div class="box solution" id="solution-exr-mt-two-ways"><div class="label"><a href="#exr-mt-two-ways">练习 5.14</a> · 解答</div><p>加倍：9 × 4 = 36，36的加倍是72，所以 9 × 8 = 72 和 8 × 9 = 72。用十的办法：8 × 10 = 80 和 80 − 8 = 72。两种方法都得到72。</p>
+</div><div class="box solution" id="solution-exr-mt-new-facts"><div class="label"><a href="#exr-mt-new-facts">练习 5.15</a> · 解答</div><p>她知道 1 × 3（一组），还有从她自己会的乘法表里交换得到的 2 × 3、5 × 3 和 10 × 3。新的乘法结果是 3 × 3、4 × 3、6 × 3、7 × 3、8 × 3 和 9 × 3。</p>
+</div><h2 id="part-5-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？在中国，一些古老的竹简来到了北京的清华大学。学者们把这些竹简按顺序排列好后，发现上面有一张乘法表。它大约有2300年的历史，被称为世界上最早的十进制乘法表 <a href="#ref-qiu2014">〔9〕</a>。中国的孩子现在还学乘法表，每个结果都编成一句短短的顺口溜。</p>
+</div><h3>接下来会用到什么</h3>
+<p>现在你已经知道了直到 10 × 10 的所有乘法结果。在第6章里，你会反过来用乘法表来公平地分东西：24颗糖分给6个孩子，每人4颗，因为 6 × 4 = 24。在第8章里，你会用这些乘法结果来计算一个较大的数乘以另一个数，比如 23 × 4。再往后，本章的“加倍”方法能帮你乘16或乘32；“十个减去一组”的方法能帮你计算乘99。</p>
+<h3>写给陪孩子阅读的家长</h3>
+<p>当每个新的乘法结果都建立在一个孩子已经知道的结果之上时，孩子学得最好 <a href="#ref-vandewalle2019">〔1〕</a>。不要一下子把所有的乘法表都练完。先选一种方法，比如用加倍来算4的乘法，练习一个星期。然后再把几张表稍微混在一起练。如果孩子忘了 8 × 7，只要他能说出“7 × 4 = 28，再把它加倍”，就不会卡住。速度是后来才有的，要靠许多像“四子连珠”这样的小游戏慢慢练出来。</p>
+</section><section id="c6"><h1 id="part-6-index">第 6 章　平均分与除法</h1><p>小金有一盒草莓，共 12 颗，如 <a href="#fig-shr-opening">图 6.1</a> 所示。她想把这些草莓分给兰兰和本，让三个孩子每人分到同样多的草莓。“我们每人能分到几颗？”本问。小金还不知道。她摆出三个盘子。</p>
+<figure id="fig-shr-opening"><img src="fig/s3-shr-opening.svg" alt="图 6.1" /><figcaption>图 6.1　小金的 12 颗草莓和三个空盘子。</figcaption></figure><p>在前面的章节里，你把相等的几组放在一起，求出总共有多少个。现在的问题反过来了。你知道总共有多少个，想分成相等的几组。在这一章里，你学习公平地分享，并学会用一种新符号把它写出来。</p>
+<h3>学习目标</h3>
+<p>在这一章里，你将学会：</p>
+<ul>
+<li>轮流给每一份一个，公平地分享东西；</li>
+<li>用符号 ÷ 写出一个分享，并把它读出来；</li>
+<li>求出能分成多少组同样大小的组；</li>
+<li>用乘法表做除法；</li>
+<li>除以 1，以及用一个数除以它自己。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你已经认识相等的组和符号 ×（<a href="#sec-same-size-groups">1.1　大小相同的组</a>，<a href="#sec-count-the-groups">1.3　按步数数</a>）。你认识乘法表（<a href="#sec-table-of-four">5.1　4 的乘法表</a>，<a href="#sec-table-of-nine">5.4　9的乘法表</a>）。你知道算式家族把一个加法算式和两个减法算式联系在一起（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-think-addition">S1《想加法，算减法》</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>在这个年龄段，除法有两种含义。在分享中，组的数量是已知的，孩子要求出每一组的大小：12 颗草莓分给 3 个孩子。在分组中，每一组的大小是已知的，孩子要求出组的数量：12 颗草莓，每袋装 4 颗。两者都是 12 ÷ 3 或 12 ÷ 4，都可以用乘法表来解答。常见的错误是分得不公平，以及把 12 ÷ 3 读成 3 ÷ 12。怎样帮助：用实物来分享，比如糖果或卡片，并问“公平吗？你怎么知道？”在这一章里，每次分享都正好分完。有余数的分享在第七章。</p>
+</div><h2 id="sec-share-one-by-one">6.1　一个一个地分</h2><p>小金分12颗草莓：轮流给每个盘子放一颗。给兰兰一颗，给本一颗，给小金一颗。然后再来一遍：给兰兰一颗，给本一颗，给小金一颗。<a href="#fig-shr-deal">图 6.2</a> 的(a)图表示两轮之后各盘子的情况。她一直分下去，直到盒子空了，就像(b)图那样。</p>
+<figure id="fig-shr-deal"><img src="fig/s3-shr-deal.svg" alt="图 6.2" /><figcaption>图 6.2　把12颗草莓一个一个地分：(a) 两轮之后，盘子里有6颗，盒子里还有6颗；(b) 最后，每个盘子里有4颗。</figcaption></figure><p>每份一样多，就是公平地分。每个孩子分到4颗草莓，并且 4 + 4 + 4 = 12。</p>
+<div class="box proposition" id="prop-shr-deal"><div class="label">命题 6.1　一个一个地分是公平的</div><p>当你轮流给每份放一样东西时，每一轮都会给每份增加一个。所以每份始终一样多。如果一整轮分完后没有剩下的，那么每份的东西就一样多。</p>
+</div><div class="box proof"><div class="label">为什么这样分是对的</div><p>一轮之后，每个盘子里有1颗。两轮之后，每个盘子里有2颗。每一轮之后，所有盘子里的数量都一样。分完一整轮就停下，所以最后各个盘子又一样多了。</p>
+</div><div class="box example" id="ex-shr-cards"><div class="label">例 6.1　分卡片</div><p>本把10张卡片分给2个玩家。他轮流给每个玩家一张：5轮正好用完10张卡片。每个玩家得到5张卡片。</p>
+</div><div class="box pitfall" id="pit-shr-handfuls"><div class="label">易错点 6.1　一把一把地分不公平</div><p>兰兰给每个盘子抓一把：第一个盘子5颗，第二个盘子3颗，第三个盘子4颗。12颗全都分完了，但每份不一样多。公平地分，每个盘子里要一样多。</p>
+</div><div class="box check" id="chk-shr-deal"><div class="label">自测 6.1　<a href="#answer-chk-shr-deal">自测答案</a></div><ol>
+<li>把8个计数片一个一个地分到2个盘子里。每个盘子里有多少个？</li>
+<li>把15个计数片分到3个盘子里。每个盘子里有多少个？</li>
+<li>本的一个盘子里有6颗糖，另一个盘子里也有6颗。兰兰的两个盘子里分别是7颗和5颗。谁分得公平？</li>
+</ol>
+</div><h2 id="sec-division-sign">6.2　除号</h2><p>把12颗草莓分给3个孩子，这是一种<strong>除法</strong>。我们用符号 ÷ 来表示它，比如 <a href="#fig-shr-sign">图 6.3</a>:</p>
+<p>12 ÷ 3 = 4</p>
+<p>把它读出来：“12除以3等于4”。第一个数是一共有多少。第二个数是分成几份。答案就是每份有多少。</p>
+<figure id="fig-shr-sign"><img src="fig/s3-shr-sign.svg" alt="图 6.3" /><figcaption>图 6.3　12 ÷ 3 = 4：一共有12颗草莓，3个盘子，每个盘子4颗。</figcaption></figure><div class="box proposition" id="prop-shr-sign"><div class="label">命题 6.2　符号表示的意思</div><p>12 ÷ 3 = 4 表示：把12平均分成3份时，每份有4个。那么3组4又变回12：3 × 4 = 12。</p>
+</div><div class="box proof"><div class="label">为什么这样是对的</div><p>最后的3个盘子是3个相等的组，每组有4颗。所以它们是 3 × 4，而且装下了全部12颗草莓。</p>
+</div><div class="box example" id="ex-shr-pencils"><div class="label">例 6.2　铅笔和笔筒</div><p>有20支铅笔和4个笔筒。公平地分：20 ÷ 4 = 5。每个笔筒里有5支铅笔。验算：4 × 5 = 20。</p>
+</div><div class="box pitfall" id="pit-shr-order"><div class="label">易错点 6.2　顺序很重要</div><p>小金把 12 ÷ 3 读成“把3分到12里”。但是表示总数的数要放在前面。12 ÷ 3 是把12分成3份。除法不能像乘法那样交换顺序。</p>
+</div><div class="box check" id="chk-shr-sign"><div class="label">自测 6.2　<a href="#answer-chk-shr-sign">自测答案</a></div><ol>
+<li>大声读出来：18 ÷ 2 = 9。</li>
+<li>写出一个除法算式，表示10个苹果分给5个孩子。每个孩子得到几个？</li>
+<li>用乘法验算 15 ÷ 3 = 5。</li>
+</ol>
+</div><h2 id="sec-groups-of-one-size">6.3　每份同样多的一组</h2><p>本也有12颗草莓。他不知道会有多少个朋友来，所以把草莓装进每袋4颗的袋子里。他能装满几袋？他先拿出4颗，再拿出4颗，再拿出4颗，草莓就正好分完了。他装满了3袋。<a href="#fig-shr-grouping">图 6.4</a>把小金的分法和本的装袋方法并排放在一起。</p>
+<figure id="fig-shr-grouping"><img src="fig/s3-shr-grouping.svg" alt="图 6.4" /><figcaption>图 6.4　(a) 小金把12颗草莓分在3个盘子里：每个盘子里放4颗。(b) 本把12颗草莓装进每袋4颗的袋子里：装了3袋。</figcaption></figure><p>本的问题是“12颗里面有几个4颗一组？”我们也可以把它写成除法：12 ÷ 4 = 3。</p>
+<div class="box proposition" id="prop-shr-grouping"><div class="label">命题 6.3　两个问题，一个符号</div><p>一个除法能回答两个问题。12 ÷ 3表示把12平均分成3份时每份的大小。12 ÷ 4表示把12按每4个一组来分时，一共有几组。这两个问题都来自3 × 4 = 12这个事实。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>无论是小金分草莓的盘子，还是本装草莓的袋子，12颗草莓都组成了3组，每组4颗。小金知道组数是3，求出了每组的大小是4。本知道每组的大小是4，求出了组数是3。</p>
+</div><div class="box example" id="ex-shr-egg-boxes"><div class="label">例 6.3　鸡蛋盒</div><p>一位农民有30个鸡蛋，还有每个能装10个鸡蛋的盒子。她能装满几个盒子？数一数30里面有几个10：10、20、30。就是3盒，所以30 ÷ 10 = 3。</p>
+</div><div class="box pitfall" id="pit-shr-which-number"><div class="label">易错点 6.3　哪个数才是答案？</div><p>把12颗草莓装进每袋4颗的袋子里，兰兰说：“答案是4。”可是4是每袋的大小，这个她本来就知道。问题是能装多少袋，答案是3。</p>
+</div><div class="box check" id="chk-shr-grouping"><div class="label">自测 6.3　<a href="#answer-chk-shr-grouping">自测答案</a></div><ol>
+<li>用14只袜子，能配成多少双袜子？</li>
+<li>20个孩子站成每队5人的队伍。一共有几队？</li>
+<li>为每个问题写一个除法算式。</li>
+</ol>
+</div><h2 id="sec-divide-with-the-tables">6.4　借助乘法表做除法</h2><p>你不必每次都真的去分草莓。要想算出 24 ÷ 6，就问：“6 个几乘起来等于 24？” 6 的乘法表说 4 × 6 = 24，倒过来就是 6 × 4 = 24。所以 24 ÷ 6 = 4。</p>
+<p>数 4、6 和 24 组成一个由四个算式组成的算式家族，如 <a href="#fig-shr-family">图 6.5</a>: 所示。</p>
+<p>6 × 4 = 24, 　 4 × 6 = 24, 　 24 ÷ 6 = 4, 　 24 ÷ 4 = 6</p>
+<figure id="fig-shr-family"><img src="fig/s3-shr-family.svg" alt="图 6.5" /><figcaption>图 6.5　一个算式三角形，顶点是 24，底部是 4 和 6，以及它的四个算式。</figcaption></figure><div class="box proposition" id="prop-shr-tables"><div class="label">命题 6.4　除法是乘法的逆运算</div><p>当 6 × 4 = 24 时，那么 24 ÷ 6 = 4，并且 24 ÷ 4 = 6。做除法，就是借助乘法表，在乘法算式中找出缺少的因数。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>6 × 4 = 24 表示 6 组每组 4 个组成 24。所以把 24 平分到 6 组，每组有 4 个。把 24 按每组 4 个分组，就得到 6 组。</p>
+</div><div class="box example" id="ex-shr-legs-of-stools"><div class="label">例 6.4　凳子的腿</div><p>兰兰数了一些凳子的腿，一共 27 条。每条凳子有 3 条腿。有几条凳子？27 ÷ 3：3 的乘法表中哪个算式得 27？9 × 3 = 27。所以有 9 条凳子。</p>
+</div><div class="box pitfall" id="pit-shr-wrong-table"><div class="label">易错点 6.4　用对乘法表</div><p>要计算 35 ÷ 5，本想 5 × 5 = 25，就停下了。但 25 不是 35。在 5 的乘法表里接着往下找：6 × 5 = 30，7 × 5 = 35。所以 35 ÷ 5 = 7。</p>
+</div><h3>游戏：遮住一个角</h3>
+<p>两人一起玩的游戏，用乘法表的算式三角形。一人举起一个三角形，用拇指遮住一个角。另一人说出藏起来的数，并说出一个能表示它的算式，比如“32 ÷ 4 = 8”。如果说对了，就赢得这张卡片。<a href="#fig-shr-game">图 6.6</a> 展示了两个各遮住一个角的三角形。</p>
+<figure id="fig-shr-game"><img src="fig/s3-shr-game.svg" alt="图 6.6" /><figcaption>图 6.6　遮住一个角：(a) 积 32 被遮住了；(b) 因数 7 被遮住了。</figcaption></figure><div class="box check" id="chk-shr-tables"><div class="label">自测 6.4　<a href="#answer-chk-shr-tables">自测答案</a></div><ol>
+<li>写出 3、8 和 24 的算式家族中的四个算式。</li>
+<li>计算 42 ÷ 7 和 42 ÷ 6。</li>
+<li>计算 36 ÷ 4 和 45 ÷ 9。</li>
+</ol>
+</div><h2 id="sec-one-and-zero-in-division">6.5　除法中的一和零</h2><p>把 5 个苹果分给只有 1 个孩子，如 <a href="#fig-shr-ones">图 6.7</a> (a) 所示。这个孩子得到全部 5 个：5 ÷ 1 = 5。现在把 5 个苹果平均分给 5 个孩子，如 (b) 所示。每个孩子得到 1 个：5 ÷ 5 = 1。</p>
+<figure id="fig-shr-ones"><img src="fig/s3-shr-ones.svg" alt="图 6.7" /><figcaption>图 6.7　(a) 5 个苹果放在 1 个盘子上：5 ÷ 1 = 5。(b) 5 个苹果放在 5 个盘子上：5 ÷ 5 = 1。</figcaption></figure><div class="box proposition" id="prop-shr-one"><div class="label">命题 6.5　除以 1 和除以它自己</div><p>一个数除以 1 还是这个数：7 ÷ 1 = 7。一个数除以它自己等于 1：7 ÷ 7 = 1。而 0 除以一个数等于 0：0 ÷ 7 = 0。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>只有一份，就得到全部，所以 7 ÷ 1 = 7。有 7 份和 7 个东西时，每一份在第一轮各得到一个，什么也没剩下，所以 7 ÷ 7 = 1。当没有什么可以分时，每一份什么也得不到，所以 0 ÷ 7 = 0。</p>
+</div><div class="box example" id="ex-shr-one-each"><div class="label">例 6.5　每份一个</div><p>有 9 把椅子和 9 个孩子。9 ÷ 9 = 1，所以每个孩子得到一把椅子。</p>
+</div><div class="box pitfall" id="pit-shr-by-zero"><div class="label">易错点 6.5　一份也没有</div><p>小金问：“6 ÷ 0 等于多少？”这意思是把 6 个苹果分成一份也没有。没有办法这样做，所以 6 ÷ 0 没有答案。不要写 0，也不要写 6。</p>
+</div><div class="box check" id="chk-shr-ones"><div class="label">自测 6.5　<a href="#answer-chk-shr-ones">自测答案</a></div><ol>
+<li>计算 8 ÷ 1、8 ÷ 8 和 0 ÷ 8。</li>
+<li>4 个孩子平分 4 个梨。每个孩子得到几个？</li>
+<li>本说 3 ÷ 3 = 0。他说得对吗？</li>
+</ol>
+</div><h2 id="part-6-summary">本章小结</h2><ul>
+<li>在这一章的开头，小金想把 12 颗草莓公平地分给 3 个孩子。每个孩子分到 4 颗。</li>
+<li>轮流给每一份一个，就能让每一份保持相等（<a href="#prop-shr-deal">命题 6.1</a>）。</li>
+<li>分享就是除法：12 ÷ 3 = 4 表示把 12 分成 3 份，每份得到 4，然后 3 × 4 = 12（<a href="#prop-shr-sign">命题 6.2</a>）。</li>
+<li>除法也告诉我们能分成多少组同样大小的组：12 ÷ 4 = 3（<a href="#prop-shr-grouping">命题 6.3</a>）。</li>
+<li>做除法时，在乘法表的算式中找出缺少的因数：6 × 4 = 24 得到 24 ÷ 6 = 4 和 24 ÷ 4 = 6（<a href="#prop-shr-tables">命题 6.4</a>）。</li>
+<li>一个数除以 1 等于这个数，一个数除以它自己等于 1，0 除以一个数等于 0。除以 0 没有答案（<a href="#prop-shr-one">命题 6.5</a>）。</li>
+</ul>
+<h2 id="part-6-exercises">练习</h2><div class="box exercise" id="exr-shr-pictures"><div class="label">练习 6.1　<a href="#solution-exr-shr-pictures">解答</a></div><p>为 <a href="#fig-shr-practice">图 6.8</a> 中的每幅图写出一个除法算式，并求出答案。</p>
+</div><figure id="fig-shr-practice"><img src="fig/s3-shr-practice.svg" alt="图 6.8" /><figcaption>图 6.8　四幅图：(a) 盘子上的计数片；(b) 两两配对的袜子；(c) 盘子上的计数片；(d) 排成行的点阵。</figcaption></figure><div class="box exercise" id="exr-shr-fill-twos-fives"><div class="label">练习 6.2　<a href="#solution-exr-shr-fill-twos-fives">解答</a></div><p>填空：16 ÷ 2 = □，10 ÷ 5 = □，40 ÷ 10 = □，25 ÷ 5 = □。</p>
+</div><div class="box exercise" id="exr-shr-read-aloud"><div class="label">练习 6.3　<a href="#solution-exr-shr-read-aloud">解答</a></div><p>大声读出 14 ÷ 2 = 7，并说一说，当孩子们平分糖果时，每个数表示什么。</p>
+</div><div class="box exercise" id="exr-shr-biscuits"><div class="label">练习 6.4　<a href="#solution-exr-shr-biscuits">解答</a></div><p>本把 18 块饼干公平地分给 2 个朋友。每个朋友得到几块饼干？</p>
+</div><div class="box exercise" id="exr-shr-wheels-of-bikes"><div class="label">练习 6.5　<a href="#solution-exr-shr-wheels-of-bikes">解答</a></div><p>兰兰数了学校自行车上的车轮，一共 16 个。每辆自行车有 2 个车轮。有几辆自行车？</p>
+</div><div class="box exercise" id="exr-shr-ones-zeros"><div class="label">练习 6.6　<a href="#solution-exr-shr-ones-zeros">解答</a></div><p>填空：6 ÷ 6 = □，6 ÷ 1 = □，0 ÷ 6 = □。</p>
+</div><div class="box exercise" id="exr-shr-families"><div class="label">练习 6.7　<a href="#solution-exr-shr-families">解答</a></div><p>写出 5、7 和 35 的算式家族中的四个算式。</p>
+</div><div class="box exercise" id="exr-shr-mixed-tables"><div class="label">练习 6.8　<a href="#solution-exr-shr-mixed-tables">解答</a></div><p>填空：28 ÷ 4 = □，54 ÷ 6 = □，63 ÷ 9 = □，56 ÷ 8 = □。</p>
+</div><div class="box exercise" id="exr-shr-share-or-group"><div class="label">练习 6.9　<a href="#solution-exr-shr-share-or-group">解答</a></div><p>对每个故事，说出它是平分还是分组，并求出答案。(a) 24 个孩子分成 4 个相等的队：每队有几人？(b) 24 个孩子每 4 人组成一队：有几队？</p>
+</div><div class="box exercise" id="exr-shr-coins-of-five"><div class="label">练习 6.10　<a href="#solution-exr-shr-coins-of-five">解答</a></div><p>小金的硬币总额是 35，都是 5 的硬币。她有多少枚硬币？</p>
+</div><div class="box exercise" id="exr-shr-fair-or-not"><div class="label">练习 6.11　<a href="#solution-exr-shr-fair-or-not">解答</a></div><p>兰兰把 20 张贴纸分到 4 页上：6 张、5 张、5 张和 4 张。这样分公平吗？如果不公平，移动贴纸让分法公平。这时每页有几张？</p>
+</div><div class="box exercise" id="exr-shr-missing-number"><div class="label">练习 6.12　<a href="#solution-exr-shr-missing-number">解答</a></div><p>填入缺少的数：□ ÷ 3 = 6，36 ÷ □ = 4，□ ÷ 8 = 1。</p>
+</div><div class="box exercise" id="exr-shr-same-answer"><div class="label">练习 6.13　<a href="#solution-exr-shr-same-answer">解答</a></div><p>找出两个不同的除法算式，被除数不超过 50，答案都是 7。</p>
+</div><div class="box exercise" id="exr-shr-chairs-in-rows"><div class="label">练习 6.14　<a href="#solution-exr-shr-chairs-in-rows">解答</a></div><p>有 48 把椅子。本想要每行 6 把，小金想要 6 行。本得到几行？小金每行有几把椅子？为什么答案相同？</p>
+</div><div class="box exercise" id="exr-shr-by-zero"><div class="label">练习 6.15　<a href="#solution-exr-shr-by-zero">解答</a></div><p>小金说：“5 ÷ 0 = 0，因为谁也没得到东西。”本说：“5 ÷ 0 = 5，因为 5 个都剩下了。”解释为什么两人都不对。</p>
+</div><h3>讨论一下</h3>
+<ul>
+<li>你在家里会公平地分东西吗？你怎么检查是否公平？</li>
+<li>把 12 平分到 3 份和把 12 按每 3 个分成一组，是一样的吗？为什么两种都得到 4？</li>
+<li>为什么乘法中的因数可以交换位置，而除法中的位置不可以交换？</li>
+</ul>
+<h2 id="part-6-solutions">答案与解法</h2><div class="box answer" id="answer-chk-shr-deal"><div class="label"><a href="#chk-shr-deal">自测 6.1</a> · 自测答案</div><ol>
+<li>每个盘子 4 颗。</li>
+<li>每个盘子 5 颗。</li>
+<li>本：他的每一份相等。兰兰的每一份是 7 和 5，不相等。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-shr-sign"><div class="label"><a href="#chk-shr-sign">自测 6.2</a> · 自测答案</div><ol>
+<li>“18 除以 2 等于 9。”</li>
+<li>10 ÷ 5 = 2。每个孩子分到 2 个苹果。</li>
+<li>3 × 5 = 15，所以 3 组 5 个一共是 15 个。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-shr-grouping"><div class="label"><a href="#chk-shr-grouping">自测 6.3</a> · 自测答案</div><ol>
+<li>7 双。</li>
+<li>4 队。</li>
+<li>14 ÷ 2 = 7 和 20 ÷ 5 = 4。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-shr-tables"><div class="label"><a href="#chk-shr-tables">自测 6.4</a> · 自测答案</div><ol>
+<li>3 × 8 = 24, 8 × 3 = 24, 24 ÷ 3 = 8, 24 ÷ 8 = 3.</li>
+<li>42 ÷ 7 = 6 和 42 ÷ 6 = 7，由 6 × 7 = 42 得到。</li>
+<li>36 ÷ 4 = 9 和 45 ÷ 9 = 5。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-shr-ones"><div class="label"><a href="#chk-shr-ones">自测 6.5</a> · 自测答案</div><ol>
+<li>8 ÷ 1 = 8, 8 ÷ 8 = 1, 0 ÷ 8 = 0.</li>
+<li>每人一个梨：4 ÷ 4 = 1。</li>
+<li>不对。把 3 分成 3 份，每份是 1，所以 3 ÷ 3 = 1。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-shr-pictures"><div class="label"><a href="#exr-shr-pictures">练习 6.1</a> · 解答</div><p>(a) 15 个计数片放在 5 个盘子上：15 ÷ 5 = 3。(b) 8 只袜子，每 2 只一双：8 ÷ 2 = 4 双。(c) 20 个计数片放在 4 个盘子上：20 ÷ 4 = 5。(d) 18 个计数片，每行 6 个：18 ÷ 6 = 3 行。</p>
+</div><div class="box solution" id="solution-exr-shr-fill-twos-fives"><div class="label"><a href="#exr-shr-fill-twos-fives">练习 6.2</a> · 解答</div><p>8, 2, 4, 5.</p>
+</div><div class="box solution" id="solution-exr-shr-read-aloud"><div class="label"><a href="#exr-shr-read-aloud">练习 6.3</a> · 解答</div><p>“14 除以 2 等于 7。”一共有 14 颗糖，2 个孩子分，每个孩子分到 7 颗。</p>
+</div><div class="box solution" id="solution-exr-shr-biscuits"><div class="label"><a href="#exr-shr-biscuits">练习 6.4</a> · 解答</div><p>每人 18 ÷ 2 = 9 块饼干。</p>
+</div><div class="box solution" id="solution-exr-shr-wheels-of-bikes"><div class="label"><a href="#exr-shr-wheels-of-bikes">练习 6.5</a> · 解答</div><p>16 ÷ 2 = 8 辆自行车。</p>
+</div><div class="box solution" id="solution-exr-shr-ones-zeros"><div class="label"><a href="#exr-shr-ones-zeros">练习 6.6</a> · 解答</div><p>1, 6, 0.</p>
+</div><div class="box solution" id="solution-exr-shr-families"><div class="label"><a href="#exr-shr-families">练习 6.7</a> · 解答</div><p>5 × 7 = 35, 7 × 5 = 35, 35 ÷ 5 = 7, 35 ÷ 7 = 5.</p>
+</div><div class="box solution" id="solution-exr-shr-mixed-tables"><div class="label"><a href="#exr-shr-mixed-tables">练习 6.8</a> · 解答</div><p>7, 9, 7, 7.</p>
+</div><div class="box solution" id="solution-exr-shr-share-or-group"><div class="label"><a href="#exr-shr-share-or-group">练习 6.9</a> · 解答</div><p>(a) 分给 4 队：每队 24 ÷ 4 = 6 个孩子。(b) 每队 4 个来分组：24 ÷ 4 = 6 队。</p>
+</div><div class="box solution" id="solution-exr-shr-coins-of-five"><div class="label"><a href="#exr-shr-coins-of-five">练习 6.10</a> · 解答</div><p>35 ÷ 5 = 7 枚硬币，因为 7 × 5 = 35。</p>
+</div><div class="box solution" id="solution-exr-shr-fair-or-not"><div class="label"><a href="#exr-shr-fair-or-not">练习 6.11</a> · 解答</div><p>不公平。20 ÷ 4 = 5，所以每页需要 5 张。从有 6 张的那一页移一张贴纸到有 4 张的那一页。这样每页都有 5 张。</p>
+</div><div class="box solution" id="solution-exr-shr-missing-number"><div class="label"><a href="#exr-shr-missing-number">练习 6.12</a> · 解答</div><p>18 ÷ 3 = 6，36 ÷ 9 = 4，8 ÷ 8 = 1。缺少的数是 18、9 和 8。</p>
+</div><div class="box solution" id="solution-exr-shr-same-answer"><div class="label"><a href="#exr-shr-same-answer">练习 6.13</a> · 解答</div><p>例如，14 ÷ 2 = 7 和 35 ÷ 5 = 7。7 的乘法表里的任何数，除以它的另一个因数，都可以。</p>
+</div><div class="box solution" id="solution-exr-shr-chairs-in-rows"><div class="label"><a href="#exr-shr-chairs-in-rows">练习 6.14</a> · 解答</div><p>本得到 48 ÷ 6 = 8 行。小金每行得到 8 把椅子，因为 48 ÷ 6 = 8 也一样。两者都来自算式 6 × 8 = 48：6 行 8 把，或 8 行 6 把。</p>
+</div><div class="box solution" id="solution-exr-shr-by-zero"><div class="label"><a href="#exr-shr-by-zero">练习 6.15</a> · 解答</div><p>5 ÷ 0 要求把 5 分成零份。这做不到，所以没有答案。小金的 0 和本的 5 都不对：对于 5 ÷ 0 = 0，我们需要 0 × 0 = 5；对于 5 ÷ 0 = 5，我们需要 0 × 5 = 5。</p>
+</div><h2 id="part-6-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？符号 ÷ 比符号 + 出现得晚。瑞士作家约翰·拉恩在 1659 年的著作《德意志代数》（Teutsche Algebra）中用它表示除法。在他之前，许多作者用同一个符号表示减号 <a href="#ref-miller2026o">〔10〕</a>。今天，许多国家用冒号表示除法，如 12 : 3 = 4，也用分数线。</p>
+</div><h3>后续内容</h3>
+<p>在这一章里，每次分享都正好分完。在第七章里，你把 13 颗草莓分给 3 个孩子，会剩下 1 颗。在第十一章里，你在两步应用题中使用除法。以后，除法是用来求一个数的一半或四分之一的方法，也是把分数化成小数的方法。</p>
+<h3>给陪孩子阅读的成人</h3>
+<p>在写出符号 ÷ 之前，先让孩子用实物来分享。一个一个地分比较慢，但能说明为什么每一份是公平的。练习一段时间后，让孩子在分之前先预测每一份是多少，用乘法表来想 <a href="#ref-vandewalle2019">〔1〕</a>。把分享问题（“3 个孩子分 12 颗，每人几颗？”）和分组问题（“12 颗装进每袋 4 颗的袋子，要几个袋子？”）混在一起问，让孩子看到同一个符号能回答这两种问题。</p>
+</section><section id="c7"><h1 id="part-7-index">第 7 章　分完还剩多少？认识余数</h1><p>小金（Kim）的姑姑又给了她一颗草莓，所以现在小金有 13 颗，如 <a href="#fig-rem-opening">图 7.1</a> 所示。她又把这些草莓一颗一颗地分到三个盘子里。分了 4 轮后，每个盘子里有 4 颗，盒子里还剩一颗草莓。“这颗怎么办？”兰兰问。剩下的草莓不够再给每个盘子各分一颗了。</p>
+<figure id="fig-rem-opening"><img src="fig/s3-rem-opening.svg" alt="图 7.1" /><figcaption>图 7.1　小金的 13 颗草莓。</figcaption></figure><p>在第 6 章里，每次分完后都正好分完。生活中大多数分东西的情况并不是这样。这一章里，你要学习在有剩余的情况下怎样分东西，怎样记录剩下的东西，以及在一个故事里怎样决定拿剩下的东西怎么办。</p>
+<h3>学习目标</h3>
+<p>在这一章里，你要学习：</p>
+<ul>
+<li>在有东西剩下时，公平地分东西；</li>
+<li>写出带余数的除法，比如 13 ÷ 3 = 4  r  1；</li>
+<li>通过乘法和加法来检验带余数的除法；</li>
+<li>看出余数总是比除数小；</li>
+<li>用乘法口诀表求余数；</li>
+<li>弄清余数在一个故事里是什么意思。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你已经会一颗一颗地分东西，也会用除法符号 ÷ 写除法算式（<a href="#sec-share-one-by-one">6.1　一个一个地分</a>，<a href="#sec-division-sign">6.2　除号</a>）。你还能用乘法口诀表做除法（<a href="#sec-divide-with-the-tables">6.4　借助乘法表做除法</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>余数就是不能再公平地分一轮时剩下的东西。孩子会写出 13 ÷ 3 = 4  r  1，再用 3 × 4 + 1 = 13 来检验。有两个要点最重要。第一，余数必须比除数小，否则还能再分一轮。第二，故事决定了余数该怎么办：有时候我们把它留下，有时候还需要多一辆车或者多一个盒子。常见的错误是余数太大，比如 17 ÷ 5 = 2  r  7，还有写出“3 r 2 cars”这样的答案，意思是“3 辆车，还剩 2 辆”。怎么帮助孩子：用实物来分一分，再问“我们还能再分一轮吗？”</p>
+</div><h2 id="sec-one-left-over">7.1　剩下一个</h2><p>小金把她的 13 颗草莓一个一个地分到 3 个盘子上。<a href="#fig-rem-left">图 7.2</a> 显示了最后的结果。每个盘子有 4 颗，还有 1 颗留在盒子里。她不能再给每个盘子多放一颗了，因为一轮需要 3 颗，而她只有 1 颗。</p>
+<figure id="fig-rem-left"><img src="fig/s3-rem-left.svg" alt="图 7.2" /><figcaption>图 7.2　13 颗草莓放在 3 个盘子上：每个盘子 4 颗，盒子里剩下 1 颗。</figcaption></figure><p>留在盒子里的那颗草莓就是余数。分享是公平的，因为每个盘子里的数量相同。</p>
+<div class="box proposition" id="prop-rem-left"><div class="label">命题 7.1　一轮分不了时就停下</div><p>一个一个地分，每次分完整的一轮。当剩下的东西比份数少时，就停下。这样每一份的数量相同，剩下的东西就是余数。</p>
+</div><div class="box proof"><div class="label">为什么这样做有效</div><p>每一整轮都给每一份多一个，所以每一份保持相等。一轮需要给每一份各一个。当剩下的东西比份数少时，就分不了完整的一轮，所以分享就到这里结束。</p>
+</div><div class="box example" id="ex-rem-marbles"><div class="label">例 7.1　弹珠</div><p>本把 11 颗弹珠分给 2 个朋友。分完 5 轮后，每个朋友有 5 颗弹珠，还剩下 1 颗。它就是余数。</p>
+</div><div class="box pitfall" id="pit-rem-one-more"><div class="label">易错点 7.1　不要把最后一个给其中一份</div><p>兰兰把最后一颗草莓放到自己的盘子里。这样她的盘子里有 5 颗，其他盘子里有 4 颗。这不公平。余数不放进任何一份里。</p>
+</div><div class="box check" id="chk-rem-left"><div class="label">自测 7.1　<a href="#answer-chk-rem-left">自测答案</a></div><ol>
+<li>把 7 个计数片分到 2 个盘子上。每个盘子上有几个？还剩几个？</li>
+<li>把 10 个计数片分到 3 个盘子上。每个盘子上有几个？还剩几个？</li>
+<li>把 12 个计数片分到 4 个盘子上。有剩下的吗？</li>
+</ol>
+</div><h2 id="sec-write-the-remainder">7.2　写出余数</h2><p>本把14颗草莓按每4颗装一袋。他装满3袋，还剩2颗，如图<a href="#fig-rem-bags">图 7.3</a>。我们写作：</p>
+<p>14 ÷ 4 = 3  r  2</p>
+<p>大声读：“14除以4等于3，余2”。字母 r 是“余数”的简写。</p>
+<figure id="fig-rem-bags"><img src="fig/s3-rem-bags.svg" alt="图 7.3" /><figcaption>图 7.3　14颗草莓按每4颗一袋：3个满袋，剩下2颗。14 ÷ 4 = 3  r  2。</figcaption></figure><div class="box proposition" id="prop-rem-check"><div class="label">命题 7.2　用乘法和加法检查</div><p>当14 ÷ 4 = 3  r  2时，那么3 × 4 + 2 = 14。满组和余数合在一起，就是一开始的那个数。</p>
+</div><div class="box proof"><div class="label">为什么这样算是对的</div><p>3个满袋里有3 × 4 = 12颗草莓。剩下的2颗没有装进袋子。所以草莓一共是12 + 2 = 14颗。</p>
+</div><div class="box example" id="ex-rem-pencils-in-packs"><div class="label">例 7.2　铅笔装盒</div><p>一家商店有23支铅笔，每5支装一盒。4 × 5 = 20，再加上3支就是23支。所以23 ÷ 5 = 4  r  3：4盒，还剩3支。检查：4 × 5 + 3 = 23。</p>
+</div><div class="box pitfall" id="pit-rem-forget-the-rest"><div class="label">易错点 7.2　别忘了剩下的</div><p>小金写的是14 ÷ 4 = 3。但是3 × 4 = 12，不是14。她的答案里少了2颗草莓。应该写14 ÷ 4 = 3  r  2。</p>
+</div><div class="box check" id="chk-rem-write"><div class="label">自测 7.2　<a href="#answer-chk-rem-write">自测答案</a></div><ol>
+<li>大声读：17 ÷ 5 = 3  r  2。</li>
+<li>为9只袜子每2只配成一双，写出一个除法算式。</li>
+<li>用乘法和加法检查26 ÷ 4 = 6  r  2。</li>
+</ol>
+</div><h2 id="sec-left-over-is-smaller">7.3　余数要小</h2><p>兰兰把17个圆片每5个分一组。她分了2组，说：“剩7个。”看<a href="#fig-rem-smaller">图 7.4</a>。在 (a) 中，另外的7个里还能再分出一组5个。在 (b) 中，兰兰分了3组，剩2个。现在剩下的不够再分一组5个了。</p>
+<figure id="fig-rem-smaller"><img src="fig/s3-rem-smaller.svg" alt="图 7.4" /><figcaption>图 7.4　17个每5个分一组：(a) 分2组剩7个还没分完；(b) 分3组剩2个。</figcaption></figure><div class="box proposition" id="prop-rem-smaller"><div class="label">命题 7.3　余数更小</div><p>在除法中，余数总是比除数小。例如，除以5时，余数是0、1、2、3或4。</p>
+</div><div class="box proof"><div class="label">为什么这样算是对的</div><p>如果剩下5个或更多，你就能再分出一组5个。所以只有剩下不到5个时，才停止分。</p>
+</div><div class="box example" id="ex-rem-divide-by-two"><div class="label">例 7.3　除以2的余数</div><p>除以2时，余数是0或1。8 ÷ 2 = 4  r  0，所以8只正好都配成双。9 ÷ 2 = 4  r  1，所以有1只没有同伴。</p>
+</div><div class="box pitfall" id="pit-rem-too-big"><div class="label">易错点 7.3　余数太大了</div><p>本写的是20 ÷ 6 = 2  r  8。但是8比6大，所以还能再分出一组6个。3 × 6 = 18，还剩2个：20 ÷ 6 = 3  r  2。</p>
+</div><div class="box check" id="chk-rem-smaller"><div class="label">自测 7.3　<a href="#answer-chk-rem-smaller">自测答案</a></div><ol>
+<li>除以3时，你能得到哪些余数？</li>
+<li>19 ÷ 4 = 3  r  7对吗？如果不对，改正它。</li>
+<li>求11 ÷ 2和12 ÷ 2。</li>
+</ol>
+</div><h2 id="sec-remainders-from-the-tables">7.4　用乘法表找余数</h2><p>要求29 ÷ 6，你不需要摆29个圆片。在数轴上按6数，如图<a href="#fig-rem-line">图 7.5</a>: 6、12、18、24。下一步是30，超过了29。所以能跳4步，从24到29还差5。这样就得到29 ÷ 6 = 4  r  5。</p>
+<figure id="fig-rem-line"><img src="fig/s3-rem-line.svg" alt="图 7.5" /><figcaption>图 7.5　29 ÷ 6：跳4次6到24，再跳5到29。</figcaption></figure><div class="box proposition" id="prop-rem-tables"><div class="label">命题 7.4　能放下的最大乘积</div><p>除以一个数时，在它的乘法表里找不超过被除数的最大乘积。另一个因数就是商，差就是余数。</p>
+</div><div class="box proof"><div class="label">为什么这样算是对的</div><p>乘积就是满组中物品的数量。乘法表里更大的乘积就太多了。所以满组用的是能放下的最大乘积，剩下的就是差。</p>
+</div><div class="box example" id="ex-rem-legs"><div class="label">例 7.4　桌腿</div><p>本有30条桌腿，每张桌子需要4条。7 × 4 = 28，而8 × 4 = 32太多了。所以30 ÷ 4 = 7  r  2：他能做7张桌子，还剩2条腿。</p>
+</div><div class="box pitfall" id="pit-rem-past-the-number"><div class="label">易错点 7.4　不要超过这个数</div><p>算29 ÷ 6时，小金取了5 × 6 = 30，因为30接近29。但是30比29大，所以5组6个放不下。取4 × 6 = 24。</p>
+</div><h3>游戏：余数赛跑</h3>
+<p>两人玩的游戏。需要一颗骰子、一叠10到30的卡片，还有一条从0到15的赛道。每位玩家在0处放一个棋子。轮到你时，抽一张卡片并掷骰子。用卡片上的数除以骰子上的数，让棋子向前走余数那么多格。掷出1时没有余数，就是空过一轮。先到15的玩家获胜。<a href="#fig-rem-game">图 7.6</a>展示了一轮。</p>
+<figure id="fig-rem-game"><img src="fig/s3-rem-game.svg" alt="图 7.6" /><figcaption>图 7.6　余数赛跑：卡片23和骰子4算出23 ÷ 4 = 5  r  3，所以兰兰走3格。</figcaption></figure><div class="box check" id="chk-rem-tables"><div class="label">自测 7.4　<a href="#answer-chk-rem-tables">自测答案</a></div><ol>
+<li>求25 ÷ 3和25 ÷ 7。</li>
+<li>求40 ÷ 9和50 ÷ 8。</li>
+<li>在余数赛跑中，你最多能得到多大的余数？</li>
+</ol>
+</div><h2 id="sec-what-to-do-with-the-rest">7.5　剩下的怎么办</h2><p>14个孩子去动物园，每辆车坐4个孩子。14 ÷ 4 = 3  r  2。3辆车坐满了，但还有2个孩子在等。他们也需要一辆车。所以全班需要4辆车，如图<a href="#fig-rem-cars">图 7.7</a>。</p>
+<figure id="fig-rem-cars"><img src="fig/s3-rem-cars.svg" alt="图 7.7" /><figcaption>图 7.7　14个孩子坐每辆4人的车：3辆坐满的车，再加一辆车给最后2个孩子。</figcaption></figure><p>现在把14块蛋糕装盒，每盒4块，商店只卖整盒。同样是14 ÷ 4 = 3  r  2。这次答案是3盒，还剩2块蛋糕放在货架上。</p>
+<div class="box proposition" id="prop-rem-story"><div class="label">命题 7.5　故事决定答案</div><p>有余数的除法算完后，再读一遍题目。有时答案是满组的数量。有时剩下的还要再占一组。有时答案就是余数本身。</p>
+</div><div class="box proof"><div class="label">为什么这样算是对的</div><p>除法只说明有多少个满组、还剩多少。故事说明这些组是用来做什么的。每个孩子都需要座位，所以最后几个孩子也要一辆车。只卖整盒的商店不能把剩下的蛋糕卖掉。</p>
+</div><div class="box example" id="ex-rem-pages"><div class="label">例 7.5　余数就是答案</div><p>兰兰有17张照片，影集每页贴5张。最后一页没贴满，上面有几张照片？17 ÷ 5 = 3  r  2，所以最后一页有2张照片。</p>
+</div><div class="box pitfall" id="pit-rem-half-a-car"><div class="label">易错点 7.5　没有半辆车</div><p>本说：“我们需要3 r 2辆车。”但是车不能是“3 r 2”。题目问的是车，剩下2个孩子也需要一整辆车。答案是4辆车。</p>
+</div><div class="box check" id="chk-rem-story"><div class="label">自测 7.5　<a href="#answer-chk-rem-story">自测答案</a></div><ol>
+<li>22个孩子每5人坐一桌。他们需要几张桌子？</li>
+<li>面包师有22个面包，每5个装一袋。她能卖出多少个满袋？</li>
+<li>把22张卡片一张一张发给5位玩家。牌堆里还剩多少张？</li>
+</ol>
+</div><h2 id="part-7-summary">本章小结</h2><ul>
+<li>在本章开头，小金有 13 颗草莓要分到 3 个盘子里。每个盘子分到 4 颗，盒子里还剩 1 颗。</li>
+<li>按整轮来分，当剩下的东西比份数少时就停下来。剩下的部分就是余数（<a href="#prop-rem-left">命题 7.1</a>）。</li>
+<li>我们写成 14 ÷ 4 = 3  r  2，并用 3 × 4 + 2 = 14 来检验（<a href="#prop-rem-check">命题 7.2</a>）。</li>
+<li>余数总是比除数小（<a href="#prop-rem-smaller">命题 7.3</a>）。</li>
+<li>做除法时，选乘法口诀表里能容纳的最大乘积。剩下的部分就是余数（<a href="#prop-rem-tables">命题 7.4</a>）。</li>
+<li>在故事里，再读一遍问题，来决定余数该怎么办（<a href="#prop-rem-story">命题 7.5</a>）。</li>
+</ul>
+<h2 id="part-7-exercises">练习</h2><div class="box exercise" id="exr-rem-pictures"><div class="label">练习 7.1　<a href="#solution-exr-rem-pictures">解答</a></div><p>为<a href="#fig-rem-practice">图 7.8</a>中的每幅图写出一个有余数的除法算式。</p>
+</div><figure id="fig-rem-practice"><img src="fig/s3-rem-practice.svg" alt="图 7.8" /><figcaption>图 7.8　四幅图：(a) 和 (b) 圆片放在盘子上，有一些剩下；(c) 袜子每2只配一双，有1只剩下；(d) 圆片每4个排一行，有一些剩下。</figcaption></figure><div class="box exercise" id="exr-rem-share-out"><div class="label">练习 7.2　<a href="#solution-exr-rem-share-out">解答</a></div><p>把9个圆片分到4个盘子上。每个盘子上有几个？还剩几个？</p>
+</div><div class="box exercise" id="exr-rem-fill-twos"><div class="label">练习 7.3　<a href="#solution-exr-rem-fill-twos">解答</a></div><p>填空：5 ÷ 2 = □  r  □，11 ÷ 2 = □  r  □，15 ÷ 2 = □  r  □。</p>
+</div><div class="box exercise" id="exr-rem-fill-fives-tens"><div class="label">练习 7.4　<a href="#solution-exr-rem-fill-fives-tens">解答</a></div><p>填空：13 ÷ 5，27 ÷ 5，34 ÷ 10，58 ÷ 10。</p>
+</div><div class="box exercise" id="exr-rem-read-and-check"><div class="label">练习 7.5　<a href="#solution-exr-rem-read-and-check">解答</a></div><p>大声读，并用乘法和加法检查：19 ÷ 3 = 6  r  1。</p>
+</div><div class="box exercise" id="exr-rem-stickers"><div class="label">练习 7.6　<a href="#solution-exr-rem-stickers">解答</a></div><p>小金有25张贴纸，每页贴4张。贴满了几页？还剩几张贴纸？</p>
+</div><div class="box exercise" id="exr-rem-mixed-tables"><div class="label">练习 7.7　<a href="#solution-exr-rem-mixed-tables">解答</a></div><p>求31 ÷ 4，44 ÷ 6，50 ÷ 7和60 ÷ 8。</p>
+</div><div class="box exercise" id="exr-rem-correct-it"><div class="label">练习 7.8　<a href="#solution-exr-rem-correct-it">解答</a></div><p>本写的是33 ÷ 5 = 5  r  8。错在哪里？写出正确答案。</p>
+</div><div class="box exercise" id="exr-rem-boats"><div class="label">练习 7.9　<a href="#solution-exr-rem-boats">解答</a></div><p>26个孩子坐船过湖，每条船坐6个孩子。他们需要几条船？</p>
+</div><div class="box exercise" id="exr-rem-full-boxes"><div class="label">练习 7.10　<a href="#solution-exr-rem-full-boxes">解答</a></div><p>农夫有50个鸡蛋和能装6个的盒子。她能卖出多少个满盒？还剩多少个鸡蛋？</p>
+</div><div class="box exercise" id="exr-rem-no-remainder"><div class="label">练习 7.11　<a href="#solution-exr-rem-no-remainder">解答</a></div><p>下面哪些除法没有余数：24 ÷ 5，24 ÷ 6，24 ÷ 7，24 ÷ 8？</p>
+</div><div class="box exercise" id="exr-rem-find-the-number"><div class="label">练习 7.12　<a href="#solution-exr-rem-find-the-number">解答</a></div><p>兰兰想了一个数。用它除以4，得到6余3。她想的数是多少？</p>
+</div><div class="box exercise" id="exr-rem-all-remainders"><div class="label">练习 7.13　<a href="#solution-exr-rem-all-remainders">解答</a></div><p>在20和30之间各找一个数，使它除以4的余数分别是：余0、余1、余2、余3。</p>
+</div><div class="box exercise" id="exr-rem-sun-zi-small"><div class="label">练习 7.14　<a href="#solution-exr-rem-sun-zi-small">解答</a></div><p>找一个小于20的数，按2数余1，按3数余2。这样的数不止一个吗？</p>
+</div><div class="box exercise" id="exr-rem-week-days"><div class="label">练习 7.15　<a href="#solution-exr-rem-week-days">解答</a></div><p>今天是星期一。17天后是星期几？用除以7来算。</p>
+</div><h3>说一说</h3>
+<ul>
+<li>讲一个故事，其中余数被舍去不讲；再讲一个故事，其中余数需要再占一组。</li>
+<li>为什么余数永远不会和除数一样大？</li>
+<li>把最后剩下的草莓切成小块公平吗？什么时候可以这样做，什么时候不可以？</li>
+</ul>
+<h2 id="part-7-solutions">答案与解法</h2><div class="box answer" id="answer-chk-rem-left"><div class="label"><a href="#chk-rem-left">自测 7.1</a> · 自测答案</div><ol>
+<li>每个盘子放 3 颗，还剩 1 颗。</li>
+<li>每个盘子放 3 颗，还剩 1 颗。</li>
+<li>不用。每个盘子有 3 颗，没有剩下的。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-rem-write"><div class="label"><a href="#chk-rem-write">自测 7.2</a> · 自测答案</div><ol>
+<li>“17 除以 5 等于 3，余 2。”</li>
+<li>9 ÷ 2 = 4  r  1：4 双，还剩 1 只袜子。</li>
+<li>6 × 4 + 2 = 24 + 2 = 26。它是对的。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-rem-smaller"><div class="label"><a href="#chk-rem-smaller">自测 7.3</a> · 自测答案</div><ol>
+<li>0，1 或 2。</li>
+<li>不对。7 比 4 大，所以还能再分出一组 4。19 ÷ 4 = 4  r  3。</li>
+<li>11 ÷ 2 = 5  r  1 和 12 ÷ 2 = 6  r  0。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-rem-tables"><div class="label"><a href="#chk-rem-tables">自测 7.4</a> · 自测答案</div><ol>
+<li>25 ÷ 3 = 8  r  1 和 25 ÷ 7 = 3  r  4。</li>
+<li>40 ÷ 9 = 4  r  4 和 50 ÷ 8 = 6  r  2。</li>
+<li>5，当骰子显示 6 时。余数比 6 小，所以最多是 5。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-rem-story"><div class="label"><a href="#chk-rem-story">自测 7.5</a> · 自测答案</div><ol>
+<li>22 ÷ 5 = 4  r  2。最后 2 个孩子也需要一张桌子，所以需要 5 张桌子。</li>
+<li>4 满袋。剩下的 2 个面包不够装一满袋。</li>
+<li>22 ÷ 5 = 4  r  2，所以这堆里还剩 2 张卡片。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-rem-pictures"><div class="label"><a href="#exr-rem-pictures">练习 7.1</a> · 解答</div><p>(a) 11 个筹码分到 3 个盘子里：11 ÷ 3 = 3  r  2。(b) 14 个筹码每 3 个一组：14 ÷ 3 = 4  r  2。(c) 7 只袜子每 2 只一双：7 ÷ 2 = 3  r  1。(d) 18 个筹码每排 4 个：18 ÷ 4 = 4  r  2。</p>
+</div><div class="box solution" id="solution-exr-rem-share-out"><div class="label"><a href="#exr-rem-share-out">练习 7.2</a> · 解答</div><p>每个盘子放 2 个，还剩 1 个：9 ÷ 4 = 2  r  1。</p>
+</div><div class="box solution" id="solution-exr-rem-fill-twos"><div class="label"><a href="#exr-rem-fill-twos">练习 7.3</a> · 解答</div><p>5 ÷ 2 = 2  r  1, 11 ÷ 2 = 5  r  1, 15 ÷ 2 = 7  r  1.</p>
+</div><div class="box solution" id="solution-exr-rem-fill-fives-tens"><div class="label"><a href="#exr-rem-fill-fives-tens">练习 7.4</a> · 解答</div><p>13 ÷ 5 = 2  r  3, 27 ÷ 5 = 5  r  2, 34 ÷ 10 = 3  r  4, 58 ÷ 10 = 5  r  8.</p>
+</div><div class="box solution" id="solution-exr-rem-read-and-check"><div class="label"><a href="#exr-rem-read-and-check">练习 7.5</a> · 解答</div><p>“19 除以 3 等于 6，余 1。”检验：6 × 3 + 1 = 18 + 1 = 19。</p>
+</div><div class="box solution" id="solution-exr-rem-stickers"><div class="label"><a href="#exr-rem-stickers">练习 7.6</a> · 解答</div><p>25 ÷ 4 = 6  r  1：6 整页，还剩 1 张贴纸。</p>
+</div><div class="box solution" id="solution-exr-rem-mixed-tables"><div class="label"><a href="#exr-rem-mixed-tables">练习 7.7</a> · 解答</div><p>31 ÷ 4 = 7  r  3, 44 ÷ 6 = 7  r  2, 50 ÷ 7 = 7  r  1, 60 ÷ 8 = 7  r  4.</p>
+</div><div class="box solution" id="solution-exr-rem-correct-it"><div class="label"><a href="#exr-rem-correct-it">练习 7.8</a> · 解答</div><p>余数 8 比 5 大，所以还能再分出一组 5，然后还能再分出一组。6 × 5 = 30，所以 33 ÷ 5 = 6  r  3。</p>
+</div><div class="box solution" id="solution-exr-rem-boats"><div class="label"><a href="#exr-rem-boats">练习 7.9</a> · 解答</div><p>26 ÷ 6 = 4  r  2。最后 2 个孩子也需要一条船，所以他们需要 5 条船。</p>
+</div><div class="box solution" id="solution-exr-rem-full-boxes"><div class="label"><a href="#exr-rem-full-boxes">练习 7.10</a> · 解答</div><p>50 ÷ 6 = 8  r  2：8 满盒，还剩 2 个鸡蛋。</p>
+</div><div class="box solution" id="solution-exr-rem-no-remainder"><div class="label"><a href="#exr-rem-no-remainder">练习 7.11</a> · 解答</div><p>24 ÷ 6 = 4 和 24 ÷ 8 = 3 没有余数。24 ÷ 5 = 4  r  4 和 24 ÷ 7 = 3  r  3。</p>
+</div><div class="box solution" id="solution-exr-rem-find-the-number"><div class="label"><a href="#exr-rem-find-the-number">练习 7.12</a> · 解答</div><p>6 × 4 + 3 = 24 + 3 = 27.</p>
+</div><div class="box solution" id="solution-exr-rem-all-remainders"><div class="label"><a href="#exr-rem-all-remainders">练习 7.13</a> · 解答</div><p>例如，24 ÷ 4 = 6  r  0，25 ÷ 4 = 6  r  1，26 ÷ 4 = 6  r  2，27 ÷ 4 = 6  r  3。</p>
+</div><div class="box solution" id="solution-exr-rem-sun-zi-small"><div class="label"><a href="#exr-rem-sun-zi-small">练习 7.14</a> · 解答</div><p>3 个 3 个地数余 2 的数是 2，5，8，11，14，17。其中 5，11 和 17 除以 2 余 1。所以这样的数有三个：5，11 和 17。</p>
+</div><div class="box solution" id="solution-exr-rem-week-days"><div class="label"><a href="#exr-rem-week-days">练习 7.15</a> · 解答</div><p>17 ÷ 7 = 2  r  3。过了 2 整周，又到了星期一，再过 3 天就是星期四。</p>
+</div><h2 id="part-7-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？大约 1600 年前，中国的一本数学书、孙子的书中提出了一道关于余数的趣题。有一些东西。3 个 3 个地数，剩下 2 个。5 个 5 个地数，剩下 3 个。7 个 7 个地数，剩下 2 个。一共有多少个东西？书里的答案是 23 <a href="#ref-oconnor2003sz">〔11〕</a>。检查一下：23 ÷ 3 = 7  r  2，23 ÷ 5 = 4  r  3 和 23 ÷ 7 = 3  r  2。</p>
+</div><h3>后面会用到</h3>
+<p>在第 11 章，你会在两步的故事里遇到余数。再往后，余数可以告诉你一个数是偶数还是奇数：除以 2 的余数是 0 或 1。再往后，你会一步一步地除以大数，每一步剩下的余数都要带到下一步。在代数和计算机运算中，余数本身就是一个工具，比如时钟走过 12 点后又重新开始。</p>
+<h3>给陪孩子阅读的大人</h3>
+<p>余数很早就出现在日常生活中：最后剩下的一块蛋糕、没有伙伴的孩子、多出来的那辆车。先让孩子把这些情况演一演，再让他们写 r。然后请他们用乘法和加法来检验，就像 3 × 4 + 2 = 14 <a href="#ref-vandewalle2019">〔1〕</a> 那样。最后一节里的故事问题是重要的部分。一个回答“3 r 2 cars”（3 辆车，还剩 2 辆）的孩子，算术已经做对了，但还没有问一问这个答案是什么意思。</p>
+</section><section id="c8"><h1 id="part-8-index">第 8 章　用一个大数乘一个小数</h1><p>全校师生去海边。门口停着三辆公共汽车，如<a href="#fig-bts-opening">图 8.1</a>所示，每辆车有32个座位。&quot;95个孩子每人都有座位吗？&quot;小金问。积是3 × 32，但32不在乘法表里。</p>
+<figure id="fig-bts-opening"><img src="fig/s3-bts-opening.svg" alt="图 8.1" /><figcaption>图 8.1　三辆公共汽车，每辆有32个座位。</figcaption></figure><p>本说：&quot;32是3个十和2个一。三辆车有9个十的座位，再加6个座位。那就是96个座位。&quot;所以每个孩子都有座位，还多出一个座位。在这一章里，你要像本一样，学会用一个一位小数乘一个由十和一组成的数。</p>
+<h3>目标</h3>
+<p>在这一章里，你将学会：</p>
+<ul>
+<li>乘十位数，例如3 × 40；</li>
+<li>把一个数分成十和个，再分别乘每一部分；</li>
+<li>在方格图中表示每一部分；</li>
+<li>用竖式乘法，并进位；</li>
+<li>用快速估算检验积。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你会用到10 × 10的乘法表（<a href="#sec-table-of-four">5.1　4 的乘法表</a>、<a href="#sec-table-of-nine">5.4　9的乘法表</a>）。你认识十和个，知道10个十是一百（<a href="#sec-table-of-ten">3.2　10的乘法表</a>）。你会做带进位的竖式加法（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-ten-ones-make-a-ten">S2《十个一是一个十》</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>这一章从乘法表走向更大的数。思路是把大数分成十和个，分别乘，再相加：3 × 32 = 3 × 30 + 3 × 2 = 90 + 6 = 96。方格图和竖式是记录同样这些步骤的两种方式。常见错误是忘了32里的3表示3个十（3 × 32 = 9 + 6），以及在相乘之前就先加上进位的十。怎样帮助：请孩子说出每个数字表示什么，并先估一估：&quot;比100多还是比100少？&quot;</p>
+</div><h2 id="sec-multiply-tens">8.1　乘整十数</h2><p>3 × 40 是 3 组 40，而 40 是 4 个十。<a href="#fig-bts-tens">图 8.2</a> 表示 3 组 4 根长条。那是 3 × 4 = 12 根长条，也就是 12 个十。12 个十是 1 个百和 2 个十：120。</p>
+<figure id="fig-bts-tens"><img src="fig/s3-bts-tens.svg" alt="图 8.2" /><figcaption>图 8.2　3 × 40：3 组 4 根长条是 12 根长条，也就是 120。</figcaption></figure><div class="box proposition" id="prop-bts-tens"><div class="label">命题 8.1　像乘一那样乘十</div><p>要乘几个十，就像乘法口诀表里那样把数字相乘，答案就是那么多个十。例如，3 × 40 是 3 × 4 = 12 个十，也就是 120。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>40 是 4 个十。所以 3 组 40 是 3 组 4 个十，也就是 3 × 4 个十。一个十就像一个东西一样：12 个这样的十就是 12 个十。</p>
+</div><div class="box example" id="ex-bts-boxes-of-fifty"><div class="label">例 8.1　每盒 50 个</div><p>一个盒子装 50 个回形针。6 个盒子里有多少个回形针？6 × 5 = 30，所以 6 × 50 是 30 个十，也就是 300 个回形针。</p>
+</div><div class="box pitfall" id="pit-bts-lost-zero"><div class="label">易错点 8.1　别把十弄丢了</div><p>小金写成 3 × 40 = 12。她把数字相乘了，但忘了它们是十。12 个十是 120，不是 12。</p>
+</div><div class="box check" id="chk-bts-tens"><div class="label">自测 8.1　<a href="#answer-chk-bts-tens">自测答案</a></div><ol>
+<li>求 2 × 30，4 × 20 和 5 × 40。</li>
+<li>求 3 × 60 和 7 × 50。</li>
+<li>一个袋子装 20 个苹果。8 个袋子里有多少个苹果？</li>
+</ol>
+</div><h2 id="sec-split-tens-and-ones">8.2　分成十位和个位</h2><p>每辆公交车有32个座位：3个十和2个一。<a href="#fig-bts-split">图 8.3</a>把3辆公交车画成3行十进制积木。3行的长条组成3 × 30 = 90。3行的个组成3 × 2 = 6。所以3 × 32 = 90 + 6 = 96。</p>
+<figure id="fig-bts-split"><img src="fig/s3-bts-split.svg" alt="图 8.3" /><figcaption>图 8.3　3 × 32：3行，每行3根长条和2个小方块。长条一共是90，小方块一共是6。</figcaption></figure><div class="box proposition" id="prop-bts-split"><div class="label">命题 8.2　把每个部分分别相乘</div><p>要把一个含有十位和个位的数乘以一个小数，分别乘十位，乘个位，再把两个积相加。例如，3 × 32 = 3 × 30 + 3 × 2 = 90 + 6 = 96。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>每组32是1个30和1个2。所以3组32就是3组30和3组2。先数所有的长条，再数所有的小方块，最后相加。</p>
+</div><div class="box example" id="ex-bts-legs-of-ants"><div class="label">例 8.2　蚂蚁的腿</div><p>一只蚂蚁有6条腿。14只蚂蚁共有多少条腿？换个方向想：6 × 14 = 6 × 10 + 6 × 4 = 60 + 24 = 84。所以14只蚂蚁共有84条腿。</p>
+</div><div class="box pitfall" id="pit-bts-only-tens"><div class="label">易错点 8.2　个位也要乘</div><p>本写的是3 × 32 = 90 + 2 = 92。他乘了十位，但没乘个位。每辆公交车多2个座位，所以3辆公交车多3 × 2 = 6个，不是多2个。</p>
+</div><div class="box check" id="chk-bts-split"><div class="label">自测 8.2　<a href="#answer-chk-bts-split">自测答案</a></div><ol>
+<li>把34分成十位和个位，求出2 × 34。</li>
+<li>求4 × 21和3 × 13。</li>
+<li>一星期有7天。12个星期有多少天？</li>
+</ol>
+</div><h2 id="sec-the-grid-method">8.3　方格法</h2><p>你不用把所有积木都画出来。方格能用简便的方法表示各个部分。求4 × 23时，画一个4行的长方形，把它分成宽的一块表示20，窄的一块表示3，就像<a href="#fig-bts-grid">图 8.4</a>那样。把每块对应的积写进去，然后相加。</p>
+<figure id="fig-bts-grid"><img src="fig/s3-bts-grid.svg" alt="图 8.4" /><figcaption>图 8.4　4 × 23的方格：4 × 20 = 80和4 × 3 = 12，所以4 × 23 = 92。</figcaption></figure><div class="box proposition" id="prop-bts-grid"><div class="label">命题 8.3　方格把各部分加起来</div><p>在方格中，每一块都是这个小数乘大数的一个部分。这个积就是各部分之和。对于4 × 23，各部分分别是80和12，80 + 12 = 92。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>方格是4行23的简图。每一行是20和3。宽的一块放4个20，窄的一块放4个3。合在一起，里面就是全部4行。</p>
+</div><div class="box example" id="ex-bts-stamps"><div class="label">例 8.3　邮票张数</div><p>一张邮票纸有25枚邮票。6张有多少枚邮票？方格：6 × 20 = 120和6 × 5 = 30。所以6 × 25 = 120 + 30 = 150。</p>
+</div><div class="box pitfall" id="pit-bts-two-is-twenty"><div class="label">易错点 8.3　23中的2表示2个十</div><p>小金在宽的一块里写4 × 2 = 8，得到8 + 12 = 20。但是23中的2表示2个十，也就是20。宽的一块是4 × 20 = 80。</p>
+</div><div class="box check" id="chk-bts-grid"><div class="label">自测 8.3　<a href="#answer-chk-bts-grid">自测答案</a></div><ol>
+<li>画一个方格，求出3 × 24的积。</li>
+<li>画一个方格，求出5 × 16的积。</li>
+<li>小金算出了4 × 31 = 34。画出方格，找出她的错误。</li>
+</ol>
+</div><h2 id="sec-carry-new-tens">8.4　进位得到新的十</h2><p>你也可以用竖式写步骤。求4 × 26时，写下26，把4写在它的个位下面，就像<a href="#fig-bts-carry">图 8.5</a>那样。先算个位：4 × 6 = 24，也就是2个十和4个一。在个位写4，把2个十进到十位上面。再算十位：4 × 2个十是8个十，加上进位的2个十，一共10个十。写10。积是104。</p>
+<figure id="fig-bts-carry"><img src="fig/s3-bts-carry.svg" alt="图 8.5" /><figcaption>图 8.5　4 × 26的竖式，进了2个十：积是104。</figcaption></figure><div class="box proposition" id="prop-bts-carry"><div class="label">命题 8.4　先算个位，再算十位</div><p>用竖式计算时，先乘个位。写出这个积的个位数字，把它的十位进上去。然后乘十位，再加上进上来的十。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>竖式的步骤和方格一样。4 × 6 = 24是窄的那一块，4 × 20 = 80是宽的那一块。进位的2是24中的2个十，所以它和80中的8个十合在一起：80 + 24 = 104。</p>
+</div><div class="box example" id="ex-bts-three-times-45"><div class="label">例 8.4　3袋，每袋45</div><p>求3 × 45。个位：3 × 5 = 15。写5，进1。十位：3 × 4 = 12，12 + 1 = 13。写13。积是135。</p>
+</div><div class="box pitfall" id="pit-bts-carry-last"><div class="label">易错点 8.4　乘完再加进位数</div><p>兰先把进位的2加到十位数字上：2 + 2 = 4，然后4 × 4 = 16。她得到164。但是进位的十还没乘过。先乘：4 × 2 = 8，再加进位数：8 + 2 = 10。</p>
+</div><h3>游戏：最接近100</h3>
+<p>这是一个两人或更多人玩的游戏，用写着数字1到9的卡片。每人拿3张卡片。用两张卡片组成一个含十位和个位的数，再用第三张卡片去乘它。乘积最接近100的人赢得这一轮。<a href="#fig-bts-game">图 8.6</a>是用卡片2、3和6的两次尝试。</p>
+<figure id="fig-bts-game"><img src="fig/s3-bts-game.svg" alt="图 8.6" /><figcaption>图 8.6　用卡片2、3和6玩最接近100：(a)3 × 26 = 78相差22；(b)2 × 63 = 126相差26。</figcaption></figure><div class="box check" id="chk-bts-carry"><div class="label">自测 8.4　<a href="#answer-chk-bts-carry">自测答案</a></div><ol>
+<li>用竖式求2 × 37。</li>
+<li>用竖式求5 × 24和6 × 18。</li>
+<li>在游戏中，本拿到卡片1、4和7。求出他的乘积7 × 14和4 × 17。哪个更接近100？</li>
+</ol>
+</div><h2 id="sec-about-how-much">8.5　大约是多少？</h2><p>在相乘之前，先估出积大约是多少。4 × 23比4 × 20 = 80大，因为23比20大。而且它比4 × 30 = 120小。所以积在80和120之间，就像<a href="#fig-bts-line">图 8.7</a>那样。积92就在它们之间。</p>
+<figure id="fig-bts-line"><img src="fig/s3-bts-line.svg" alt="图 8.7" /><figcaption>图 8.7　4 × 23在数轴上：在4 × 20 = 80和4 × 30 = 120之间。</figcaption></figure><div class="box proposition" id="prop-bts-between"><div class="label">命题 8.5　积在……之间</div><p>当一个数在两个整十数之间时，它乘以一个小数得到的积，就在这两个整十数分别相乘得到的积之间。例如，23在20和30之间，所以4 × 23在80和120之间。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>4组23比4组20多，因为每组都更大。它们比4组30少，因为每组都更小。</p>
+</div><div class="box example" id="ex-bts-books"><div class="label">例 8.5　书</div><p>一本书28元。兰买了3本。她大约付多少钱？28接近30，3 × 30 = 90，所以比90少一点。精确的金额是3 × 28 = 60 + 24 = 84。</p>
+</div><div class="box pitfall" id="pit-bts-side-by-side"><div class="label">易错点 8.5　太大了，不可能是对的</div><p>本写的是4 × 23 = 812。他把8和12并排写在一起了。估算能看出错误：积一定在80和120之间，而812要大得多。把两部分加起来：80 + 12 = 92。</p>
+</div><div class="box check" id="chk-bts-between"><div class="label">自测 8.5　<a href="#answer-chk-bts-between">自测答案</a></div><ol>
+<li>3 × 47在哪两个整十数的积之间？</li>
+<li>5 × 19 = 59对吗？估一估它大约是多少。</li>
+<li>求6 × 31，并检查它在6 × 30和6 × 40之间。</li>
+</ol>
+</div><h2 id="part-8-summary">本章小结</h2><ul>
+<li>在本章开头，本求出了3辆有32个座位的车里的座位数：9个十和6个一，也就是96。</li>
+<li>乘十位数时，像乘法表里那样把数字相乘。答案就是那么多个十：3 × 40 = 120（<a href="#prop-bts-tens">命题 8.1</a>）。</li>
+<li>乘一个由十和个组成的数时，先乘十，再乘个，然后相加：3 × 32 = 90 + 6 = 96（<a href="#prop-bts-split">命题 8.2</a>）。</li>
+<li>方格图可以表示各部分：对于4 × 23，两部分是80和12（<a href="#prop-bts-grid">命题 8.3</a>）。</li>
+<li>用竖式时，先乘个位，并进位；再乘十位，并加上进位（<a href="#prop-bts-carry">命题 8.4</a>）。</li>
+<li>积在大数两边相邻的两个整十数的积之间（<a href="#prop-bts-between">命题 8.5</a>）。</li>
+</ul>
+<h2 id="part-8-exercises">练习</h2><div class="box exercise" id="exr-bts-pictures"><div class="label">练习 8.1　<a href="#solution-exr-bts-pictures">解答</a></div><p>为<a href="#fig-bts-practice">图 8.8</a>中的每幅图写出一个乘法算式，并求出积。</p>
+</div><figure id="fig-bts-practice"><img src="fig/s3-bts-practice.svg" alt="图 8.8" /><figcaption>图 8.8　四幅图：(a)和(b)是成组的十进制积木；(c)是一个方格；(d)是成组的十进制长条。</figcaption></figure><div class="box exercise" id="exr-bts-fill-tens"><div class="label">练习 8.2　<a href="#solution-exr-bts-fill-tens">解答</a></div><p>填空：2 × 40 = □，3 × 30 = □，6 × 20 = □，4 × 50 = □。</p>
+</div><div class="box exercise" id="exr-bts-fill-split"><div class="label">练习 8.3　<a href="#solution-exr-bts-fill-split">解答</a></div><p>填空：2 × 13 = 2 × 10 + 2 × 3 = □，3 × 22 = 3 × 20 + 3 × 2 = □。</p>
+</div><div class="box exercise" id="exr-bts-cartons"><div class="label">练习 8.4　<a href="#solution-exr-bts-cartons">解答</a></div><p>一盒装12个鸡蛋。3盒有多少个鸡蛋？</p>
+</div><div class="box exercise" id="exr-bts-tickets"><div class="label">练习 8.5　<a href="#solution-exr-bts-tickets">解答</a></div><p>一张动物园门票20元。5张门票多少钱？</p>
+</div><div class="box exercise" id="exr-bts-grids"><div class="label">练习 8.6　<a href="#solution-exr-bts-grids">解答</a></div><p>为2 × 45画一个方格，并求出积。</p>
+</div><div class="box exercise" id="exr-bts-columns"><div class="label">练习 8.7　<a href="#solution-exr-bts-columns">解答</a></div><p>用竖式计算：3 × 25，4 × 18，5 × 17，6 × 15。</p>
+</div><div class="box exercise" id="exr-bts-find-the-error"><div class="label">练习 8.8　<a href="#solution-exr-bts-find-the-error">解答</a></div><p>本写的是5 × 23 = 103。先估算，再求出正确的积。</p>
+</div><div class="box exercise" id="exr-bts-between"><div class="label">练习 8.9　<a href="#solution-exr-bts-between">解答</a></div><p>6 × 38在哪两个整十数的积之间？然后求6 × 38。</p>
+</div><div class="box exercise" id="exr-bts-buses-again"><div class="label">练习 8.10　<a href="#solution-exr-bts-buses-again">解答</a></div><p>学校有4辆公交车，每辆有28个座位。这些座位够110个孩子坐吗？</p>
+</div><div class="box exercise" id="exr-bts-months"><div class="label">练习 8.11　<a href="#solution-exr-bts-months">解答</a></div><p>大多数月份有30天或31天。3个月大约有多少天？求3 × 30和3 × 31。</p>
+</div><div class="box exercise" id="exr-bts-hundreds"><div class="label">练习 8.12　<a href="#solution-exr-bts-hundreds">解答</a></div><p>把123分成百位、十位和个位，求出3 × 123。</p>
+</div><div class="box exercise" id="exr-bts-closest"><div class="label">练习 8.13　<a href="#solution-exr-bts-closest">解答</a></div><p>在“最接近100”游戏中，用卡片3、4和5组成最接近100的积。试遍所有六种方法。</p>
+</div><div class="box exercise" id="exr-bts-missing-digit"><div class="label">练习 8.14　<a href="#solution-exr-bts-missing-digit">解答</a></div><p>填出缺少的数字：4 × 2□ = 96。</p>
+</div><div class="box exercise" id="exr-bts-two-ways"><div class="label">练习 8.15　<a href="#solution-exr-bts-two-ways">解答</a></div><p>用两种方法求8 × 25：把25分开来算，以及连翻倍三次。你得到的积一样吗？</p>
+</div><h3>说一说</h3>
+<ul>
+<li>你最喜欢哪种方法：积木、方格还是竖式？为什么？</li>
+<li>为什么要把个位和十位都乘，而不只乘十位？</li>
+<li>估算怎样能看出答案错了？</li>
+</ul>
+<h2 id="part-8-solutions">答案与解法</h2><div class="box answer" id="answer-chk-bts-tens"><div class="label"><a href="#chk-bts-tens">自测 8.1</a> · 自测答案</div><ol>
+<li>2 × 30 = 60, 4 × 20 = 80, 5 × 40 = 200.</li>
+<li>3 × 60 = 180和7 × 50 = 350。</li>
+<li>8 × 20 = 160个苹果。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bts-split"><div class="label"><a href="#chk-bts-split">自测 8.2</a> · 自测答案</div><ol>
+<li>2 × 34 = 2 × 30 + 2 × 4 = 60 + 8 = 68.</li>
+<li>4 × 21 = 80 + 4 = 84和3 × 13 = 30 + 9 = 39。</li>
+<li>7 × 12 = 70 + 14 = 84天。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bts-grid"><div class="label"><a href="#chk-bts-grid">自测 8.3</a> · 自测答案</div><ol>
+<li>3 × 20 = 60和3 × 4 = 12，所以是3 × 24 = 72。</li>
+<li>5 × 10 = 50和5 × 6 = 30，所以是5 × 16 = 80。</li>
+<li>两部分是4 × 30 = 120和4 × 1 = 4，所以是4 × 31 = 124。小金在宽的那部分写了30，却没有乘4，所以得到宽的那部分写了30，却没有乘4，所以得到30 + 4 = 34。宽的那部分是4 × 30 = 120。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bts-carry"><div class="label"><a href="#chk-bts-carry">自测 8.4</a> · 自测答案</div><ol>
+<li>2 × 7 = 14：写4，进1。2 × 3 = 6，还有6 + 1 = 7。积是74。</li>
+<li>5 × 24 = 120和6 × 18 = 108。</li>
+<li>7 × 14 = 98和4 × 17 = 68。98更接近100。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bts-between"><div class="label"><a href="#chk-bts-between">自测 8.5</a> · 自测答案</div><ol>
+<li>在3 × 40 = 120和3 × 50 = 150之间。</li>
+<li>不是。5 × 19在5 × 10 = 50和5 × 20 = 100之间，而且接近100，因为19接近20。积是50 + 45 = 95。</li>
+<li>6 × 31 = 180 + 6 = 186。它在180和240之间。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-bts-pictures"><div class="label"><a href="#exr-bts-pictures">练习 8.1</a> · 解答</div><p>(a) 2 × 34 = 68。(b) 3 × 21 = 63。(c) 5 × 14 = 50 + 20 = 70。(d) 4 × 30 = 120。</p>
+</div><div class="box solution" id="solution-exr-bts-fill-tens"><div class="label"><a href="#exr-bts-fill-tens">练习 8.2</a> · 解答</div><p>80, 90, 120, 200.</p>
+</div><div class="box solution" id="solution-exr-bts-fill-split"><div class="label"><a href="#exr-bts-fill-split">练习 8.3</a> · 解答</div><p>20 + 6 = 26和60 + 6 = 66。</p>
+</div><div class="box solution" id="solution-exr-bts-cartons"><div class="label"><a href="#exr-bts-cartons">练习 8.4</a> · 解答</div><p>3 × 12 = 30 + 6 = 36个鸡蛋。</p>
+</div><div class="box solution" id="solution-exr-bts-tickets"><div class="label"><a href="#exr-bts-tickets">练习 8.5</a> · 解答</div><p>5 × 20 = 100.</p>
+</div><div class="box solution" id="solution-exr-bts-grids"><div class="label"><a href="#exr-bts-grids">练习 8.6</a> · 解答</div><p>2 × 40 = 80和2 × 5 = 10，所以是2 × 45 = 90。</p>
+</div><div class="box solution" id="solution-exr-bts-columns"><div class="label"><a href="#exr-bts-columns">练习 8.7</a> · 解答</div><p>3 × 25 = 75, 4 × 18 = 72, 5 × 17 = 85, 6 × 15 = 90.</p>
+</div><div class="box solution" id="solution-exr-bts-find-the-error"><div class="label"><a href="#exr-bts-find-the-error">练习 8.8</a> · 解答</div><p>5 × 23在5 × 20 = 100和5 × 30 = 150之间，所以103对23来说太小了；23比20多3。5 × 23 = 100 + 15 = 115。本加的是3，而不是5 × 3 = 15。</p>
+</div><div class="box solution" id="solution-exr-bts-between"><div class="label"><a href="#exr-bts-between">练习 8.9</a> · 解答</div><p>在6 × 30 = 180和6 × 40 = 240之间。6 × 38 = 180 + 48 = 228。</p>
+</div><div class="box solution" id="solution-exr-bts-buses-again"><div class="label"><a href="#exr-bts-buses-again">练习 8.10</a> · 解答</div><p>4 × 28 = 80 + 32 = 112个座位。是的，座位够，还剩2个座位。</p>
+</div><div class="box solution" id="solution-exr-bts-months"><div class="label"><a href="#exr-bts-months">练习 8.11</a> · 解答</div><p>3 × 30 = 90和3 × 31 = 93。所以3个月大约有90天。</p>
+</div><div class="box solution" id="solution-exr-bts-hundreds"><div class="label"><a href="#exr-bts-hundreds">练习 8.12</a> · 解答</div><p>3 × 100 = 300、3 × 20 = 60和3 × 3 = 9。所以是3 × 123 = 369。</p>
+</div><div class="box solution" id="solution-exr-bts-closest"><div class="label"><a href="#exr-bts-closest">练习 8.13</a> · 解答</div><p>3 × 45 = 135、3 × 54 = 162、4 × 35 = 140、4 × 53 = 212、5 × 34 = 170、5 × 43 = 215。最接近的是3 × 45 = 135，相差35。</p>
+</div><div class="box solution" id="solution-exr-bts-missing-digit"><div class="label"><a href="#exr-bts-missing-digit">练习 8.14</a> · 解答</div><p>96 ÷ 4 = 24，所以这个数字是4：4 × 24 = 80 + 16 = 96。</p>
+</div><div class="box solution" id="solution-exr-bts-two-ways"><div class="label"><a href="#exr-bts-two-ways">练习 8.15</a> · 解答</div><p>拆分：8 × 20 = 160和8 × 5 = 40，所以是8 × 25 = 200。翻倍：25、50、100、200。两种方法都得到200。</p>
+</div><h2 id="part-8-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？大约800年前，1202年，比萨的莱昂纳多写了一本很长的计算书《算盘书》。今天我们叫他斐波那契。他的书教欧洲的商人用0到9这些数字写数，并且像你在这一章里一样，一位一位地乘数<a href="#ref-sigler2002">〔12〕</a>。在那之前，他们中的许多人用罗马数字和计数板。</p>
+</div><h3>接下来会学到</h3>
+<p>在第9章，你用乘法求长方形里小正方形的个数。在第11章，你在两步计算的应用题里用这些积。再往后，你乘含百位的数，然后乘两个大数，例如23 × 45，用的是分成四块的方格图。在代数里，同样的拆分就是分配律：3 × (30 + 2) = 3 × 30 + 3 × 2。</p>
+<h3>给和孩子一起阅读的成年人</h3>
+<p>这一章的拆分法是一切笔算乘法的根本。先让孩子用积木和方格图练几个星期，再用竖式<a href="#ref-vandewalle2019">〔1〕</a>。每次都要问数字表示什么：在4 × 26里，2是2个十，进位的2也是2个十。在算之前先估算，比如&quot;在80和120之间&quot;，能帮助孩子发现像812这样的答案。用钱来练习很好：3张票每张25，或者4本书每本18。</p>
+</section><section id="c9"><h1 id="part-9-index">第 9 章　数方格：面积</h1><p>兰兰和本各有一块巧克力，如 <a href="#fig-csq-opening">图 9.1</a> 所示。兰兰的巧克力又长又细。本的巧克力又短又宽。“我的巧克力更长，所以我的巧克力更多，”兰兰说。“但我的更宽，”本说。谁的巧克力更多？</p>
+<figure id="fig-csq-opening"><img src="fig/s3-csq-opening.svg" alt="图 9.1" /><figcaption>图 9.1　两块巧克力：兰兰的巧克力有 2 行，每行 7 块；本的巧克力有 4 行，每行 4 块。</figcaption></figure><p>小金说：“数一数块数。所有块都是同样大的正方形。”兰兰的巧克力有 2 行，每行 7 块，所以是 2 × 7 = 14 块。本的巧克力有 4 行，每行 4 块，所以是 4 × 4 = 16 块。本的巧克力更多，但他的巧克力更短。在这一章里，你要学习用方格测量一个图形覆盖了多大面积。</p>
+<h3>目标</h3>
+<p>在这一章里，你要学会：</p>
+<ul>
+<li>用方格铺满两个图形，来比较它们的面积；</li>
+<li>通过数方格求图形的面积；</li>
+<li>用乘法求长方形的面积；</li>
+<li>用平方厘米和平方米测量面积；</li>
+<li>求由长方形组成的图形的面积。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你会认识正方形和长方形（<a href="https://qiuyi111.github.io/math3-handbook-zh/S1/#sec-four-sides">S1《正方形和长方形》</a>）。你能数出由方格组成的长方形中有多少个方格（<a href="#sec-squared-paper">2.4　方格纸上的阵列</a>）。你能用尺量出以厘米为单位的长度（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-use-a-ruler">S2《用尺子量》</a>）。你能把一个数分成十和个，再做乘法（<a href="#sec-split-tens-and-ones">8.2　分成十位和个位</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>面积是一个图形所覆盖的平面部分的大小。在这一章里，孩子用我们量长度的方法来量它：用一个单位，这里是一个方格，一遍一遍地铺，不留空隙，也不互相重叠。长方形中一行的方格组成一个阵列，所以长方形的面积是一个乘法。在孩子数过方格、看懂每行之前，不要给他“长乘宽”的规则。常见的错误有：只数边上的方格；把面积和图形一周的长度弄混；把面积的单位写成 cm。怎么帮助：剪一些纸方格，用它们铺书本、地砖和盒子。</p>
+</div><h2 id="sec-which-covers-more">9.1　哪个盖住的更多？</h2><p>小金用同样大小的正方形瓷砖拼出两个图形，如<a href="#fig-csq-cover">图 9.2</a>所示。图形(a)是长条的，图形(b)有一个角。哪个图形在桌子上盖住的更多？数一数瓷砖就知道了。图形(a)有9块瓷砖，图形(b)有10块瓷砖。所以图形(b)盖住的更多。</p>
+<figure id="fig-csq-cover"><img src="fig/s3-csq-cover.svg" alt="图 9.2" /><figcaption>图 9.2　用同样大小的瓷砖拼出的两个图形：(a) 9块瓷砖；(b) 10块瓷砖。</figcaption></figure><p>你不能总是把一个图形叠在另一个上比一比。但是，你可以用同样大小的正方形铺满每个图形，再数正方形的个数。</p>
+<div class="box proposition" id="prop-csq-compare"><div class="label">命题 9.1　数同样大小的正方形</div><p>要比较两个图形，就用同样大小的正方形铺满每个图形，不留空隙，也不重叠。需要更多正方形的图形盖住的更多。</p>
+</div><div class="box proof"><div class="label">为什么这样做有用</div><p>每个正方形在桌子上盖住的面积都一样大。正方形多的图形就有更多这样相同大小的面积，所以它盖住的更多。有空隙，图形的一部分就没算进去；有重叠，一部分就会被算两次。</p>
+</div><div class="box example" id="ex-csq-floors"><div class="label">例 9.1　两个地面</div><p>厨房地面铺了30块正方形瓷砖，浴室地面铺了24块同样大小的瓷砖。厨房地面更大，因为要多用6块瓷砖。</p>
+</div><div class="box pitfall" id="pit-csq-two-sizes"><div class="label">易错点 9.1　两种大小的正方形</div><p>本用大正方形铺了一本书，又用小正方形铺了另一本书。他数出8个大正方形和20个小正方形，就说第二本书更大。这样的比较不公平。一个小正方形比一个大正方形盖住的少。两本书要用同样大小的正方形。</p>
+</div><div class="box check" id="chk-csq-cover"><div class="label">自测 9.1　<a href="#answer-chk-csq-cover">自测答案</a></div><ol>
+<li>一个图形有12个正方形，另一个图形有15个同样大小的正方形。哪个图形盖住的更多？</li>
+<li>在方格纸上画两个不同的图形，各用5个正方形。一个比另一个盖住的更多吗？</li>
+<li>为什么正方形之间不能有空隙？</li>
+</ol>
+</div><h2 id="sec-area-in-squares">9.2　用方格表示的面积</h2><p>图形所占平面的大小是它的<strong>面积</strong>。我们用方格来度量面积。一个图形的面积，就是铺满它所用的方格数；方格之间不能有空隙，也不能重叠。在<a href="#fig-csq-cover">图 9.2</a>中，图形 (a) 的面积是 9 个方格，图形 (b) 的面积是 10 个方格。</p>
+<p>面积相同的图形，样子可能不一样。<a href="#fig-csq-same">图 9.3</a>中的每个图形都由 6 个方格组成，所以每个图形的面积都是 6 个方格。</p>
+<figure id="fig-csq-same"><img src="fig/s3-csq-same.svg" alt="图 9.3" /><figcaption>图 9.3　四个面积都是 6 个方格的图形：(a) 一排 6 个；(b) 2 排，每排 3 个；(c) 一个 L 形；(d) 一个阶梯形。</figcaption></figure><div class="box proposition" id="prop-csq-same"><div class="label">命题 9.2　移动方格，面积不变</div><p>如果你把一个图形的方格移动一下，做出一个新图形，既没有增加方格，也没有拿走方格，那么新图形的面积和原来一样。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>面积就是方格的个数。移动方格时，方格的个数没有变。所以数出来的个数不变，面积也不变。</p>
+</div><div class="box example" id="ex-csq-cut"><div class="label">例 9.2　剪开再移动</div><p>一条由 2 排、每排 6 个方格组成的长条，面积是 12 个方格。把它剪成两块，每块是 2 排、每排 3 个方格，再把一块放到另一块的上面。新图形有 4 排，每排 3 个方格，它的面积也是 12 个方格。</p>
+</div><div class="box pitfall" id="pit-csq-count-twice"><div class="label">易错点 9.2　每个方格只数一次</div><p>兰兰先一排一排地数一个图形的方格，然后沿着第一列往下数。她把角上的那个方格数了两次，所以多算了一个。数方格的时候，在每个方格上点一个点。这样你就能看出哪些方格已经数过了。</p>
+</div><div class="box check" id="chk-csq-same"><div class="label">自测 9.2　<a href="#answer-chk-csq-same">自测答案</a></div><ol>
+<li>画出三个不同的图形，每个图形的面积都是 4 个方格。</li>
+<li>一个图形有 3 排，每排 2 个方格。兰兰把一个方格移到某一排的末尾。新图形的面积是多少？</li>
+<li>一个又长又细的图形和一个正方形，面积能一样吗？举个例子。</li>
+</ol>
+</div><h2 id="sec-rows-times-squares">9.3　每排的格子数乘排数</h2><p>求一个大长方形的面积，不需要一个一个地数方格。长方形里的方格排成一排一排的，每一排都一样长。所以这个长方形是一个阵列，就像你在<a href="#sec-squared-paper">2.4　方格纸上的阵列</a>中看到的那样。<a href="#fig-csq-rows">图 9.4</a>中的长方形有 3 排，每排 5 个方格，所以它的面积是3 × 5 = 15个方格。</p>
+<figure id="fig-csq-rows"><img src="fig/s3-csq-rows.svg" alt="图 9.4" /><figcaption>图 9.4　一个长方形有 3 排，每排 5 个方格：它的面积是 15 个方格。</figcaption></figure><div class="box proposition" id="prop-csq-rows"><div class="label">命题 9.3　长方形的面积</div><p>由方格组成的长方形，它的面积等于排数乘每排的格子数。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>这个长方形是一个方格阵列，所以它是几组同样多的方格：每一排就是一组。方格的总数等于排数乘每排的格子数（<a href="#prop-arr-rectangle">命题 2.4</a>）。面积就是这个方格数。</p>
+</div><div class="box example" id="ex-csq-turn"><div class="label">例 9.3　把长方形转过来</div><p>把<a href="#fig-csq-rows">图 9.4</a>中的长方形侧过来转一下。现在它有 5 排，每排 3 个方格。面积是5 × 3 = 15个方格，和原来一样。旋转交换的规律告诉你3 × 5 = 5 × 3。</p>
+</div><div class="box pitfall" id="pit-csq-edge"><div class="label">易错点 9.3　要数所有的方格，不要只数边上的</div><p>本数了长方形边上的方格：上面 5 个，下面 5 个，中间一排的两头各有 1 个。他数出 12 个。可是面积要数每一个方格，中间的方格也要数。这个长方形有 3 排，每排 5 个，所以是 15 个方格。</p>
+</div><div class="box check" id="chk-csq-rows"><div class="label">自测 9.3　<a href="#answer-chk-csq-rows">自测答案</a></div><ol>
+<li>求一个长方形的面积，它有 4 排，每排 6 个方格。</li>
+<li>一个长方形有 7 排，每排 3 个方格。用两种方法求它的面积。</li>
+<li>一个长方形的面积是 20 个方格，有 4 排。每排有多少个方格？</li>
+</ol>
+</div><h2 id="sec-square-centimetres">9.4　平方厘米</h2><p>用来量面积的纸方格可以大，也可以小。为了让每个人量出的面积都一样，我们使用同样大小的方格。边长为 1 cm 的方格是一个平方厘米。我们写作 1 cm²。² 是一个小小的 2。读作“一平方厘米”。</p>
+<p><a href="#fig-csq-cm">图 9.5</a>中的长方形长 4 cm，宽 3 cm。沿着边每 1 厘米画一条线。这些线把长方形分成 3 排、每排 4 个方格，每个方格是 1 cm²。所以面积是3 × 4 = 12 cm²。</p>
+<figure id="fig-csq-cm"><img src="fig/s3-csq-cm.svg" alt="图 9.5" /><figcaption>图 9.5　一个长 4 cm、宽 3 cm 的长方形，分成 1 cm² 的方格：它的面积是 12 cm²。</figcaption></figure><div class="box proposition" id="prop-csq-cm"><div class="label">命题 9.4　边长以厘米计</div><p>一个长 4 cm、宽 3 cm 的长方形，面积是3 × 4 = 12 cm²。对于边长都是整厘米数的长方形，把两条边长相乘，就得到以平方厘米为单位的面积。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>沿着每 1 厘米画的线，把长方形分成一排排 1 cm² 的方格。以厘米计的宽就是排数。以厘米计的长就是每排的方格数。所以<a href="#prop-csq-rows">命题 9.3</a>就给出了面积。</p>
+</div><div class="box example" id="ex-csq-metre"><div class="label">例 9.4　平方米</div><p>要量地板，平方厘米太小了。边长为 1 m 的方格是一个平方米，1 m²。一个长 4 m、宽 3 m 的房间，地板面积是3 × 4 = 12 m²。它的面积是 12 个方格，不过现在每个方格都有一张桌子那么大。</p>
+</div><div class="box pitfall" id="pit-csq-unit"><div class="label">易错点 9.4　写面积时用 cm²</div><p>小金求一张长 5 cm、宽 2 cm 的卡片的面积，她写成 10 cm。可是 10 cm 是长度，比如一支铅笔的长度。这张卡片的面积是 10 个 1 cm² 的方格，所以要写成 10 cm²。</p>
+</div><div class="box check" id="chk-csq-cm"><div class="label">自测 9.4　<a href="#answer-chk-csq-cm">自测答案</a></div><ol>
+<li>求一个长方形的面积，它长 6 cm，宽 2 cm。</li>
+<li>一个正方形的边长是 5 cm。求它的面积。</li>
+<li>一块花园的面积，你用哪个单位：cm² 还是 m²？为什么？</li>
+</ol>
+</div><h2 id="sec-split-into-rectangles">9.5　分成几个长方形</h2><p><a href="#fig-csq-split">图 9.6</a>中的图形不是长方形。它是一个 L 形。但是你可以用一条线把它分成两个长方形。上面一部分有 2 排，每排 3 个方格，所以是 6 个方格。下面一部分有 2 排，每排 6 个方格，所以是 12 个方格。这个 L 形的面积是6 + 12 = 18个方格。</p>
+<figure id="fig-csq-split"><img src="fig/s3-csq-split.svg" alt="图 9.6" /><figcaption>图 9.6　一个 L 形分成两个长方形：(a) 这个 L 形；(b) 一部分是 6 个方格，另一部分是 12 个方格。</figcaption></figure><div class="box proposition" id="prop-csq-split"><div class="label">命题 9.5　把各部分加起来</div><p>如果你把一个图形分成几部分，各部分没有重叠，那么这个图形的面积就是各部分面积的和。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>图形的每一个方格都在某一部分里，而且只在一部分里。所以把各部分的方格数加起来时，图形的每个方格只数了一次。</p>
+</div><div class="box example" id="ex-csq-big"><div class="label">例 9.5　一个大长方形</div><p>一个长方形有 4 排，每排 13 个方格。像<a href="#sec-split-tens-and-ones">8.2　分成十位和个位</a>中那样，把每一排分成 10 个方格和 3 个方格。两部分分别有4 × 10 = 40个和4 × 3 = 12个方格。面积是40 + 12 = 52个方格。</p>
+</div><div class="box pitfall" id="pit-csq-overlap"><div class="label">易错点 9.5　不要重复数同一部分</div><p>本把<a href="#fig-csq-split">图 9.6</a>中的 L 形分成一个高的部分（4 排，每排 3 个）和一个宽的部分（2 排，每排 6 个）。他得到12 + 12 = 24。但是这两部分重叠了：左下角 2 排、每排 3 个的方格，两部分里都有。要把图形切开，让每个方格只属于一部分。</p>
+</div><h3>游戏：填满方格</h3>
+<p>这是一个两人游戏，需要两枚骰子、一个 10 排、每排 10 个方格的方格图，还有每人一支铅笔。掷两枚骰子。一枚骰子给出排数，另一枚给出每排的方格数。在方格图上没有用到的格子里，画出这样大小的长方形，并在里面写上它的面积。如果画不下这样大小的长方形，这一轮就轮空。没有一个人能再画时，每人把自己画的长方形的面积加起来。总数大的获胜。<a href="#fig-csq-game">图 9.7</a>显示的是四轮后的游戏。</p>
+<figure id="fig-csq-game"><img src="fig/s3-csq-game.svg" alt="图 9.7" /><figcaption>图 9.7　四轮后的填方格游戏：兰兰画了 3 × 4 和 2 × 5，本画了 6 × 1 和 4 × 4。</figcaption></figure><div class="box check" id="chk-csq-split"><div class="label">自测 9.5　<a href="#answer-chk-csq-split">自测答案</a></div><ol>
+<li>一个图形由一个 3 排、每排 4 个方格的长方形和一个 2 排、每排 2 个方格的长方形拼成。求它的面积。</li>
+<li>求一个长方形的面积，它有 3 排，每排 12 个方格。把它分成整十和个位来算。</li>
+<li>在游戏中，本掷出 5 和 6。他在长方形里写什么面积？</li>
+</ol>
+</div><h2 id="part-9-summary">本章小结</h2><ul>
+<li>在这一章开始时，兰兰的长条有 14 块，本的长条有 16 块。较短的那条长条有更多巧克力。</li>
+<li>要比较两个图形，就用同样大小的正方形把两个图形都盖住，不留空隙，也不重叠，然后数一数（<a href="#prop-csq-compare">命题 9.1</a>）。</li>
+<li>图形的面积就是盖住它的正方形的个数。移动这些正方形不会改变面积（<a href="#prop-csq-same">命题 9.2</a>）。</li>
+<li>长方形的面积等于行数乘以每行正方形的个数（<a href="#prop-csq-rows">命题 9.3</a>）。</li>
+<li>边长是 1 cm 的正方形，面积是 1 cm²。长 4 cm、宽 3 cm 的长方形，面积是 12 cm²（<a href="#prop-csq-cm">命题 9.4</a>）。</li>
+<li>要想求由长方形组成的图形的面积，就把它切成几个长方形，再把它们的面积加起来（<a href="#prop-csq-split">命题 9.5</a>）。</li>
+</ul>
+<h2 id="part-9-exercises">练习</h2><div class="box exercise" id="exr-csq-pictures"><div class="label">练习 9.1　<a href="#solution-exr-csq-pictures">解答</a></div><p>求 <a href="#fig-csq-practice">图 9.8</a> 中每个图形的面积，用方格数表示。</p>
+</div><figure id="fig-csq-practice"><img src="fig/s3-csq-practice.svg" alt="图 9.8" /><figcaption>图 9.8　方格纸上的四个图形：(a) 一个长方形；(b) 一个正方形；(c) 一个 L 形；(d) 一个带台阶的图形。</figcaption></figure><div class="box exercise" id="exr-csq-rectangles"><div class="label">练习 9.2　<a href="#solution-exr-csq-rectangles">解答</a></div><p>求长方形的面积：(a) 2 行，每行 8 个方格；(b) 5 行，每行 5 个方格；(c) 6 行，每行 4 个方格。</p>
+</div><div class="box exercise" id="exr-csq-compare"><div class="label">练习 9.3　<a href="#solution-exr-csq-compare">解答</a></div><p>图形 A 有 3 行，每行 4 个方格。图形 B 有 2 行，每行 7 个同样大小的方格。哪个图形的面积更大？</p>
+</div><div class="box exercise" id="exr-csq-cards"><div class="label">练习 9.4　<a href="#solution-exr-csq-cards">解答</a></div><p>一张卡片长 6 cm，宽 3 cm。求它的面积，用 cm² 表示。</p>
+</div><div class="box exercise" id="exr-csq-draw"><div class="label">练习 9.5　<a href="#solution-exr-csq-draw">解答</a></div><p>在方格纸上画两个不同的长方形，面积都是 12 个方格。</p>
+</div><div class="box exercise" id="exr-csq-unit"><div class="label">练习 9.6　<a href="#solution-exr-csq-unit">解答</a></div><p>求下列物体的面积时，用哪个单位，cm² 还是 m²？(a) 一枚邮票；(b) 一个足球场；(c) 这本书的一页；(d) 一间教室的地面。</p>
+</div><div class="box exercise" id="exr-csq-chocolate"><div class="label">练习 9.7　<a href="#solution-exr-csq-chocolate">解答</a></div><p>一块巧克力有 24 小方格，排成 3 行。每行有多少块？兰兰吃掉了一行。剩下的巧克力面积是多少块？</p>
+</div><div class="box exercise" id="exr-csq-tiles"><div class="label">练习 9.8　<a href="#solution-exr-csq-tiles">解答</a></div><p>一块地面长 5 m，宽 4 m。每块方砖的面积是 1 m²。一盒装 6 块砖。地面上有多少块砖？需要几盒？</p>
+</div><div class="box exercise" id="exr-csq-all-rectangles"><div class="label">练习 9.9　<a href="#solution-exr-csq-all-rectangles">解答</a></div><p>找出所有面积为 18 个方格的长方形。写出每个长方形的行数和每行的方格数。</p>
+</div><div class="box exercise" id="exr-csq-l-shape"><div class="label">练习 9.10　<a href="#solution-exr-csq-l-shape">解答</a></div><p>有一个图形由两部分组成：上面是一个长 5 cm、宽 2 cm 的长方形，下面是一个边长 2 cm 的正方形，正方形贴在这个长方形的一端。画出这个图形并求它的面积。</p>
+</div><div class="box exercise" id="exr-csq-big-row"><div class="label">练习 9.11　<a href="#solution-exr-csq-big-row">解答</a></div><p>求一个长方形的面积，它有 3 行，每行 24 个方格。用分成十和个的方法计算。</p>
+</div><div class="box exercise" id="exr-csq-square-sides"><div class="label">练习 9.12　<a href="#solution-exr-csq-square-sides">解答</a></div><p>一个正方形的面积是 36 cm²。它的每条边长是多少？</p>
+</div><div class="box exercise" id="exr-csq-hole"><div class="label">练习 9.13　<a href="#solution-exr-csq-hole">解答</a></div><p>一块地毯由 6 行 8 个方格组成。一只猫坐在其中 2 行 3 个方格的部分上。地毯上能看到多大面积？</p>
+</div><div class="box exercise" id="exr-csq-double"><div class="label">练习 9.14　<a href="#solution-exr-csq-double">解答</a></div><p>一个长方形长 4 cm，宽 3 cm。兰兰做了一个新长方形，长和宽都是原来的 2 倍。它的面积是原来的几倍？</p>
+</div><div class="box exercise" id="exr-csq-garden"><div class="label">练习 9.15　<a href="#solution-exr-csq-garden">解答</a></div><p>本的菜园长 7 m，宽 6 m。园里有一个 2 m × 3 m 的池塘。其余部分是草地。求草地的面积。</p>
+</div><h3>议一议</h3>
+<ul>
+<li>兰兰说：“更长的图形面积总是更大。”她说得对吗？画图说明。</li>
+<li>为什么我们用方格来量面积，而不用圆？</li>
+<li>在家里你能看到哪些由方格组成的图形，比如地砖？求它的面积。</li>
+</ul>
+<h2 id="part-9-solutions">答案与解法</h2><div class="box answer" id="answer-chk-csq-cover"><div class="label"><a href="#chk-csq-cover">自测 9.1</a> · 自测答案</div><ol>
+<li>有 15 个方格的图形。</li>
+<li>不对。两个图形都有 5 个同样大小的方格，所以它们覆盖的面积一样大。</li>
+<li>有空隙会漏掉图形的一部分，所以数出来的结果偏小。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-csq-same"><div class="label"><a href="#chk-csq-same">自测 9.2</a> · 自测答案</div><ol>
+<li>例如 1 行 4 个方格，2 行 2 个方格，还有一个 L 形：3 个方格，一端下面再多 1 个方格。</li>
+<li>6 个方格。兰兰挪动了一个方格，但她没有增加也没有减少方格。</li>
+<li>对。1 行 4 个方格和 2 行 2 个方格的正方形，面积都是 4 个方格。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-csq-rows"><div class="label"><a href="#chk-csq-rows">自测 9.3</a> · 自测答案</div><ol>
+<li>4 × 6 = 24 个方格。</li>
+<li>7 × 3 = 21 个方格，或者 7 个 7 个地数：7，14，21。</li>
+<li>每行 20 ÷ 4 = 5 个方格。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-csq-cm"><div class="label"><a href="#chk-csq-cm">自测 9.4</a> · 自测答案</div><ol>
+<li>2 × 6 = 12 cm²。</li>
+<li>5 × 5 = 25 cm²。</li>
+<li>m²，因为菜园比一平方厘米大得多。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-csq-split"><div class="label"><a href="#chk-csq-split">自测 9.5</a> · 自测答案</div><ol>
+<li>12 + 4 = 16 个方格。</li>
+<li>3 × 10 = 30 和 3 × 2 = 6，所以是 30 + 6 = 36 个方格。</li>
+<li>5 × 6 = 30 个方格。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-csq-pictures"><div class="label"><a href="#exr-csq-pictures">练习 9.1</a> · 解答</div><p>(a) 2 行 6 个方格的长方形：12 个方格。(b) 3 行 3 个方格的正方形：9 个方格。(c) 3 行 2 个方格，下面再加 1 行 3 个方格的 L 形：6 + 3 = 9 个方格。(d) 上面 1 行 2 个方格、下面 2 行 4 个方格的台阶形：2 + 8 = 10 个方格。</p>
+</div><div class="box solution" id="solution-exr-csq-rectangles"><div class="label"><a href="#exr-csq-rectangles">练习 9.2</a> · 解答</div><p>(a) 2 × 8 = 16 个方格。(b) 5 × 5 = 25 个方格。(c) 6 × 4 = 24 个方格。</p>
+</div><div class="box solution" id="solution-exr-csq-compare"><div class="label"><a href="#exr-csq-compare">练习 9.3</a> · 解答</div><p>图形 A 有 3 × 4 = 12 个方格，图形 B 有 2 × 7 = 14 个方格。图形 B 的面积更大。</p>
+</div><div class="box solution" id="solution-exr-csq-cards"><div class="label"><a href="#exr-csq-cards">练习 9.4</a> · 解答</div><p>3 × 6 = 18 cm²。</p>
+</div><div class="box solution" id="solution-exr-csq-draw"><div class="label"><a href="#exr-csq-draw">练习 9.5</a> · 解答</div><p>例如 3 行 4 个方格，2 行 6 个方格，或 1 行 12 个方格。</p>
+</div><div class="box solution" id="solution-exr-csq-unit"><div class="label"><a href="#exr-csq-unit">练习 9.6</a> · 解答</div><p>(a) cm²。(b) m²。(c) cm²。(d) m²。</p>
+</div><div class="box solution" id="solution-exr-csq-chocolate"><div class="label"><a href="#exr-csq-chocolate">练习 9.7</a> · 解答</div><p>每行 24 ÷ 3 = 8 块。兰兰吃掉一行后，剩下 2 行，每行 8 块：共 16 块。</p>
+</div><div class="box solution" id="solution-exr-csq-tiles"><div class="label"><a href="#exr-csq-tiles">练习 9.8</a> · 解答</div><p>地面的面积是 4 × 5 = 20 m²，所以需要 20 块砖。20 ÷ 6 = 3  r  2。3 盒有 18 块砖，还差 2 块，所以需要 4 盒。</p>
+</div><div class="box solution" id="solution-exr-csq-all-rectangles"><div class="label"><a href="#exr-csq-all-rectangles">练习 9.9</a> · 解答</div><p>1 行 18 个，2 行 9 个，3 行 6 个，6 行 3 个，9 行 2 个，18 行 1 个。后三种是前三种横过来放的。</p>
+</div><div class="box solution" id="solution-exr-csq-l-shape"><div class="label"><a href="#exr-csq-l-shape">练习 9.10</a> · 解答</div><p>长方形的面积是 2 × 5 = 10 cm²，正方形的面积是 2 × 2 = 4 cm²。总面积是 10 + 4 = 14 cm²。</p>
+</div><div class="box solution" id="solution-exr-csq-big-row"><div class="label"><a href="#exr-csq-big-row">练习 9.11</a> · 解答</div><p>3 × 20 = 60 和 3 × 4 = 12，所以是 60 + 12 = 72 个方格。</p>
+</div><div class="box solution" id="solution-exr-csq-square-sides"><div class="label"><a href="#exr-csq-square-sides">练习 9.12</a> · 解答</div><p>6 cm，因为 6 × 6 = 36。</p>
+</div><div class="box solution" id="solution-exr-csq-hole"><div class="label"><a href="#exr-csq-hole">练习 9.13</a> · 解答</div><p>地毯的面积是 6 × 8 = 48 个方格。猫盖住了 2 × 3 = 6 个方格。你能看到 48 − 6 = 42 个方格。</p>
+</div><div class="box solution" id="solution-exr-csq-double"><div class="label"><a href="#exr-csq-double">练习 9.14</a> · 解答</div><p>新长方形长 8 cm，宽 6 cm，所以面积是 6 × 8 = 48 cm²。原来的面积是 3 × 4 = 12 cm²。48 = 4 × 12，所以面积是原来的 4 倍，而不是 2 倍。</p>
+</div><div class="box solution" id="solution-exr-csq-garden"><div class="label"><a href="#exr-csq-garden">练习 9.15</a> · 解答</div><p>菜园的面积是 6 × 7 = 42 m²。池塘的面积是 2 × 3 = 6 m²。草地的面积是 42 − 6 = 36 m²。</p>
+</div><h2 id="part-9-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？大约 2000 年前，中国老师写了一本数学问题书，叫《九章算术》。它的第一章讲的是田地。第一个问题问的是一块宽 15 步、长 16 步的田的面积。这本书的规则是把宽和长相乘 <a href="#ref-shen1999">〔4〕</a>。答案是 240 平方步，这曾是中国的一个土地面积单位。</p>
+</div><h3>以后会学到什么</h3>
+<p>在第 11 章，你会用面积解决两步计算的应用题。在 S5，你会把长方形分成相等的部分来表示分数。在 S7，你会求三角形、圆和许多其他图形的面积，还会学习图形一周的长度，也就是周长。在 S11，一个由两部分组成的长方形的面积会说明为什么 a × (b + c) = a × b + a × c。</p>
+<h3>给和孩子一起读这本书的成年人</h3>
+<p>面积和长度、质量一样，是一种计量。孩子需要一个单位，那就是方格，还需要看到这个单位铺的时候不留空隙、也不重叠 <a href="#ref-vandewalle2019">〔1〕</a>。当孩子看到一行一行的方格时，就会从数数过渡到乘法：这时长方形就是一个阵列。让孩子剪一剪、挪一挪纸方格：图形中不管方格怎么动，方格数不变，面积就不变。很多孩子有好几年会把面积和图形一周的长度弄混。问面积时，问“要多少个方格才能盖住它？”，问一周的长度时，问“它一周有多长？”。</p>
+</section><section id="c10"><h1 id="part-10-index">第 10 章　条形图</h1><p>3A 班投票选出班级聚会吃的水果。每个孩子挑一种水果。小金把投票结果画成了图画统计图，每个孩子对应一种水果，如 <a href="#fig-bgr-opening">图 10.1</a> 所示。“画 26 种水果要花很长时间，”小金说，“而且当图画大小不一样时，各行很难比较。”</p>
+<figure id="fig-bgr-opening"><img src="fig/s3-bgr-opening.svg" alt="图 10.1" /><figcaption>图 10.1　小金画的 3A 班水果投票的图画统计图。她的芒果画得比较大，所以 4 个芒果那一行看起来和 6 个苹果那一行一样长。</figcaption></figure><p>本说：“为每种水果画一个长条。让每个长条的高等于票数。”在这一章中，你将学习阅读和画带长条的图，并用它们通过加法、减法和乘法来回答问题。</p>
+<h3>目标</h3>
+<p>在这一章中，你将学会：</p>
+<ul>
+<li>阅读刻度为一的条形图；</li>
+<li>比较两个长条，并求出多多少；</li>
+<li>阅读一个结束于刻度两个标记之间的长条；</li>
+<li>根据计数表画条形图；</li>
+<li>用乘法表阅读刻度为五或十的图。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你会制作计数表，也会阅读图画统计图（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-picture-graph">S2《图画统计图》</a>，<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-read-a-graph">S2《问问图表》</a>）。你会阅读一幅图画代表 2 的图画统计图（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-one-picture-for-two">S2《一幅图代表两个》</a>）。你认识 5 和 10 的乘法表（<a href="#sec-table-of-five">3.3　5的乘法表</a>，<a href="#sec-table-of-ten">3.2　10的乘法表</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>条形图用长度表示数量，这样眼睛一眼就能比较它们。从图画统计图往前走的一步是刻度：也就是边上标明每个数量达到多高的那些数。孩子从长条的顶部横向看过去，对照刻度来读它。当刻度是 2、5 或 10 时，长条可能结束在两个标记之间，孩子要找出中间的值。常见的错误是数刻度的线而不数格，从错误的一端读长条，以及画出宽度不同的长条。怎样帮助孩子：一起为真实的东西画条形图，比如街上汽车的颜色。</p>
+</div><h2 id="sec-from-pictures-to-bars">10.1　从图画到长条</h2><p>本又一次画出了三甲班的投票情况，和<a href="#fig-bgr-bars">图 10.2</a>里一样。他在左边画了一条线，在上面标出 0 到 10 这些数。这些数就是刻度。每种水果他都从底线往上画一条长条。苹果的长条画到 6，因为有 6 个孩子投了苹果。像这样的图叫<strong>条形图</strong>。它有标题、刻度、每条长条下面的名称，而且所有长条的宽度都一样。</p>
+<figure id="fig-bgr-bars"><img src="fig/s3-bgr-bars.svg" alt="图 10.2" /><figcaption>图 10.2　三甲班的水果投票情况画成条形图：苹果 6，香蕉 9，芒果 4，橙子 7。</figcaption></figure><p>读长条上的数时，把手指放在长条的顶端。把手指平移到刻度那边，读出那里的数。香蕉的长条到 9，所以有 9 个孩子投了香蕉。最高的长条表示的得票最多。</p>
+<div class="box proposition" id="prop-bgr-height"><div class="label">命题 10.1　高度就是数量</div><p>在条形图里，每条长条的高度和它的数量一样。读长条时，从它的顶端平着移到刻度上。最高的长条数量最多，最短的长条数量最少。</p>
+</div><div class="box proof"><div class="label">为什么这样行得通</div><p>刻度让每个数量都有自己的高度，而且每 1 格都一样长。所以高一些的长条数量大一些，矮一些的长条数量小一些。</p>
+</div><div class="box example" id="ex-bgr-from-pictures"><div class="label">例 10.1　图和长条</div><p>在小金的象形统计图里，芒果那一行有 4 个水果。在金的条形图里，芒果的长条到 4 为止。两个图表示的是同样的投票结果。条形图画起来更快，而且所有长条宽度都一样。</p>
+</div><div class="box pitfall" id="pit-bgr-lines"><div class="label">易错点 10.1　读数刻度，不要数线</div><p>兰兰从橙子长条的顶端往下数刻度线，把 0 那条线也数了进去，数出了 8。可是长条到 7 就结束了。要读长条顶端的数，不要数 0 那条线。</p>
+</div><div class="box check" id="chk-bgr-bars"><div class="label">自测 10.1　<a href="#answer-chk-bgr-bars">自测答案</a></div><ol>
+<li>有多少个孩子投了橙子？</li>
+<li>哪种水果得票最少？</li>
+<li>一共有多少个孩子投了票？</li>
+</ol>
+</div><h2 id="sec-read-and-compare">10.2　读一读，比一比</h2><p>长条也可以横着放。这时名称在左边，刻度在底边。<a href="#fig-bgr-school">图 10.3</a> 显示了三乙班的孩子是怎样来上学的。读每条长条时，从它的末端往下移到刻度上：8 个孩子走路来，5 个坐公交来，3 个坐小汽车来，2 个骑自行车来。</p>
+<figure id="fig-bgr-school"><img src="fig/s3-bgr-school.svg" alt="图 10.3" /><figcaption>图 10.3　三乙班孩子是怎样来上学的：走路 8，公交 5，小汽车 3，自行车 2。</figcaption></figure><p>走路来的孩子比坐公交来的多多少个？走路的长条更长。它比公交的长条多出来的那一部分是 3 格。所以走路来的孩子多 3 个。也可以用减法：8 − 5 = 3。</p>
+<div class="box proposition" id="prop-bgr-compare"><div class="label">命题 10.2　多多少</div><p>要想知道一条长条比另一条多多少，就用大的数量减小的数量。在图上，这个差就是长条比短条多出来的那一部分。</p>
+</div><div class="box proof"><div class="label">为什么这样行得通</div><p>长条是由短条那么长的一段再加上多出来的这一段组成的。短条是小的数量，整条长条是大的数量。所以多出来的那一部分就是大的数量减小的数量。</p>
+</div><div class="box example" id="ex-bgr-fewer"><div class="label">例 10.2　少多少</div><p>骑自行车来的孩子比坐小汽车来的少多少个？3 − 2 = 1。骑自行车来少 1 个孩子。&quot;少多少&quot;和&quot;多多少&quot;是同一个差，只是从另一条长条来看。</p>
+</div><div class="box pitfall" id="pit-bgr-add-not-subtract"><div class="label">易错点 10.2　&quot;多多少&quot;不等于&quot;一共多少&quot;</div><p>本读到&quot;走路来的孩子比坐小汽车来的多多少个？&quot;，他把两个数加起来，得到8 + 3 = 11。可是 11 是走路或坐小汽车来的孩子一共多少人。这题问的是差：8 − 3 = 5。</p>
+</div><div class="box check" id="chk-bgr-school"><div class="label">自测 10.2　<a href="#answer-chk-bgr-school">自测答案</a></div><ol>
+<li>坐公交来的孩子比骑自行车来的多多少个？</li>
+<li>三乙班坐小汽车或骑自行车来的孩子有多少个？</li>
+<li>三乙班一共有多少个孩子？</li>
+</ol>
+</div><h2 id="sec-between-two-marks">10.3　在两个刻度之间</h2><p>小金、本和兰兰数了自己假期里读的书。他们画出了<a href="#fig-bgr-books">图 10.4</a>的条形图。刻度每次加 2：0，2，4，6，等等，就像<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-one-picture-for-two">S2《一幅图代表两个》</a>里一个图画代表 2 一样。兰兰的长条到 12 那个刻度，所以兰兰读了 12 本书。小金的长条到 10。</p>
+<figure id="fig-bgr-books"><img src="fig/s3-bgr-books.svg" alt="图 10.4" /><figcaption>图 10.4　假期里读的书，刻度每次加 2：兰兰 12，本 7，小金 10。</figcaption></figure><p>本的长条停在 6 和 8 之间刻度正中间的位置。6 和 8 中间的那个数是 7。所以本读了 7 本书。</p>
+<div class="box proposition" id="prop-bgr-between"><div class="label">命题 10.3　两个刻度的中间</div><p>当刻度每次加 2 时，停在两个刻度正中间的长条，表示它们中间的那个数。当刻度每次加 10 时，停在两个刻度正中间的长条，表示比下面那个刻度多 5 的数。</p>
+</div><div class="box proof"><div class="label">为什么这样行得通</div><p>刻度的每一格都一样长。刻度每次加 2 时，一格是 2，所以半格是 1。刻度每次加 10 时，一格是 10，所以半格是 5。停在正中间的长条，就是比下面那个刻度多半格。</p>
+</div><div class="box example" id="ex-bgr-tens"><div class="label">例 10.3　刻度每次加 10</div><p>在标着 0、10、20、30、40 的图上，一条长条停在 30 和 40 的正中间。它表示30 + 5 = 35。</p>
+</div><div class="box pitfall" id="pit-bgr-half-step"><div class="label">易错点 10.3　半格不一定是 1</div><p>兰兰把停在 20 和 30 正中间的长条读成了 21。可是每一格是 10，10 的一半是 5。这条长条表示 25。</p>
+</div><div class="box check" id="chk-bgr-books"><div class="label">自测 10.3　<a href="#answer-chk-bgr-books">自测答案</a></div><ol>
+<li>兰兰比本多读了多少本书？</li>
+<li>刻度每次加 2。一条长条停在 14 和 16 的正中间。它表示什么？</li>
+<li>刻度每次加 5。一条长条停在 0 后面的第三个刻度。它表示什么？</li>
+</ol>
+</div><h2 id="sec-draw-a-bar-graph">10.4　画条形图</h2><p>六月里，三丙班用画记表记录每天的天气：14 个晴天、9 个雨天、7 个多云天。这个班根据画记表画了条形图，就像<a href="#fig-bgr-weather">图 10.5</a>那样。</p>
+<figure id="fig-bgr-weather"><img src="fig/s3-bgr-weather.svg" alt="图 10.5" /><figcaption>图 10.5　六月的天气：晴天 14，雨天 9，多云 7，刻度每次加 2。</figcaption></figure><div class="box proposition" id="prop-bgr-draw"><div class="label">命题 10.4　画条形图的步骤</div><p>写一个标题。在底边画一条横线，在左边画一条竖线。选一个能超过最大数量的刻度，每一格一样长，写上数字。每个数量画一条长条，宽度都一样，中间留出空隙，并在每条长条下面写上名称。</p>
+</div><div class="box proof"><div class="label">为什么这样行得通</div><p>每一步都有它的作用。标题说明图表示什么。刻度必须超过最大数量，否则最长的那条长条画不下。每一格一样长，高度才能和数量对得上；宽度一样，眼睛就只会去比较长条的高度。</p>
+</div><div class="box example" id="ex-bgr-choose-scale"><div class="label">例 10.4　选刻度</div><p>最大的数量是 14。刻度每次加 1 需要 14 格，图会变得很高。刻度每次加 2，只要 7 格就能到 14。这个班选了每次加 2。这样 9 和 7 就停在两个刻度正中间。</p>
+</div><div class="box pitfall" id="pit-bgr-uneven"><div class="label">易错点 10.4　每格一样长</div><p>本在刻度上写 0，2，4，10，20，它们之间的间隔都一样。这样 20 的长条就不是 4 的长条的 5 倍长，图就不能正确地表示数量。每一格必须加上同一个数。</p>
+</div><h3>游戏：掷一掷，画一画</h3>
+<p>两个人玩的游戏，需要一颗骰子、方格纸和两支铅笔。每人先猜一猜，掷 20 次骰子，哪个数出现得最多。然后把骰子掷 20 次，用画记表记录出现的数。再把画记表画成条形图。谁猜的数长条最高，谁就赢。如果两条长条一样高，就再玩一次。<a href="#fig-bgr-game">图 10.6</a> 显示了掷 20 次后的图。</p>
+<figure id="fig-bgr-game"><img src="fig/s3-bgr-game.svg" alt="图 10.6" /><figcaption>图 10.6　掷 20 次后画出的图：数字 1 到 6 分别出现了 3、4、2、5、3 和 3 次。</figcaption></figure><div class="box check" id="chk-bgr-draw"><div class="label">自测 10.4　<a href="#answer-chk-bgr-draw">自测答案</a></div><ol>
+<li>把这些宠物画成条形图：5 只狗，3 只猫，6 条鱼。</li>
+<li>最大的数量是 30。哪种刻度更好：每次加 1、每次加 2，还是每次加 10？为什么？</li>
+<li>在<a href="#fig-bgr-game">图 10.6</a>里，哪个数出现得最多？这些次数加起来等于 20 吗？</li>
+</ol>
+</div><h2 id="sec-scales-of-five-and-ten">10.5　五和十的刻度</h2><p>一所学校的各个班级收集易拉罐来回收。收集的数量很大，所以 <a href="#fig-bgr-cans">图 10.7</a> 中的图使用了五的刻度。网格中每个方格代表 5 个易拉罐。3A 班的长条高 7 格。那就是 7 个五，所以是 7 × 5 = 35 个易拉罐。</p>
+<figure id="fig-bgr-cans"><img src="fig/s3-bgr-cans.svg" alt="图 10.7" /><figcaption>图 10.7　四个班级收集的易拉罐数量，刻度为五：3A 35，3B 50，3C 20，3D 45。</figcaption></figure><div class="box proposition" id="prop-bgr-steps"><div class="label">命题 10.5　格数乘刻度</div><p>当刻度的每一格都代表同一个数时，高 7 格的长条表示 7 × 个那个数。当每格是 5 时，7 格高的长条表示 7 × 5 = 35。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>长条由相等的格子组成，而且每一格都代表同一个数。所以这个长条就是相等的几组：7 组 5。根据 <a href="#prop-eqg-times-meaning">命题 1.2</a>，那是 7 × 5。</p>
+</div><div class="box example" id="ex-bgr-in-all"><div class="label">例 10.5　一共有多少</div><p>要求四个班级一共收集的易拉罐数量，就把各个长条加起来：35 + 50 + 20 + 45 = 150。你也可以数方格：7 + 10 + 4 + 9 = 30 个方格，然后 30 × 5 = 150。</p>
+</div><div class="box pitfall" id="pit-bgr-squares-not-cans"><div class="label">易错点 10.5　方格不是易拉罐</div><p>兰兰说 3C 班收集了 4 个易拉罐，因为它的长条高 4 格。但是每个方格代表 5 个易拉罐。3C 班收集了 4 × 5 = 20 个易拉罐。</p>
+</div><div class="box check" id="chk-bgr-cans"><div class="label">自测 10.5　<a href="#answer-chk-bgr-cans">自测答案</a></div><ol>
+<li>3B 班比 3C 班多收集了多少个易拉罐？</li>
+<li>一个长条高 6 格，每格代表 10。它表示多少？</li>
+<li>3E 班收集了 30 个易拉罐。它的长条高多少格？</li>
+</ol>
+</div><h2 id="part-10-summary">本章小结</h2><ul>
+<li>在这一章开头，小金为她们班的投票画了 26 个水果。本画了 4 根直条。</li>
+<li>在条形统计图中，每根直条的高度就是它的数量。读一根直条时，从它的顶端横向看它对着刻度上的哪个数（<a href="#prop-bgr-height">命题 10.1</a>）。</li>
+<li>要求多多少，就用较大的数量减去较小的数量（<a href="#prop-bgr-compare">命题 10.2</a>）。</li>
+<li>停在两个刻度中间的直条表示这两个刻度中间的数（<a href="#prop-bgr-between">命题 10.3</a>）。</li>
+<li>画条形统计图时，要写出标题，选一个间隔相等的刻度，再画一样宽的直条（<a href="#prop-bgr-draw">命题 10.4</a>）。</li>
+<li>当刻度的每一格表示 5 时，7 格高的直条表示 7 × 5 = 35（<a href="#prop-bgr-steps">命题 10.5</a>）。</li>
+</ul>
+<h2 id="part-10-exercises">练习</h2><div class="box exercise" id="exr-bgr-pets"><div class="label">练习 10.1　<a href="#solution-exr-bgr-pets">解答</a></div><p><a href="#fig-bgr-practice">图 10.8</a> 显示 3D 班孩子们养的宠物。有多少个孩子养狗？有多少个孩子养鸟？</p>
+</div><figure id="fig-bgr-practice"><img src="fig/s3-bgr-practice.svg" alt="图 10.8" /><figcaption>图 10.8　3D 班的宠物，刻度为二：狗 8，猫 6，鱼 3，鸟 5。</figcaption></figure><div class="box exercise" id="exr-bgr-most"><div class="label">练习 10.2　<a href="#solution-exr-bgr-most">解答</a></div><p>在 <a href="#fig-bgr-practice">图 10.8</a> 中，哪种宠物养的孩子最多？哪种宠物养的孩子最少？</p>
+</div><div class="box exercise" id="exr-bgr-more-cats"><div class="label">练习 10.3　<a href="#solution-exr-bgr-more-cats">解答</a></div><p>在 <a href="#fig-bgr-practice">图 10.8</a> 中，养狗的孩子比养猫的孩子多多少个？</p>
+</div><div class="box exercise" id="exr-bgr-read-scale"><div class="label">练习 10.4　<a href="#solution-exr-bgr-read-scale">解答</a></div><p>一个刻度每次增加十。一个长条在 0 之后的第 4 个刻度处结束。这个长条表示多少？</p>
+</div><div class="box exercise" id="exr-bgr-tally"><div class="label">练习 10.5　<a href="#solution-exr-bgr-tally">解答</a></div><p>20 辆汽车的颜色的计数表显示：红色 6，蓝色 4，白色 8，黑色 2。请画一个刻度为一的条形图。</p>
+</div><div class="box exercise" id="exr-bgr-fruit-total"><div class="label">练习 10.6　<a href="#solution-exr-bgr-fruit-total">解答</a></div><p>使用 <a href="#fig-bgr-bars">图 10.2</a>。有多少个孩子选了苹果或芒果？</p>
+</div><div class="box exercise" id="exr-bgr-pets-total"><div class="label">练习 10.7　<a href="#solution-exr-bgr-pets-total">解答</a></div><p>在 <a href="#fig-bgr-practice">图 10.8</a> 中，3D 班一共有多少只宠物？图中每个孩子有一只宠物。这个班有多少个孩子养宠物？</p>
+</div><div class="box exercise" id="exr-bgr-scale-five"><div class="label">练习 10.8　<a href="#solution-exr-bgr-scale-five">解答</a></div><p>一个条形图的刻度为五。兰兰的长条高 6 格，本的长条高 4 格。兰兰的长条多表示多少？</p>
+</div><div class="box exercise" id="exr-bgr-missing"><div class="label">练习 10.9　<a href="#solution-exr-bgr-missing">解答</a></div><p>3E 班有 25 个孩子。每个孩子选了一项运动：9 人选了足球，7 人选了游泳，其余的人选了跑步。在刻度为一的图上，跑步的长条高多少？</p>
+</div><div class="box exercise" id="exr-bgr-draw-twos"><div class="label">练习 10.10　<a href="#solution-exr-bgr-draw-twos">解答</a></div><p>请画一个刻度为二的条形图，表示公园里这些鸟的数量：鸽子 12，麻雀 9，乌鸦 4。</p>
+</div><div class="box exercise" id="exr-bgr-double"><div class="label">练习 10.11　<a href="#solution-exr-bgr-double">解答</a></div><p>在 <a href="#fig-bgr-cans">图 10.7</a> 中，有哪个班收集的易拉罐是 3C 班的两倍吗？说说你是怎么知道的。</p>
+</div><div class="box exercise" id="exr-bgr-wrong-graph"><div class="label">练习 10.12　<a href="#solution-exr-bgr-wrong-graph">解答</a></div><p>本画了一个条形图，表示 3 个数量：4、8 和 12。他把 8 的长条画得和 4 的长条一样宽的两倍。为什么他的图会误导眼睛？</p>
+</div><div class="box exercise" id="exr-bgr-find-scale"><div class="label">练习 10.13　<a href="#solution-exr-bgr-find-scale">解答</a></div><p>表示 40 的长条高 8 格。每个方格代表多少？表示 25 的长条高多少？</p>
+</div><div class="box exercise" id="exr-bgr-make-it"><div class="label">练习 10.14　<a href="#solution-exr-bgr-make-it">解答</a></div><p>为条形图编出四个数量，使总数是 30，最高的长条是最矮的长条的 3 倍，并且有两个长条相等。</p>
+</div><div class="box exercise" id="exr-bgr-fair-die"><div class="label">练习 10.15　<a href="#solution-exr-bgr-fair-die">解答</a></div><p>本掷了 60 次骰子。你认为他图中每个长条大约会有多高？为什么这些长条不一定都一样高？</p>
+</div><h3>讨论一下</h3>
+<ul>
+<li>什么时候图画统计图比条形图更好，什么时候条形图更好？</li>
+<li>为什么图中的所有长条都必须从 0 开始？</li>
+<li>想一个要向你的班级提出的问题。你会为它的图选择哪种刻度？</li>
+</ul>
+<h2 id="part-10-solutions">答案与解法</h2><div class="box answer" id="answer-chk-bgr-bars"><div class="label"><a href="#chk-bgr-bars">自测 10.1</a> · 自测答案</div><ol>
+<li>7 个孩子。</li>
+<li>芒果，得 4 票。</li>
+<li>6 + 9 + 4 + 7 = 26 个孩子。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bgr-school"><div class="label"><a href="#chk-bgr-school">自测 10.2</a> · 自测答案</div><ol>
+<li>多 5 − 2 = 3 个孩子。</li>
+<li>3 + 2 = 5 个孩子。</li>
+<li>8 + 5 + 3 + 2 = 18 个孩子。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bgr-books"><div class="label"><a href="#chk-bgr-books">自测 10.3</a> · 自测答案</div><ol>
+<li>多 12 − 7 = 5 本书。</li>
+<li>
+<ol start="15">
+<li></li>
+</ol>
+</li>
+<li>3 × 5 = 15.</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bgr-draw"><div class="label"><a href="#chk-bgr-draw">自测 10.4</a> · 自测答案</div><ol>
+<li>一个有标题、刻度从 0 到至少 6、每格表示 1、有三根等宽直条的条形统计图：狗到 5，猫到 3，鱼到 6。</li>
+<li>每格表示 10，或者表示 5。每格表示 1 的话需要 30 格，而且统计图会变得太高。</li>
+<li>数字 4，掷出 5 次。3 + 4 + 2 + 5 + 3 + 3 = 20，所以是的。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-bgr-cans"><div class="label"><a href="#chk-bgr-cans">自测 10.5</a> · 自测答案</div><ol>
+<li>多 50 − 20 = 30 个罐子。</li>
+<li>6 × 10 = 60.</li>
+<li>30 ÷ 5 = 6 个方格。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-bgr-pets"><div class="label"><a href="#exr-bgr-pets">练习 10.1</a> · 解答</div><p>8 个孩子养了狗。鸟的直条停在 4 和 6 中间，所以有 5 个孩子养了鸟。</p>
+</div><div class="box solution" id="solution-exr-bgr-most"><div class="label"><a href="#exr-bgr-most">练习 10.2</a> · 解答</div><p>狗的直条最高，所以养狗的孩子最多。鱼的直条最短：有 3 个孩子。</p>
+</div><div class="box solution" id="solution-exr-bgr-more-cats"><div class="label"><a href="#exr-bgr-more-cats">练习 10.3</a> · 解答</div><p>多 8 − 6 = 2 个孩子。</p>
+</div><div class="box solution" id="solution-exr-bgr-read-scale"><div class="label"><a href="#exr-bgr-read-scale">练习 10.4</a> · 解答</div><p>4 × 10 = 40.</p>
+</div><div class="box solution" id="solution-exr-bgr-tally"><div class="label"><a href="#exr-bgr-tally">练习 10.5</a> · 解答</div><p>这个统计图有标题，比如“20 辆汽车的颜色”，刻度从 0 到至少 8，每格表示 1。它有四根等宽直条：红色到 6，蓝色到 4，白色到 8，黑色到 2。</p>
+</div><div class="box solution" id="solution-exr-bgr-fruit-total"><div class="label"><a href="#exr-bgr-fruit-total">练习 10.6</a> · 解答</div><p>6 + 4 = 10 个孩子。</p>
+</div><div class="box solution" id="solution-exr-bgr-pets-total"><div class="label"><a href="#exr-bgr-pets-total">练习 10.7</a> · 解答</div><p>8 + 6 + 3 + 5 = 22 只宠物。统计图里的每个孩子有一只宠物，所以有 22 个孩子养了宠物。</p>
+</div><div class="box solution" id="solution-exr-bgr-scale-five"><div class="label"><a href="#exr-bgr-scale-five">练习 10.8</a> · 解答</div><p>兰兰的直条表示 6 × 5 = 30，本的直条表示 4 × 5 = 20。兰兰的直条多表示 30 − 20 = 10。你也可以数出 6 − 4 = 2 个方格，也可以数出 2 × 5 = 10。</p>
+</div><div class="box solution" id="solution-exr-bgr-missing"><div class="label"><a href="#exr-bgr-missing">练习 10.9</a> · 解答</div><p>9 + 7 = 16，还有 25 − 16 = 9。跑步的直条高 9。</p>
+</div><div class="box solution" id="solution-exr-bgr-draw-twos"><div class="label"><a href="#exr-bgr-draw-twos">练习 10.10</a> · 解答</div><p>这个统计图有标题，刻度从 0 到至少 12，每格表示 2。它有三根等宽直条：鸽子到刻度 12，麻雀到 8 和 10 中间，乌鸦到刻度 4。</p>
+</div><div class="box solution" id="solution-exr-bgr-double"><div class="label"><a href="#exr-bgr-double">练习 10.11</a> · 解答</div><p>3C 班收集了 20 个罐子，还有 2 × 20 = 40。没有班级收集 40 个罐子，所以没有班级收集的罐子是别的班级的两倍。3B 班收集了 50 个，比两倍还要多。</p>
+</div><div class="box solution" id="solution-exr-bgr-wrong-graph"><div class="label"><a href="#exr-bgr-wrong-graph">练习 10.12</a> · 解答</div><p>眼睛会比较大直条和小直条各占多大地方。宽直条占的地方更多，所以计数 8 看起来比计数 4 的两倍还大。所有直条必须一样宽，这样只能靠高度来表示数量。</p>
+</div><div class="box solution" id="solution-exr-bgr-find-scale"><div class="label"><a href="#exr-bgr-find-scale">练习 10.13</a> · 解答</div><p>40 ÷ 8 = 5，所以每个方格表示 5。一根表示 25 的直条有 25 ÷ 5 = 5 个方格高。</p>
+</div><div class="box solution" id="solution-exr-bgr-make-it"><div class="label"><a href="#exr-bgr-make-it">练习 10.14</a> · 解答</div><p>例如 4、12、7 和 7：总数是 30，最高的直条是 3 × 4 = 12，有两根直条一样高。另一个答案是 3、9、9 和 9。</p>
+</div><div class="box solution" id="solution-exr-bgr-fair-die"><div class="label"><a href="#exr-bgr-fair-die">练习 10.15</a> · 解答</div><p>60 ÷ 6 = 10，所以每根直条都大约是 10 高。每一次掷都是一次新的机会，所以有些数字出现得稍多一些，有些稍少一些。</p>
+</div><h2 id="part-10-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？我们所知道的第一个条形图大约有 240 年的历史。1786 年，苏格兰的威廉·普莱费尔画了一本关于贸易的图表册。其中一幅用长条表示苏格兰在一年中从其他国家买进和向其他国家卖出的货物 <a href="#ref-playfair2005">〔13〕</a>。在普莱费尔之前，人们只把这类数量写在表格里。</p>
+</div><h3>这部分通向哪里</h3>
+<p>在第 11 章中，你会从图中读取数字，来解答两步的应用题。在 S6 中，你会遇到折线图，它表示一个数量怎样一天天地变化。以后你还会学习其他表示数据的方法，比如扇形统计图，以及怎样求一组数量的平均数。</p>
+<h3>给陪孩子阅读的成年人</h3>
+<p>条形图用长度表示数量，所以比较它们只需要用眼睛看 <a href="#ref-vandewalle2019">〔1〕</a>。已经画过图画统计图的孩子已经知道这个想法；新学的是刻度。让孩子为真实的问题画图，并让孩子选择刻度。问三种问题：读一个长条（“有多少？”），比较两个长条（“多多少？”），以及用上所有长条（“一共多少？”）。当刻度是 5 或 10 时，每个长条就是一道乘法，这能练习乘法表。</p>
+</section><section id="c11"><h1 id="part-11-index">第 11 章　两步应用题</h1><p>兰兰有一张面值为 50 的钞票。她在学校商店买了 3 本笔记本，每本 8，如 <a href="#fig-tws-opening">图 11.1</a> 中所示。她找回多少零钱？本说：“这很简单。50 − 8 = 42。”小金摇了摇头：“兰兰买了 3 本笔记本，不是 1 本。”</p>
+<figure id="fig-tws-opening"><img src="fig/s3-tws-opening.svg" alt="图 11.1" /><figcaption>图 11.1　兰兰的 50 钞票和她买的 3 本笔记本。每本笔记本 8。</figcaption></figure><p>这个故事没有告诉你所有笔记本一共多少钱。你必须先把它算出来：3 × 8 = 24。然后你才能算出找零：50 − 24 = 26。这个故事需要两步，而且每一步用的运算都不同。在这一章里，你将学会用方板画出这样的故事，找出故事中藏着的数，并检验你的答案是否合适。</p>
+<h3>目标</h3>
+<p>在这一章里，你将学会：</p>
+<ul>
+<li>为含有乘法或除法的故事画出分成相等部分的方板；</li>
+<li>为“是……的几倍”画出两条方板；</li>
+<li>在两步应用题中先找出藏着的数；</li>
+<li>为每一步选择运算；</li>
+<li>通过倒推和估算来检验答案。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你能为故事画方板，标出部分和整体（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-draw-a-bar">S2《画条形图》</a>）。你能比较两条方板（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-compare-two-bars">S2《比较两条方板》</a>），也能解答一个需要两步加法和减法的故事（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#sec-two-step-stories">S2《两步解决的故事》</a>）。你知道除法的两种含义（<a href="#sec-groups-of-one-size">6.3　每份同样多的一组</a>），也知道在故事中余数该怎么处理（<a href="#sec-what-to-do-with-the-rest">7.5　剩下的怎么办</a>）。</p>
+<div class="box note"><div class="label">补充阅读</div><p>这一章把四种运算放在一起学。孩子在上学期学加减法时接触过方板模型，现在这个模型也能表示相等的组：把一条方板分成相等的几个部分。目标不是速度，而是计划：先把故事画出来，找出故事中藏着的数，然后再回答问题。常见的错误是：按数字出现的顺序把故事里所有的数都用上；只凭“多”这样一个词就选择运算；做完第一步就停下来了。怎么帮助孩子：让孩子用自己的话把故事复述一遍，在做任何计算之前，先在方板上指出整体和部分。</p>
+</div><h2 id="sec-bars-of-equal-parts">11.1　等分直条</h2><p>小金买了 4 包贴纸。每包有 6 张贴纸。她一共买了多少张贴纸？画一根直条表示所有贴纸。把它切成 4 段一样长的部分，每部分表示一包，并在每部分写 6。整体还不知道，所以在直条上方写一个问号，如 <a href="#fig-tws-equal">图 11.2</a>(a) 所示。直条表示 4 组 6，所以整体是 4 × 6 = 24 张贴纸。</p>
+<figure id="fig-tws-equal"><img src="fig/s3-tws-equal.svg" alt="图 11.2" /><figcaption>图 11.2　两根等分直条。(a) 4 包，每包 6 张贴纸：整体不知道。(b) 一条 30 厘米长的丝带平均分成 5 段：一段有多长不知道。</figcaption></figure><p>等分直条也可以反过来用。本有一条 30 厘米长的丝带。他把它切成 5 段一样长的丝带。现在整体知道了，但一段有多长不知道，如 <a href="#fig-tws-equal">图 11.2</a>(b) 所示。5 段平均分这 30 厘米，所以每段长 30 ÷ 5 = 6 厘米。</p>
+<div class="box proposition" id="prop-tws-equal-parts"><div class="label">命题 11.1　等分直条</div><p>把一根直条切成相等的部分时，整体等于部分的个数乘以每一部分的大小。知道了整体和部分的个数，每一部分的大小就是整体除以部分的个数。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>直条中相等的部分就是相等的组，每一部分是一组。所以整体等于组数乘以每组的大小（<a href="#prop-eqg-times-meaning">命题 1.2</a>）。除法是乘法的逆运算（<a href="#prop-shr-tables">命题 6.4</a>），所以整体除以部分的个数，就得到每一部分的大小。</p>
+</div><div class="box example" id="ex-tws-bottles"><div class="label">例 11.1　有多少部分？</div><p>一个水壶装了 12 升果汁。兰兰把它倒进每个装 2 升的瓶子里。她装满多少瓶？这里整体是 12，每一部分的大小是 2，但部分的个数不知道。问：多少个 2 组成 12？12 ÷ 2 = 6 瓶。用直条检查：6 个部分，每部分是 2，合起来是 6 × 2 = 12。</p>
+</div><div class="box pitfall" id="pit-tws-cuts"><div class="label">易错点 11.1　数部分，不是数切线</div><p>本想要一根分成 4 等份的直条。他在直条上画了 4 条横线，结果得到了 5 部分。要把一根直条切成 4 部分，就在它里面画 3 条线。直条的两头本来就在那儿。画完线以后，数一数有几个部分。</p>
+</div><div class="box check" id="chk-tws-equal"><div class="label">自测 11.1　<a href="#answer-chk-tws-equal">自测答案</a></div><ol>
+<li>一家商店有 5 盒笔，每盒 7 支。画一根直条，求出笔的支数。</li>
+<li>一位农民把 24 千克大米装进 3 个质量相同的袋子。画一根直条，求出一袋大米的质量。</li>
+<li>要把一根直条切成 6 等份，要在它里面画几条线？</li>
+</ol>
+</div><h2 id="sec-times-as-many">11.2　几倍</h2><p>本有 5 颗弹珠。小金的弹珠数是本的 3 倍。小金有多少颗弹珠？画一根直条表示本的弹珠，在里面写上 5。在它下面画小金的直条：3 根本的直条，首尾相接，如 <a href="#fig-tws-times">图 11.3</a> 所示。小金的直条有 3 个相等的部分，每部分是 5，所以小金有 3 × 5 = 15 颗弹珠。</p>
+<figure id="fig-tws-times"><img src="fig/s3-tws-times.svg" alt="图 11.3" /><figcaption>图 11.3　本有 5 颗弹珠。小金的弹珠数是本的 3 倍，所以她的直条是 3 根本的直条，首尾相接。</figcaption></figure><div class="box proposition" id="prop-tws-times-as-many"><div class="label">命题 11.2　几倍</div><p>“比 5 多 3 倍”就是 3 组 5，所以是 3 × 5。当一个数量是另一个数量的 3 倍时，它的直条就是另一个数量的直条的 3 份。</p>
+</div><div class="box proof"><div class="label">为什么成立</div><p>小金的直条有 3 部分，每部分和本的直条一样长。所以她的直条是 3 个相等的部分，每部分是 5，整体是 3 × 5（<a href="#prop-tws-equal-parts">命题 11.1</a>）。</p>
+</div><div class="box example" id="ex-tws-back"><div class="label">例 11.2　用除法倒推</div><p>兰兰的丝带是本的丝带的 4 倍长。兰兰的丝带长 28 厘米。本的丝带长多少？兰兰的直条是 4 根本的直条，整体是 28。一部分是 28 ÷ 4 = 7，所以本的丝带长 7 厘米。检查：4 × 7 = 28。</p>
+</div><div class="box pitfall" id="pit-tws-more-or-times"><div class="label">易错点 11.2　多 3 不是 3 倍</div><p>本有 5 颗弹珠。如果兰兰比本多 3 颗，兰兰有 5 + 3 = 8 颗。如果小金的弹珠数是本的 3 倍，小金有 3 × 5 = 15 颗。这两个故事看起来很像，但它们的直条不一样。对于“多 3”，就在本的直条末尾加上一小段。对于“3 倍”，就把 3 根本的直条首尾相接。</p>
+</div><div class="box check" id="chk-tws-times"><div class="label">自测 11.2　<a href="#answer-chk-tws-times">自测答案</a></div><ol>
+<li>一只猫的质量是 4 千克。一只狗比这只猫重 6 倍。求这只狗的质量。</li>
+<li>小金有 18 个贝壳。这是兰兰的 3 倍。兰兰有多少个贝壳？</li>
+<li>本有 6 张卡片。小金比本多 2 张卡片，兰兰的卡片数是本的 2 倍。小金和兰兰，谁的卡片多？</li>
+</ol>
+</div><h2 id="sec-find-the-hidden-number">11.3　先找出隐藏的数</h2><p>兰兰的妈妈买了3盒鸡蛋，每盒有6个鸡蛋。她用了7个鸡蛋做蛋糕。还剩下多少个鸡蛋？这个问题需要知道她买了多少个鸡蛋，但题目没有直接给出这个数。这个数藏在题目里。先把它找出来，再回答问题。<a href="#fig-tws-steps">图 11.4</a>显示这两个步骤。</p>
+<figure id="fig-tws-steps"><img src="fig/s3-tws-steps.svg" alt="图 11.4" /><figcaption>图 11.4　兰兰妈妈的鸡蛋。第一步：画一条长条，平均分成3份，每份代表6个鸡蛋，表示她买的鸡蛋。第二步：在同一条长条上，把它分成她用的7个鸡蛋和剩下的鸡蛋两部分。</figcaption></figure><ul>
+<li>第一步。她买了3盒、每盒6个鸡蛋，所以是3 × 6 = 18个鸡蛋。</li>
+<li>第二步。18个鸡蛋里用了7个，所以还剩18 − 7 = 11个鸡蛋。</li>
+</ul>
+<div class="box proposition" id="prop-tws-hidden"><div class="label">命题 11.3　先找出隐藏的数</div><p>在一个需要两步解决问题的题目里，第一步是找出题目没有直接给出的一个数。第二步用这个数来回答问题。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>每一步都用两个已知的数求出一个新的数。这个问题需要知道题目没有直接给出的一个数。所以第一步用题目里的两个数求出这个数。这样，问题需要的数就都齐了，第二步就能回答它。</p>
+</div><div class="box example" id="ex-tws-share-after"><div class="label">例 11.3　先合起来，再平均分</div><p>本有14张卡片，小金有10张卡片。他们把卡片放在一起，平均分给4个朋友。每个朋友分到多少张卡片？隐藏的数是两人合起来的卡片数。第一步：14 + 10 = 24张卡片。第二步：每个朋友分到24 ÷ 4 = 6张卡片。</p>
+</div><div class="box pitfall" id="pit-tws-extra"><div class="label">易错点 11.3　不需要的数</div><p>一辆公交车有4排座位，每排10个座位。公交车开50千米到海边。有8个座位是空的。公交车上坐着多少个孩子？小金把50千米也加进去了。但距离不会改变座位的数量。第一步：4 × 10 = 40个座位。第二步：40 − 8 = 32个孩子。开始之前，先问问自己：这个问题需要用到哪些数？</p>
+</div><div class="box check" id="chk-tws-hidden"><div class="label">自测 11.3　<a href="#answer-chk-tws-hidden">自测答案</a></div><ol>
+<li>一家商店有5个货架，每个货架上放着9个玩具。商店卖出了12个玩具。还剩下多少个玩具？</li>
+<li>小金每天读8页，读了4天。然后她又读了5页。她一共读了多少页？</li>
+<li>3个孩子每人有7颗糖。他们把糖放在一起，平均分给7个朋友。每个朋友分到多少颗糖？</li>
+</ol>
+</div><h2 id="sec-choose-the-operation">11.4　选择运算</h2><p>题目中的每一步都是一个只含一种运算的小故事。为了选择运算，把这一步画成长条，再想一想：不知道的是什么？<a href="#fig-tws-choose">图 11.5</a>展示了最常遇到的四种长条。</p>
+<figure id="fig-tws-choose"><img src="fig/s3-tws-choose.svg" alt="图 11.5" /><figcaption>图 11.5　一步用四种长条。在(a)和(c)中，整体是未知的。在(b)中，两部分中的一部分是未知的。在(d)中，3个相等部分中的一部分是未知的。</figcaption></figure><div class="box proposition" id="prop-tws-choose"><div class="label">命题 11.4　四种长条，四种运算</div><p>已知两部分求整体，用加法。已知整体和其中一部分求缺少的部分，用减法。已知相等的几部分求整体，用乘法。已知整体求一个相等部分，或求相等部分的个数，用除法。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>在长条(a)中，两部分合起来是整体，所以整体是它们的和（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#prop-bar-whole">S2《命题 8.1　求整体》</a>）。在长条(b)中，缺少的部分就是整体去掉已知的部分（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#prop-bar-part">S2《命题 8.2　找出缺少的一部分》</a>）。长条(c)和(d)都由相等的几部分组成，所以用乘法或除法（<a href="#prop-tws-equal-parts">命题 11.1</a>）。</p>
+</div><div class="box example" id="ex-tws-minibus"><div class="label">例 11.4　两步，还有余数</div><p>一个班有27个孩子，和3位老师一起去博物馆。每辆小巴能坐8人。这个班需要几辆小巴？第一步，画一条分成两部分的长条：27 + 3 = 30人。第二步，画一条平均分成每份8人的长条：30 ÷ 8 = 3  r  6。3辆小巴坐满了，还有6人需要座位，所以这个班需要4辆小巴（<a href="#sec-what-to-do-with-the-rest">7.5　剩下的怎么办</a>）。</p>
+</div><div class="box pitfall" id="pit-tws-one-word"><div class="label">易错点 11.4　读完整道题，不要只看一个词</div><p>小金有12个贝壳。她比本多4个贝壳。本有多少个贝壳？兰兰看到“多”这个词就相加：12 + 4 = 16。可是本的贝壳比小金少，不是多。画两条长条：小金的长条是本的长条再多4。所以本有12 − 4 = 8个贝壳。要根据长条来选择运算，不要只看一个词。</p>
+</div><h3>游戏：班级商店</h3>
+<p>这是两个人玩的游戏，需要两枚骰子、纸和铅笔。在班级商店里，一支铅笔4元，一块橡皮3元，如<a href="#fig-tws-game">图 11.6</a>所示。每个玩家有30元可以花。轮到你时，掷两枚骰子。选择哪枚骰子的点数当铅笔的数量，哪枚骰子的点数当橡皮的数量。算出总价，并写出两个步骤。如果总价超过30，就什么也不买。花钱最接近30的玩家赢这一轮。玩5轮。</p>
+<figure id="fig-tws-game"><img src="fig/s3-tws-game.svg" alt="图 11.6" /><figcaption>图 11.6　班级商店：一支铅笔4元，一块橡皮3元。兰兰掷出3和5。</figcaption></figure><div class="box check" id="chk-tws-choose"><div class="label">自测 11.4　<a href="#answer-chk-tws-choose">自测答案</a></div><ol>
+<li>你用哪种运算？(a) 6个袋子，每袋5个苹果。一共有多少个苹果？(b) 35个孩子每5人组成一队。一共有多少队？(c) 有40颗糖，孩子们吃了13颗。还剩下多少颗糖？</li>
+<li>为每一步画一条长条，并解答：本买了2本书，每本9元。他付了一张20元的纸币。应找回多少钱？</li>
+<li>在游戏中，兰兰掷出3和5。算出她可以选择的两种总价。哪一种更接近30？</li>
+</ol>
+</div><h2 id="sec-does-it-fit">11.5　答案合适吗？</h2><p>在<a href="#sec-find-the-hidden-number">11.3　先找出隐藏的数</a>中，兰兰的妈妈买了3盒、每盒6个鸡蛋，用了7个鸡蛋，还剩11个鸡蛋。11对吗？从答案往回算。先倒推最后一步：她用了7个鸡蛋，所以把它们放回去，11 + 7 = 18。再倒推第一步：18个鸡蛋装在3盒里，每盒18 ÷ 3 = 6个鸡蛋。你回到了题目里的6个鸡蛋，如<a href="#fig-tws-check">图 11.7</a>所示。答案合适。</p>
+<figure id="fig-tws-check"><img src="fig/s3-tws-check.svg" alt="图 11.7" /><figcaption>图 11.7　往回算来检查。上面一行顺着算：6个鸡蛋，乘3得到18，减去7得到11。下面一行用相反的运算往回算：11，加7得到18，除以3得到6。</figcaption></figure><div class="box proposition" id="prop-tws-back"><div class="label">命题 11.5　往回算来检查</div><p>要检查应用题的答案，就从你的答案开始，一步步倒推，先退最后一步。每一步都用相反的运算：加法用减法，减法用加法，乘法用除法，除法用乘法。如果你能回到题目里的数，答案就合适。</p>
+</div><div class="box proof"><div class="label">为什么这样算</div><p>每种运算都有一个能把它抵消的相反运算。减法抵消加法（<a href="https://qiuyi111.github.io/math3-handbook-zh/S2/#prop-bar-four-facts">S2《命题 8.5　一个长条，四个事实》</a>），除法抵消乘法（<a href="#prop-shr-tables">命题 6.4</a>）。最后一步要最先倒推，就像先脱鞋再脱袜子一样。所以往回算的步骤会把你从答案带回开始时用的数。</p>
+</div><div class="box example" id="ex-tws-estimate"><div class="label">例 11.5　估算来检查</div><p>一所学校买了4盒球，每盒19个。有15个球是瘪的。学校有多少个好球？第一步：4 × 19 = 76个球。第二步：76 − 15 = 61个好球。估算：19接近20，4 × 20 = 80，80 − 15 = 65。答案61接近65，所以答案合适。</p>
+</div><div class="box pitfall" id="pit-tws-cannot-be"><div class="label">易错点 11.5　不可能对的答案</div><p>一个袋子里有24颗糖。4个孩子平均分。本用乘法算：24 × 4 = 96，他说每个孩子分到96颗糖。可是每个人分到的糖不可能比整袋糖还多。把你的答案放回题目里读一读。它合理吗？这里不合理：每个孩子分到24 ÷ 4 = 6颗糖。</p>
+</div><div class="box check" id="chk-tws-check"><div class="label">自测 11.5　<a href="#answer-chk-tws-check">自测答案</a></div><ol>
+<li>小金说：3袋橙子，每袋8个，去掉5个坏的，得到19个好橙子。往回算来检查她的答案。</li>
+<li>先估算，再求答案：一家电影院有6排座位，每排21个座位，有30个座位是空的。电影院里坐着多少人？</li>
+<li>本说：“4个朋友分36张贴纸，所以每个朋友分到40张。”不用计算，说明为什么他的答案不可能是对的。</li>
+</ol>
+</div><h2 id="part-11-summary">本章小结</h2><ul>
+<li>在本章开头，兰兰买了3本笔记本，每本8元，付了一张50元。先算价钱，3 × 8 = 24；再算找零，50 − 24 = 26。</li>
+<li>在等份的方板中，总数等于份数乘一份的大小。一份的大小等于总数除以份数（<a href="#prop-tws-equal-parts">命题 11.1</a>）。</li>
+<li>“比5多3倍”是3 × 5。它的方板是5的方板的3倍（<a href="#prop-tws-times-as-many">命题 11.2</a>）。</li>
+<li>在两步的故事中，第一步求出故事里藏起来的数。第二步回答问题（<a href="#prop-tws-hidden">命题 11.3</a>）。</li>
+<li>根据方板选择运算：求部分和总数用加或减，求等份用乘或除（<a href="#prop-tws-choose">命题 11.4</a>）。</li>
+<li>用相反的运算倒推来验算答案，先验算最后一步（<a href="#prop-tws-back">命题 11.5</a>），也可以用估算来验算。</li>
+</ul>
+<h2 id="part-11-exercises">练习</h2><div class="box exercise" id="exr-tws-bars"><div class="label">练习 11.1　<a href="#solution-exr-tws-bars">解答</a></div><p>找出 <a href="#fig-tws-practice">图 11.8</a> 中每个问号下面的数。</p>
+</div><figure id="fig-tws-practice"><img src="fig/s3-tws-practice.svg" alt="图 11.8" /><figcaption>图 11.8　四条方板。(a) 9 的 4 个相等部分。(b) 42 这个整体分成 6 个相等部分。(c) 本有 8，小金有的是他的 4 倍。(d) 7 的 3 个相等部分和 5 的一个部分。</figcaption></figure><div class="box exercise" id="exr-tws-cakes"><div class="label">练习 11.2　<a href="#solution-exr-tws-cakes">解答</a></div><p>一位面包师把 6 个盒子装满，每盒装 8 个蛋糕。画一条方板，算出蛋糕的数量。</p>
+</div><div class="box exercise" id="exr-tws-ribbon"><div class="label">练习 11.3　<a href="#solution-exr-tws-ribbon">解答</a></div><p>兰兰把一条 35 厘米长的丝带剪成 7 段一样长的。画一条方板，算出一段的长度。</p>
+</div><div class="box exercise" id="exr-tws-sack"><div class="label">练习 11.4　<a href="#solution-exr-tws-sack">解答</a></div><p>一袋米的质量是 5 千克。一麻袋米的重量是这袋的 4 倍。求这麻袋米的质量。</p>
+</div><div class="box exercise" id="exr-tws-which"><div class="label">练习 11.5　<a href="#solution-exr-tws-which">解答</a></div><p>你用哪种运算？不要算出答案。(a) 小金有 16 颗珠子，本有 9 颗。小金多几颗？(b) 7 辆汽车每辆有 4 个车轮。一共有多少个车轮？(c) 20 个孩子坐在每桌 4 人的桌旁。一共有几张桌子？(d) 一个书架上有 23 本书，兰兰又放上去 8 本。现在书架上有多少本书？</p>
+</div><div class="box exercise" id="exr-tws-grandmother"><div class="label">练习 11.6　<a href="#solution-exr-tws-grandmother">解答</a></div><p>小金 8 岁。她的奶奶的年龄是小金的 8 倍。奶奶多大年纪？</p>
+</div><div class="box exercise" id="exr-tws-pens"><div class="label">练习 11.7　<a href="#solution-exr-tws-pens">解答</a></div><p>本买了 5 支笔，每支 6。他用一张面值为 50 的钞票付钱。找零多少？写出两个步骤。</p>
+</div><div class="box exercise" id="exr-tws-graph"><div class="label">练习 11.8　<a href="#solution-exr-tws-graph">解答</a></div><p>使用 <a href="#fig-bgr-bars">图 10.2</a>。为了聚会，班上给每个投票选苹果或芒果的孩子买 2 个水果。班上给这些孩子买多少个水果？</p>
+</div><div class="box exercise" id="exr-tws-floor"><div class="label">练习 11.9　<a href="#solution-exr-tws-floor">解答</a></div><p>一个大厅的地面用瓷砖铺满，共 5 行，每行 6 块。这些瓷砖中有 8 块是蓝色的，其余的是白色的，白色瓷砖有多少块？</p>
+</div><div class="box exercise" id="exr-tws-teams"><div class="label">练习 11.10　<a href="#solution-exr-tws-teams">解答</a></div><p>26 个女孩和 22 个男孩组成每队 6 个孩子的队伍。他们能组成几队？</p>
+</div><div class="box exercise" id="exr-tws-rolls"><div class="label">练习 11.11　<a href="#solution-exr-tws-rolls">解答</a></div><p>一位面包师做了 5 盘小面包，每盘 8 个，卖出了 17 个。小金说还剩 23 个。倒推来检验她的答案。</p>
+</div><div class="box exercise" id="exr-tws-three-children"><div class="label">练习 11.12　<a href="#solution-exr-tws-three-children">解答</a></div><p>本有 7 张贴纸。兰兰的贴纸是本 3 倍。小金比兰兰少 5 张贴纸。三个孩子一共有多少张贴纸？</p>
+</div><div class="box exercise" id="exr-tws-make-story"><div class="label">练习 11.13　<a href="#solution-exr-tws-make-story">解答</a></div><p>为 4 × 6 − 9 编一个两步的故事。画出它的方板，并解答。</p>
+</div><div class="box exercise" id="exr-tws-boat"><div class="label">练习 11.14　<a href="#solution-exr-tws-boat">解答</a></div><p>3 个班，每班 13 个孩子，在等一条船。这条船每次载 6 个孩子。这条船要运几次才能把所有的孩子都运走？</p>
+</div><div class="box exercise" id="exr-tws-together"><div class="label">练习 11.15　<a href="#solution-exr-tws-together">解答</a></div><p>小金的丝带比本的长条的丝带长 3 倍。两条丝带合起来长 48 厘米。每条丝带各有多长？提示：把本的方板画成 1 个部分，把小金的方板画成 3 个部分。</p>
+</div><h3>讨论一下</h3>
+<ul>
+<li>为什么在计算之前先画方板是个好主意？</li>
+<li>用你一天里的一件事讲一个两步的故事，比如去一趟商店。</li>
+<li>本说：“在一个故事里，我按数字出现的顺序使用它们。”这总是对的吗？找一个不是这样的故事。</li>
+</ul>
+<h2 id="part-11-solutions">答案与解法</h2><div class="box answer" id="answer-chk-tws-equal"><div class="label"><a href="#chk-tws-equal">自测 11.1</a> · 自测答案</div><ol>
+<li>把5等份的方板，每份是7：5 × 7 = 35支笔。</li>
+<li>把24按3等份分：24 ÷ 3 = 8千克。</li>
+<li>5条线。方板的两端已经画好了。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tws-times"><div class="label"><a href="#chk-tws-times">自测 11.2</a> · 自测答案</div><ol>
+<li>6 × 4 = 24千克。</li>
+<li>小金的方板是兰兰的方板的3倍，所以兰兰有18 ÷ 3 = 6个贝壳。</li>
+<li>小金有6 + 2 = 8张卡片。兰兰有2 × 6 = 12张卡片。兰兰的更多。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tws-hidden"><div class="label"><a href="#chk-tws-hidden">自测 11.3</a> · 自测答案</div><ol>
+<li>5 × 9 = 45个玩具，还剩45 − 12 = 33个玩具。</li>
+<li>4 × 8 = 32页，还有32 + 5 = 37页。</li>
+<li>3 × 7 = 21块糖，每位朋友分到21 ÷ 7 = 3块糖。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tws-choose"><div class="label"><a href="#chk-tws-choose">自测 11.4</a> · 自测答案</div><ol>
+<li>(a) 乘：6 × 5 = 30。(b) 除：35 ÷ 5 = 7。(c) 减：40 − 13 = 27。</li>
+<li>第1步，把2等份的方板，每份是9：2 × 9 = 18。第2步，20的方板中取出一份18：20 − 18 = 2。要找的零钱是2。</li>
+<li>3支铅笔和5块橡皮要12 + 15 = 27。5支铅笔和3块橡皮要20 + 9 = 29。29这个数更接近30。</li>
+</ol>
+</div><div class="box answer" id="answer-chk-tws-check"><div class="label"><a href="#chk-tws-check">自测 11.5</a> · 自测答案</div><ol>
+<li>从19倒推：有19 + 5 = 24个橙子，每袋装24 ÷ 3 = 8个。这就是故事里的那个8，所以她的答案符合题意。</li>
+<li>估算：6 × 20 = 120，以及120 − 30 = 90。准确计算：6 × 21 = 126，以及126 − 30 = 96人。</li>
+<li>4个朋友平分36张贴纸，所以每人分到的比36少。分到40比所有贴纸还多。</li>
+</ol>
+</div><div class="box solution" id="solution-exr-tws-bars"><div class="label"><a href="#exr-tws-bars">练习 11.1</a> · 解答</div><p>(a) 4 × 9 = 36。(b) 42 ÷ 6 = 7。(c) 4 × 8 = 32。(d) 3 × 7 = 21，以及21 + 5 = 26。</p>
+</div><div class="box solution" id="solution-exr-tws-cakes"><div class="label"><a href="#exr-tws-cakes">练习 11.2</a> · 解答</div><p>把6等份的方板，每份是8：6 × 8 = 48个蛋糕。</p>
+</div><div class="box solution" id="solution-exr-tws-ribbon"><div class="label"><a href="#exr-tws-ribbon">练习 11.3</a> · 解答</div><p>把35按7等份分：35 ÷ 7 = 5厘米。</p>
+</div><div class="box solution" id="solution-exr-tws-sack"><div class="label"><a href="#exr-tws-sack">练习 11.4</a> · 解答</div><p>4 × 5 = 20千克。</p>
+</div><div class="box solution" id="solution-exr-tws-which"><div class="label"><a href="#exr-tws-which">练习 11.5</a> · 解答</div><p>(a) 减：16 − 9。(b) 乘：7 × 4。(c) 除：20 ÷ 4。(d) 加：23 + 8。</p>
+</div><div class="box solution" id="solution-exr-tws-grandmother"><div class="label"><a href="#exr-tws-grandmother">练习 11.6</a> · 解答</div><p>8 × 8 = 64年。</p>
+</div><div class="box solution" id="solution-exr-tws-pens"><div class="label"><a href="#exr-tws-pens">练习 11.7</a> · 解答</div><p>第1步：5 × 6 = 30。第2步：50 − 30 = 20。要找的零钱是20。</p>
+</div><div class="box solution" id="solution-exr-tws-graph"><div class="label"><a href="#exr-tws-graph">练习 11.8</a> · 解答</div><p>6个孩子投了苹果，4个孩子投了芒果，所以有6 + 4 = 10个孩子。然后有10 × 2 = 20个水果。</p>
+</div><div class="box solution" id="solution-exr-tws-floor"><div class="label"><a href="#exr-tws-floor">练习 11.9</a> · 解答</div><p>5 × 6 = 30块瓷砖，其中30 − 8 = 22块白色瓷砖。</p>
+</div><div class="box solution" id="solution-exr-tws-teams"><div class="label"><a href="#exr-tws-teams">练习 11.10</a> · 解答</div><p>26 + 22 = 48个孩子，分成48 ÷ 6 = 8队。</p>
+</div><div class="box solution" id="solution-exr-tws-rolls"><div class="label"><a href="#exr-tws-rolls">练习 11.11</a> · 解答</div><p>从23倒推：有23 + 17 = 40个卷，每个托盘放40 ÷ 5 = 8个卷。这就是故事里的那个8，所以她的答案符合题意。再往前推：5 × 8 = 40，以及40 − 17 = 23。</p>
+</div><div class="box solution" id="solution-exr-tws-three-children"><div class="label"><a href="#exr-tws-three-children">练习 11.12</a> · 解答</div><p>兰兰有3 × 7 = 21张贴纸。小金有21 − 5 = 16张贴纸。两人一共有7 + 21 + 16 = 44张贴纸。</p>
+</div><div class="box solution" id="solution-exr-tws-make-story"><div class="label"><a href="#exr-tws-make-story">练习 11.13</a> · 解答</div><p>例如：本买了4包卡片，每包6张，又给了小金9张。他现在有多少张卡片？第1步，把4等份的方板，每份是6：4 × 6 = 24张卡片。第2步，24的方板中取出一份9：24 − 9 = 15张卡片。</p>
+</div><div class="box solution" id="solution-exr-tws-boat"><div class="label"><a href="#exr-tws-boat">练习 11.14</a> · 解答</div><p>3 × 13 = 39个孩子，以及39 ÷ 6 = 6  r  3。运完6趟后，还有3个孩子等着，所以船一共要运7趟。</p>
+</div><div class="box solution" id="solution-exr-tws-together"><div class="label"><a href="#exr-tws-together">练习 11.15</a> · 解答</div><p>本的丝带是1份，小金的丝带是3份，所以两条丝带合起来是4等份。一份是48 ÷ 4 = 12厘米。本的丝带长12厘米，小金的丝带长3 × 12 = 36厘米。验算：12 + 36 = 48。</p>
+</div><h2 id="part-11-notes">补充阅读</h2><div class="box note"><div class="label">补充阅读</div><p>你知道吗？大约 3 500 年前，在埃及，一位名叫阿姆斯的抄写员抄写了一卷问题，我们现在称之为《莱因德纸草书》。它的许多问题都是分步骤的故事。其中一个问题里，有 7 座房子，每座房子里有 7 只猫。每只猫吃 7 只老鼠。一共有多少只老鼠？第 1 步：7 × 7 = 49 只猫。第 2 步：49 × 7 = 343 只老鼠 <a href="#ref-robins1987">〔14〕</a>。</p>
+</div><h3>学到这里通向哪里</h3>
+<p>本书最后的阶段检查中有像这一章里一样的故事。在 5 年级，分成相等部分的方板用来表示分数：一条分成 4 个相等部分的方板，其中一部分就是这条方板的四分之一。在 9 年级，你会再次用“是……的几倍”来比较两个量，这次是作为比。在 11 年级，字母取代了方板上的问号，方板就变成了方程。</p>
+<h3>给陪孩子共读的成年人</h3>
+<p>乔治·波利亚描述了解决问题的四个阶段：理解问题、制订计划、执行计划、回顾 <a href="#ref-polya2014">〔15〕</a>。这一章让 8 岁的孩子在每个阶段都做一点小小的练习。方板就是计划：它显示出整体、部分和故事中藏着的数。这种方板模型在新加坡和日本的学校课本中很常见 <a href="#ref-vandewalle2019">〔1〕</a>。不要教一张词语表，说某些词“表示加”或“表示减”：这样的词表在遇到“小金比本多 4”这样的故事时就失效了，因为本的数量是未知的。先让孩子画，再让孩子算，然后让孩子把答案放回故事里读一遍。</p>
+</section><section id="c99"><h1 id="sec-s3-milestone-check">阶段检查</h1><p>你已经学到了这本书的最后。这次检查会显示你现在会做什么。检查有 15 道题，来自所有章节。请和陪你读书的大人一起做。大约需要 40 分钟。</p>
+<p>读每道题，或者让大人读给你听。你可以用纸和铅笔。第 5 题，直接说出表中的答案，不要数。第 14 题和第 15 题，先画一个长条。</p>
+<h3>题目</h3>
+<ol>
+<li>看 <a href="#fig-s3-mile-groups">图 99.1</a>。（a）一共有几组？每组有几颗草莓？（b）为所有草莓写一个乘法算式，并算出答案。</li>
+</ol>
+<figure id="fig-s3-mile-groups"><img src="fig/s3-mile-groups.svg" alt="图 99.1" /><figcaption>图 99.1　盘子上的草莓。</figcaption></figure><ol start="2">
+<li>画一个点阵，有 3 行，每行 6 个点。为你的点阵写两个乘法算式。</li>
+<li>（a）6 × 5 （b）9 × 2 （c）7 × 10</li>
+<li>本知道 3 × 9 = 27。9 × 3 等于多少？说明你是怎么知道的，不要数。</li>
+<li>（a）7 × 8 （b）9 × 6 （c）4 × 7 （d）6 × 6</li>
+<li>24 颗糖平均分给 4 个孩子。每个孩子分到几颗糖？写一个除法算式。</li>
+<li>（a）35 ÷ 7 （b）48 ÷ 8 （c）0 ÷ 5</li>
+<li>计算 47 ÷ 5。写出余数。</li>
+<li>30 个孩子坐在桌旁。每张桌子坐 4 个孩子。他们需要几张桌子？</li>
+<li>小金写了 17 ÷ 3 = 4  r  5。她写对了吗？如果不对，找出正确的答案。</li>
+<li>（a）3 × 40 （b）4 × 23 （c）6 × 37</li>
+<li>（a）求 <a href="#fig-s3-mile-area">图 99.2</a> 中图形的面积，用方格数表示。（b）一张卡片长 7 cm，宽 4 cm。求它的面积，用 cm² 表示。</li>
+</ol>
+<figure id="fig-s3-mile-area"><img src="fig/s3-mile-area.svg" alt="图 99.2" /><figcaption>图 99.2　方格纸上的一个图形。</figcaption></figure><ol start="13">
+<li>看 <a href="#fig-s3-mile-graph">图 99.3</a> 中的条形统计图。（a）有多少个孩子选了足球？（b）选足球的孩子比选游泳的多多少个？</li>
+</ol>
+<figure id="fig-s3-mile-graph"><img src="fig/s3-mile-graph.svg" alt="图 99.3" /><figcaption>图 99.3　一所学校的孩子们选择的运动项目。</figcaption></figure><ol start="14">
+<li>本买了 3 只风筝。每只风筝 9。他用一张 50 的纸币付钱。他找回多少零钱？</li>
+<li>本有 7 颗弹珠。小金的弹珠是本的四倍。他们一共有多少颗弹珠？</li>
+</ol>
+<h3>你做得怎么样？</h3>
+<p>答案在 <a href="#sec-s3-answers">阶段检查的答案</a> 中。一道题有几个小问时，所有小问都答对，这道题才算对。数一数你答对的题数。</p>
+<p>如果你答对了 13 道或更多，你就可以学下一册书了。</p>
+<p>如果答对的题更少，也没关系。每道答错的题，答案表都标出了本书的一个章节。再读一遍那个章节，并做它所在章节的两道练习。过几天，再试一次那道题。大多数孩子在题 5 的乘法表和题 8 到题 10 的余数上需要更多时间。每天花几分钟练乘法表，比一次长时间练习更有帮助。</p>
+<h3>接下来的学习</h3>
+<p>下一册书是 S4 <em>大数</em>。你会读写到一百万以内的数，还会用本书的乘法表，在纸上乘除大数。之后是 S5 <em>分数</em>，它会先从由相等部分拼成的长条开始，就像第 11 章那样。</p>
+<h2 id="sec-s3-answers">阶段检查的答案</h2><p>每一行给出一道来自 <a href="#sec-s3-milestone-check">阶段检查</a> 的题的答案。最后一列写出教这道题的章节。如果你的答案错了，就再读一遍那个章节。</p>
+<table>
+<thead>
+<tr>
+<th>题目</th>
+<th>答案</th>
+<th>再读一遍</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>（a）4 组，每组 5 颗 （b）4 × 5 = 20 颗草莓</td>
+<td><a href="#sec-times-sign">1.2　乘号</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>3 × 6 = 18 和 6 × 3 = 18</td>
+<td><a href="#sec-make-an-array">2.3　摆成一个阵列</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>（a）30 （b）18 （c）70</td>
+<td><a href="#sec-table-of-five">3.3　5的乘法表</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>27。3 行、每行 9 个的点阵变成 9 行、每行 3 个。</td>
+<td><a href="#sec-turn-the-array">4.1　把点子图转一转</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>（a）56 （b）54 （c）28 （d）36</td>
+<td><a href="#sec-table-of-eight">5.2　8 的乘法表</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>24 ÷ 4 = 6 颗糖</td>
+<td><a href="#sec-division-sign">6.2　除号</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>（a）5 （b）6 （c）0</td>
+<td><a href="#sec-divide-with-the-tables">6.4　借助乘法表做除法</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>47 ÷ 5 = 9  r  2</td>
+<td><a href="#sec-write-the-remainder">7.2　写出余数</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>30 ÷ 4 = 7  r  2，所以需要 8 张桌子</td>
+<td><a href="#sec-what-to-do-with-the-rest">7.5　剩下的怎么办</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>不对。余数 5 比 3 大。17 ÷ 3 = 5  r  2。</td>
+<td><a href="#sec-left-over-is-smaller">7.3　余数要小</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td>（a）120 （b）92 （c）222</td>
+<td><a href="#sec-carry-new-tens">8.4　进位得到新的十</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td>（a）14 个方格 （b）7 × 4 = 28 cm²</td>
+<td><a href="#sec-split-into-rectangles">9.5　分成几个长方形</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td>（a）30 个孩子 （b）多 30 − 15 = 15 个</td>
+<td><a href="#sec-scales-of-five-and-ten">10.5　五和十的刻度</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td>3 × 9 = 27，还有 50 − 27 = 23</td>
+<td><a href="#sec-find-the-hidden-number">11.3　先找出隐藏的数</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td>小金有 4 × 7 = 28。他们一共有 7 + 28 = 35 颗弹珠。</td>
+<td><a href="#sec-times-as-many">11.2　几倍</a></td>
+</tr>
+</tbody>
+</table>
+<h3>部分答案的说明</h3>
+<p>第 4 题。两个点阵的点一样多，所以根据交换律，9 × 3 = 3 × 9 = 27。你不需要再数一遍。</p>
+<p>第 5 题。算 7 × 8 时，把 7 加倍三次：14，28，56。算 9 × 6 时，从 10 × 6 中减去一个 6：60 − 6 = 54（<a href="#sec-table-of-nine">5.4　9的乘法表</a>）。</p>
+<p>第 9 题。7 张桌子坐 28 个孩子，还有 2 个孩子需要座位。所以这个班还需要一张桌子：8 张桌子。</p>
+<p>第 11 题。算 6 × 37 时：6 × 30 = 180 和 6 × 7 = 42，所以 180 + 42 = 222。</p>
+<p>第 12 题。把图形切成两个长方形：2 行、每行 5 个方格，以及 2 行、每行 2 个方格。那就是 10 + 4 = 14 个方格。</p>
+</section><section id="c100"><h1>参考文献</h1><p id="ref-vandewalle2019">〔1〕John A. Van de Walle, Karen S. Karp, Jennifer M. Bay-Williams · 2019 · Elementary and Middle School Mathematics: Teaching Developmentally</p><p id="ref-oconnor1997">〔2〕John J. O&#x27;Connor, Edmund F. Robertson · 1997 · Ahmes</p><p id="ref-oconnor2000c">〔3〕John J. O&#x27;Connor, Edmund F. Robertson · 2000 · Egyptian mathematical papyri</p><p id="ref-shen1999">〔4〕Kangshen Shen, John N. Crossley, Anthony W.-C. Lun · 1999 · The Nine Chapters on the Mathematical Art: Companion and Commentary</p><p id="ref-hart2011">〔5〕Roger Hart · 2011 · The Chinese Roots of Linear Algebra</p><p id="ref-oconnor2017o">〔6〕John J. O&#x27;Connor, Edmund F. Robertson · 2017 · William Oughtred</p><p id="ref-cajori1928">〔7〕Florian Cajori · 1928 · A History of Mathematical Notations</p><p id="ref-joyce1996vii16">〔8〕David E. Joyce · 1996 · Euclid&#x27;s Elements, Book VII, Proposition 16</p><p id="ref-qiu2014">〔9〕Jane Qiu · 2014 · Ancient times table hidden in Chinese bamboo strips</p><p id="ref-miller2026o">〔10〕Jeff Miller · 2026 · Earliest Uses of Symbols of Operation</p><p id="ref-oconnor2003sz">〔11〕John J. O&#x27;Connor, Edmund F. Robertson · 2003 · Sun Zi</p><p id="ref-sigler2002">〔12〕Laurence E. Sigler · 2002 · Fibonacci&#x27;s Liber Abaci: A Translation into Modern English of Leonardo Pisano&#x27;s Book of Calculation</p><p id="ref-playfair2005">〔13〕William Playfair · 2005 · The Commercial and Political Atlas and Statistical Breviary</p><p id="ref-robins1987">〔14〕Gay Robins, Charles Shute · 1987 · The Rhind Mathematical Papyrus: An Ancient Egyptian Text</p><p id="ref-polya2014">〔15〕George Polya · 2014 · How to Solve It: A New Aspect of Mathematical Method</p></section></body></html>
