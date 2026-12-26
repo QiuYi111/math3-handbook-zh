@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 5 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。仅下表中的卷已发布中文稿。
+当前发布 6 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。仅下表中的卷已发布中文稿。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -13,6 +13,7 @@
 | S3 | [乘法和除法](https://qiuyi111.github.io/math3-handbook-zh/S3/) | [EPUB](https://qiuyi111.github.io/math3-handbook-zh/S3/S3.epub) · [PDF](https://qiuyi111.github.io/math3-handbook-zh/S3/S3.pdf) | 113 |
 | S4 | [大数](https://qiuyi111.github.io/math3-handbook-zh/S4/) | [EPUB](https://qiuyi111.github.io/math3-handbook-zh/S4/S4.epub) · [PDF](https://qiuyi111.github.io/math3-handbook-zh/S4/S4.pdf) | 116 |
 | S5 | [分数](https://qiuyi111.github.io/math3-handbook-zh/S5/) | [EPUB](https://qiuyi111.github.io/math3-handbook-zh/S5/S5.epub) · [PDF](https://qiuyi111.github.io/math3-handbook-zh/S5/S5.pdf) | 115 |
+| S6 | [小数和百分数](https://qiuyi111.github.io/math3-handbook-zh/S6/) | [EPUB](https://qiuyi111.github.io/math3-handbook-zh/S6/S6.epub) · [PDF](https://qiuyi111.github.io/math3-handbook-zh/S6/S6.pdf) | 112 |
 
 ## 版本与许可
 
