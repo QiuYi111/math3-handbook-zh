@@ -1,0 +1,17 @@
+# 数学手册 3.0 · 简体中文版
+
+[在线阅读](https://qiuyi111.github.io/math3-handbook-zh/) · [英文原著](https://github.com/tamnd/math3-handbook/tree/71da642a2c97b36b0f2e2cb32bba8946bb9c0d1e)
+
+这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
+
+当前发布 1 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。仅下表中的卷已发布中文稿。
+
+| 卷 | 在线阅读 | 下载 | 译文文件 |
+|---|---|---|---|
+| S1 | [100以内的数](https://qiuyi111.github.io/math3-handbook-zh/S1/) | [EPUB](https://qiuyi111.github.io/math3-handbook-zh/S1/S1.epub) · [PDF](https://qiuyi111.github.io/math3-handbook-zh/S1/S1.pdf) | 105 |
+
+## 版本与许可
+
+英文原著 Math 3.0，© 2026 Duc-Tam Nguyen。译文基于上方链接所指的固定版本，使用 AI 辅助翻译、校对和重新排版。正文和图注译为简体中文，原图内的英文标注及文献原名保留。译本未经原作者审定。欢迎在 Issues 中注明卷号和章节，反馈错误。
+
+正文及中文改编按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 共享。原作绘图程序及示例代码采用 MIT 许可，见 LICENSE-CODE。

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.33pt" height="67.41pt" viewBox="0 0 257.33 67.41">
+<!-- figure s1-pencils-opening from figs/S1/s1-pencils-opening.py; fig:pencils-opening -->
+<metadata id="m3-figure">{"name": "s1-pencils-opening", "source": "figs/S1/s1-pencils-opening.py", "function": "", "labels": ["fig:pencils-opening"], "sha256": "a82650a56197882d963b249c7f56f71cd87e0d53c0d3e465d1733a713b542e32"}</metadata>
+<path fill="#e1cae5" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 68.03 -5.95 L 68.03 5.95 L 197.01 5.95 L 197.01 -5.95 Z M 68.03 -5.95 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#f3eaf5" stroke-width="0.498" stroke-linejoin="round" stroke="#1f2328" stroke-miterlimit="10" d="M 197.01 -5.95 L 209.77 0 L 197.01 5.95 Z M 197.01 -5.95 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#1f2328" d="M 210.53 9.89 L 214.32 8.12 L 210.53 6.35 Z M 210.53 9.89 "/>
+<path fill="#b5b9c0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 64.63 -5.95 L 64.63 5.95 L 68.03 5.95 L 68.03 -5.95 Z M 64.63 -5.95 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#caa0d0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 0 -31.46 L 0 -19.56 L 168.66 -19.56 L 168.66 -31.46 Z M 0 -31.46 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#f3eaf5" stroke-width="0.498" stroke-linejoin="round" stroke="#1f2328" stroke-miterlimit="10" d="M 168.66 -31.46 L 181.42 -25.51 L 168.66 -19.56 Z M 168.66 -31.46 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#1f2328" d="M 182.43 35.18 L 186.22 33.41 L 182.43 31.64 Z M 182.43 35.18 "/>
+<path fill="#b5b9c0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M -3.4 -31.46 L -3.4 -19.56 L 0 -19.56 L 0 -31.46 Z M -3.4 -31.46 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#ac6bb6" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 130.39 -56.98 L 130.39 -45.07 L 236.69 -45.07 L 236.69 -56.98 Z M 130.39 -56.98 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#f3eaf5" stroke-width="0.498" stroke-linejoin="round" stroke="#1f2328" stroke-miterlimit="10" d="M 236.69 -56.98 L 249.45 -51.02 L 236.69 -45.07 Z M 236.69 -56.98 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+<path fill="#1f2328" d="M 249.87 60.47 L 253.66 58.7 L 249.87 56.93 Z M 249.87 60.47 "/>
+<path fill="#b5b9c0" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 126.99 -56.98 L 126.99 -45.07 L 130.39 -45.07 L 130.39 -56.98 Z M 126.99 -56.98 " transform="matrix(0.991, 0, 0, -0.991, 6.378, 8.121)"/>
+</svg>
