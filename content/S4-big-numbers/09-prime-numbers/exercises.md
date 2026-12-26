@@ -15,19 +15,19 @@ title: 练习
 :::
 
 ::: exercise exr:prime-sieve-read {level=1}
-用@fig:prime-sieve中的筛子。1 到 10 之间有多少个质数？41 到 50 之间？91 到 100 之间？
+用@fig:prime-sieve中的筛子。1 到 10 之间有多少个质数？41 到 50 之间呢？91 到 100 之间呢？
 :::
 
 ::: exercise exr:prime-fill {level=1}
-抄下@fig:prime-practice中的三幅图，并填上空框。然后把每个数写成质数的乘积。
+抄下@fig:prime-practice中的三幅图，并填上空框。然后把每个数写成几个质数相乘的形式。
 :::
 
 ::: figure fig:prime-practice {fig=s4-prime-practice width=1}
-三个分解成质数的数，带有空框。(a) 18 分解成 2 和一个方框。(b) 45 分解成一个方框和 9。(c) 100 分解成 10 和 10。底部的浅色框用来填质数。
+三个分解成质数的数，带有空框。(a) 18 分解成 2 和一个方框。(b) 45 分解成一个方框和 9。(c) 100 分解成 10 和 10。底部带颜色的方框用来填质数。
 :::
 
 ::: exercise exr:prime-test-numbers {level=2}
-检验每个数。它是质数吗？37、39、49、53。
+检验每个数。它们是质数吗？37、39、49、53。
 :::
 
 ::: exercise exr:prime-break-list {level=2}
@@ -39,7 +39,7 @@ title: 练习
 :::
 
 ::: exercise exr:prime-odd-composite {level=2}
-找出小于 50 的所有合数奇数。
+找出小于 50 的所有合数中的奇数。
 :::
 
 ::: exercise exr:prime-chairs {level=2}
@@ -55,7 +55,7 @@ title: 练习
 :::
 
 ::: exercise exr:prime-two-choices {level=2}
-在“捕捉质数”游戏中，哪种掷法让你可以在两个质数之间选择？这种掷法不止一种吗？
+在“捕捉质数”游戏中，哪种掷法让你可以在两个质数之间选择？这样的掷法不止一种吗？
 :::
 
 ::: exercise exr:prime-211 {level=3}

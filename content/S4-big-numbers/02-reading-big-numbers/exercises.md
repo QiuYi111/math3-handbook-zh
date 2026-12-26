@@ -7,11 +7,11 @@ title: 练习
 :::
 
 ::: exercise exr:grp-read-charts {level=1}
-大声读出 @fig:s4-grp-practice 中的每个数。然后用数字写出它，各节之间留空格。
+大声读出 @fig:s4-grp-practice 中的每个数。然后用数字写出来，各组之间留空格。
 :::
 
 ::: figure fig:s4-grp-practice {fig=s4-grp-practice width=1}
-三个数在数位表中，分成三节：百万、千和个。
+数位表中的三个数，分为三节：百万、千和个。
 :::
 
 ::: exercise exr:grp-in-words {level=1}
@@ -19,11 +19,11 @@ title: 练习
 :::
 
 ::: exercise exr:grp-in-digits {level=1}
-用数字写出每个数。(a) 四万零四 (b) 三十万零三十 (c) 二百万、二万、二百 (d) 九百万零九
+用数字写出每个数。(a) 四万零四 (b) 三十万零三十 (c) 二百万、二十千、二百 (d) 九百万零九
 :::
 
 ::: exercise exr:grp-expand {level=1}
-把每个数写成展开形式。(a) $56\,309$ (b) $700\,050$ (c) $4\,030\,201$
+把每个数写成展开式。(a) $56\,309$ (b) $700\,050$ (c) $4\,030\,201$
 :::
 
 ::: exercise exr:grp-signs {level=1}
@@ -31,7 +31,7 @@ title: 练习
 :::
 
 ::: exercise exr:grp-periods-of {level=1}
-在 $8\,264\,013$ 中，写出每一节的数。千节的十位上是什么数字？它表示多少？
+在 $8\,264\,013$ 中，写出每一节的数。千节的十位上是哪个数字？它表示多少？
 :::
 
 ::: exercise exr:grp-order-five {level=2}
@@ -43,15 +43,15 @@ title: 练习
 :::
 
 ::: exercise exr:grp-wan-digits {level=2}
-用数字写出每个数，每三位一组，中间留空格。(a) 8 万 (b) 45 万 (c) 300 万 (d) 2 億
+用数字写出每个数，每三位一组，各组之间留空格。(a) 8 万 (b) 45 万 (c) 300 万 (d) 2 億
 :::
 
 ::: exercise exr:grp-prices {level=2}
-一家越南商店标出三个价格：12.000、150.000 和 2.500.000。把每个价格写成各节之间留空格的数字形式，并用英语读出来。
+一家越南商店标出三个价格：12.000、150.000 和 2.500.000。把每个价格写成各组之间留空格的数字形式，再用英语读出来。
 :::
 
 ::: exercise exr:grp-fives {level=2}
-在 $555\,555$ 中，所有数字都是 5。千位上的 5 是十位上的 5 的多少倍？左边的 5 是右边的 5 的多少倍？
+在 $555\,555$ 中，所有数字都是 5。千位上的 5 表示的值是十位上的 5 的多少倍？左边的 5 表示的值是右边的 5 的多少倍？
 :::
 
 ::: exercise exr:grp-mystery {level=3}

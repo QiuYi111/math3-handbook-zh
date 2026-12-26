@@ -7,7 +7,7 @@ title: 练习
 :::
 
 ::: figure fig:s4-ldiv-practice {fig=s4-ldiv-practice width=1}
-两页完成。(a) 252 的十进制积木块，以及 4 个空托盘。(b) 本用长除法计算 742 ÷ 7。
+共两页。 (a) 252 的十进制积木块，以及 4 个空托盘。(b) 本用长除法计算 742 ÷ 7。
 :::
 
 ::: exercise exr:ldiv-one {level=1}
@@ -19,7 +19,7 @@ title: 练习
 :::
 
 ::: exercise exr:ldiv-rest {level=1}
-用长除法计算，并写出余数：$538 \div 5$ 和 $749 \div 6$。
+用长除法计算，有余数的要写出余数：$538 \div 5$ 和 $749 \div 6$。
 :::
 
 ::: exercise exr:ldiv-zeros {level=1}
@@ -31,7 +31,7 @@ title: 练习
 :::
 
 ::: exercise exr:ldiv-ben {level=2}
-看 @fig:s4-ldiv-practice (b) 中本的书写。用乘法检查他算出的商。找出他的错误，并求出正确的商。
+看 @fig:s4-ldiv-practice（b）中本的计算。用乘法检查他算出的商。找出他的错误，并求出正确的商。
 :::
 
 ::: exercise exr:ldiv-two-digit {level=2}
@@ -59,7 +59,7 @@ title: 练习
 :::
 
 ::: exercise exr:ldiv-digit-zero {level=3}
-方框里可以填哪些数字，使 $5\square4 \div 4$ 的余数为 0？每个数字都试一下。
+方框里可以填哪些数字，使 $5\square4 \div 4$ 的余数为 0？把每个数字都试一下。
 :::
 
 ::: exercise exr:ldiv-why-zero {level=3}

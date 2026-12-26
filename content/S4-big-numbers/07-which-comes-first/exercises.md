@@ -3,7 +3,7 @@ title: 练习
 ---
 
 ::: exercise exr:ord-find {level=1}
-求值。每个步骤写在一个新的 $=$ 号后面。(a) $6 + 2 \times 5$ (b) $20 - 3 \times 4$ (c) $7 \times 3 + 9$ (d) $40 \div 5 + 3$
+求值。每一步写在一个新的 $=$ 号后面。(a) $6 + 2 \times 5$ (b) $20 - 3 \times 4$ (c) $7 \times 3 + 9$ (d) $40 \div 5 + 3$
 :::
 
 ::: exercise exr:ord-brackets-first {level=1}
@@ -15,7 +15,7 @@ title: 练习
 :::
 
 ::: figure fig:s4-ord-practice {fig=s4-ord-practice width=1}
-三幅棋子图。(a) 4 行，每行 5 个，另外还有 3 个。(b) 2 行，每行有 3 个完整的实心棋子和 4 个圆环。(c) 3 行，每行 6 个，有 4 个棋子被划掉。
+三幅棋子图。(a) 每行 5 个，共 4 行，另外还有 3 个。(b) 2 行，每行有 3 个完整的实心棋子和 4 个圆环。(c) 每行 6 个，共 3 行，其中 4 个棋子被划掉。
 :::
 
 ::: exercise exr:ord-left {level=1}
