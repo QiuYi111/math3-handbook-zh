@@ -4,11 +4,12 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 1 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。仅下表中的卷已发布中文稿。
+当前发布 2 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。仅下表中的卷已发布中文稿。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
 | S1 | [100以内的数](https://qiuyi111.github.io/math3-handbook-zh/S1/) | [EPUB](https://qiuyi111.github.io/math3-handbook-zh/S1/S1.epub) · [PDF](https://qiuyi111.github.io/math3-handbook-zh/S1/S1.pdf) | 105 |
+| S2 | [加法和减法](https://qiuyi111.github.io/math3-handbook-zh/S2/) | [EPUB](https://qiuyi111.github.io/math3-handbook-zh/S2/S2.epub) · [PDF](https://qiuyi111.github.io/math3-handbook-zh/S2/S2.pdf) | 122 |
 
 ## 版本与许可
 
