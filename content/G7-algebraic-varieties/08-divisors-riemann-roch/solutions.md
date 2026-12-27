@@ -67,7 +67,7 @@ title: 答案与解法
 
 ::: solution exr:cdiv-line-function
 1. 设$\operatorname{char} k \ne 2$。零点是$1$和$-1$，阶为$1$；极点是$0$，阶为$3$；在$\infty$处的阶为$3 - 2 = 1$。所以$\operatorname{div} f = [1] + [-1] + [\infty] - 3[0]$。如果$\operatorname{char} k = 2$，那么$t^2 - 1 = (t - 1)^2$，且$\operatorname{div} f = 2[1] + [\infty] - 3[0]$。
-2. 函数$tf^2 = (t^2 - 1)^2/t^5$有这个除子。两个具有相同除子的函数相差一个常数因子。所以答案是$g = c(t^2 - 1)^2/t^5$，其中$c \in k$、$c \ne 0$。（注：原译“因式”应为“除子”，此处按数学含义译出。）
+2. 函数 $tf^2 = (t^2 - 1)^2/t^5$ 的除子正是题中给出的除子。两个函数若有相同的除子，就只相差一个常数因子。所以答案是 $g = c(t^2 - 1)^2/t^5$，其中 $c \in k$ 且 $c \ne 0$。
 :::
 
 ::: solution exr:cdiv-line-spaces
