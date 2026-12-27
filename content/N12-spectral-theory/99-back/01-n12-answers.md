@@ -1,0 +1,23 @@
+---
+title: 测试题答案
+---
+
+## 你准备好了吗？
+
+这些是本书开头@sec:n12-are-you-ready的答案。每个答案后面的括号注明前一本教材中讲解该技能的章节。如果哪道题答错了，就读那一节，然后再做一遍这道题。
+
+1. 康托测度 $\nu$ 定义在康托集上，而康托集的勒贝格测度为 0，因此 $\nu$ 相对于 $\lambda$ 是奇异的，$\delta_{1/2}$ 也是如此。该测度的分解为 $\mu = \mu_{ac} + \mu_s$ 与 $\mu_{ac} = \lambda$ 和 $\mu_s = \delta_{1/2} + \nu$ 的和。只有 $\mu_{ac}$ 具有密度，且在 $[0, 1]$ 上密度为 1。奇异部分再次分解：$\delta_{1/2}$ 是一个点质量，$\nu$ 对每个点的测度均为 0。（N6，第 3.6 节和第 9.6 节）
+2. 对每个 $x$，数 $e^{itg(x)}$ 当 $t \to 0$ 时趋于 1，因此被积函数在每一点趋于 0。由于 $|e^{itg(x)} - 1| \le 2$，被积函数至多为 $4|f(x)|^2$，而后者是可积的。控制收敛定理对每个序列 $t_k \to 0$ 都适用，从而给出结论。（N6，第 6.4 节。）
+3. 每一项关于$\varphi$是线性的，且级数收敛，因为$|\Lambda(\varphi)| \le \sum 2^{-n}\lVert \varphi \rVert_\infty = \lVert \varphi \rVert_\infty$。若$\varphi \ge 0$，则每一项都至少为0。该测度为$\mu = \sum_{n \ge 1} 2^{-n}\delta_{1/n}$，而Riesz表示定理说明，它是唯一具有此性质的正则博雷尔测度。$\mu([0, 1]) = \Lambda(1) = 1$。（N6，第12.4节）
+4. 设$a^k \in D$，其中$a^k \to a$，且$Ta^k \to b$属于$\ell^2$。则每个坐标收敛，因此$n a^k_n \to n a_n$和$n a^k_n \to b_n$。所以对每个$n$，有$b_n = n a_n$。由于$b \in \ell^2$，得到$a \in D$和$Ta = b$，因此图像是闭的。取单位向量$e_n$，有$\lVert Te_n \rVert = n$，所以$T$无界。闭图像定理要求算子在某个完整的巴拿赫空间上有定义。这里$D$是$\ell^2$的稠密子空间，但它不是闭的，因此该定理不适用。（N7，第5.5节）
+5. $\sigma(M) = [0, 1]$. 对于 $\lambda \notin [0, 1]$，$M - \lambda$ 的逆是乘以 $1/(x - \lambda)$，且该乘法有界。若 $Mf = \lambda f$，则对几乎每一个 $x$ 有 $(x - \lambda)f(x) = 0$，因此 $f = 0$ 几乎处处成立，且无特征值。对于 $\lambda \in (0, 1)$ 且足够大的 $k$，令 $f_k = \sqrt{k}$ 在 $(\lambda, \lambda + 1/k)$ 上取值，其余地方为 0。则 $\lVert f_k \rVert = 1$ 且 $\lVert (M - \lambda)f_k \rVert^2 = k\int_0^{1/k} s^2 \, ds = 1/(3k^2)$，其趋于 0。因此 $(0, 1)$ 的每个点都在谱中，0 和 1 也在谱中，因为谱是闭集。（N7，第 8.3 节）
+6. $\langle x, (T - z)x \rangle = \langle x, Tx \rangle - z\lVert x \rVert^2$，且$\langle x, Tx \rangle$是实数。因此$\langle x, (T - z)x \rangle$的虚部为$-b\lVert x \rVert^2$，且$|b|\,\lVert x \rVert^2 \le |\langle x, (T - z)x \rangle| \le \lVert x \rVert\,\lVert (T - z)x \rVert$成立。$T$的谱是实的，所以$z - T$有有界逆，由此得到$\lVert (z - T)^{-1} \rVert \le 1/|b|$。（N7，第8.6节）
+7. 由归纳法，$V^{n+1}f(x) = \int_0^x V^n f(s) \, ds = \int_0^x f(y) \int_y^x \frac{(s - y)^{n-1}}{(n - 1)!} \, ds \, dy = \int_0^x \frac{(x - y)^n}{n!} f(y) \, dy$。算子$V^n$的核在单位正方形上至多为$1/(n - 1)!$，所以它的希尔伯特-施密特范数，以及随之而来的$\lVert V^n \rVert$，至多为$1/(n - 1)!$。盖尔范德公式给出谱半径$\lim \lVert V^n \rVert^{1/n} = 0$。谱非空，所以$\sigma(V) = \{0\}$。若$Vf = 0$，则对每个$x$有$\int_0^x f = 0$，从而$f = 0$几乎处处成立。所以0在谱中，但不是特征值。（N7，第8.5节和第10.5节）
+8. 设$u = Kf$。则$u(x) = \int_0^x y f(y) \, dy + x\int_x^1 f(y) \, dy$，所以$u(0) = 0$，$u'(x) = \int_x^1 f(y) \, dy$，$u'(1) = 0$和$u'' = -f$。满足$Ku = \lambda u$的特征函数解$-\lambda u'' = u$，并满足$u(0) = 0$和$u'(1) = 0$。由此得到$u = \sin\omega x$，其中$\cos\omega = 0$。所以特征值为$\lambda_k = 1/((k - \frac{1}{2})^2\pi^2) = 4/((2k - 1)^2\pi^2)$，对$k = 1, 2, \ldots$成立，相应的归一化特征函数为$\sqrt{2}\sin((k - \frac{1}{2})\pi x)$。（N7，第10.6节）
+9. $\langle 1, K1 \rangle = \int_0^1\!\int_0^1 \min(x, y) \, dx \, dy = 2\int_0^1\!\int_0^x y \, dy \, dx = 1/3$，以及 $\lVert 1 \rVert = 1$。所以 $\lambda_1 \ge 1/3 \approx 0.333$。精确值是 $4/\pi^2 \approx 0.405$。（N7，第10.3节）
+10. $\int_0^1\!\int_0^1 \min(x, y)^2 \, dx \, dy = 2\int_0^1\!\int_0^x y^2 \, dy \, dx = 1/6$。这是希尔伯特-施密特范数的平方，该范数为$\sum \lambda_k^2 = \frac{16}{\pi^4}\sum (2k - 1)^{-4} = \frac{16}{\pi^4} \cdot \frac{\pi^4}{96} = \frac{1}{6}$。接着，$\int_0^1 \min(x, x) \, dx = 1/2$。由Mercer定理，这就是迹$\sum \lambda_k = \frac{4}{\pi^2}\sum (2k - 1)^{-2} = \frac{4}{\pi^2} \cdot \frac{\pi^2}{8} = \frac{1}{2}$。（N7，第10.5节和第10.6节）
+11. $\lVert f(T) \rVert$是$|f|$在$\sigma(T)$上的最大值。对于$f(\lambda) = \lambda^2 - 2\lambda$，在$[0, 1]$上的取值填满$[-1, 0]$，且$f(2) = 0$。因此$\lVert T^2 - 2T \rVert = 1$。设$g = 0$在$[0, 1]$和$g(2) = 1$上成立。它在$\sigma(T)$上连续，因为点2是孤立的。由于$g^2 = g = \bar{g}$，算子$g(T)$是自伴的，且满足$g(T)^2 = g(T)$，所以它是投影算子，并与$T$可交换。其谱为$g(\sigma(T)) = \{0, 1\}$，因此既不是0，也不是单位算子。（N7，第11.6节）
+12. $f(M)$是乘以$f(x)$。这一点对多项式成立，而连续函数$f$是多项式的均匀极限$p_k$，且满足$\lVert p_k(M) - f(M) \rVert \le \max |p_k - f|$。因此$\sqrt{M}$是乘以$\sqrt{x}$，而$(M + 1)^{-1}$是乘以$1/(1 + x)$。（N7，第11.7节）
+13. 分部积分得到$2\pi i\xi\hat{f}$关于$f'$的变换，因此$-f''$的变换为$-(2\pi i\xi)^2\hat{f} = 4\pi^2\xi^2\hat{f}$。再次进行分部积分，得到$\langle f, -f'' \rangle = -\int \bar{f}f'' \, dx = \int |f'|^2 \, dx$，因为$f$和$f'$在$\pm\infty$处趋于0。$\xi^2\hat{f}$属于$L^2$当且仅当$(1 + \xi^2)\hat{f}$属于，即当$f$属于Sobolev空间$H^2(\mathbb{R})$。（N8，第5.3、6.3和8.7节）
+14. 变换$x$将方程化为$i\hat{u}_t - 4\pi^2\xi^2\hat{u} = 0$，因此得到$\hat{u}(\xi, t) = e^{-4\pi^2 i\xi^2 t}\hat{f}(\xi)$。由于$|\hat{u}(\xi, t)| = |\hat{f}(\xi)|$，普朗歇尔定理给出$\lVert u(\cdot, t) \rVert_2 = \lVert f \rVert_2$。N8给出了关于$t \ne 0$的色散界$|u(x, t)| \le (4\pi|t|)^{-1/2}\lVert f \rVert_1$。（N8，第12.6节）
+15. $e^{-\pi x^2}$的变换是$e^{-\pi\xi^2}$。接着，$h_0' = -2\pi x h_0$和$h_0'' = (4\pi^2x^2 - 2\pi)h_0$，所以$-h_0'' + 4\pi^2x^2h_0 = 2\pi h_0$。这是第一个埃尔米特函数，而$2\pi$是N8振子的最小特征值。（N8，第5.4节和第11.3节）
