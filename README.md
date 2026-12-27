@@ -1,10 +1,10 @@
 # 数学手册 3.0 · 简体中文版
 
-[在线阅读](https://qiuyi111.github.io/math3-handbook-zh/) · [英文原著](https://github.com/tamnd/math3-handbook/tree/71da642a2c97b36b0f2e2cb32bba8946bb9c0d1e)
+[在线阅读](https://qiuyi111.github.io/math3-handbook-zh/) · [补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/) · [英文原著](https://github.com/tamnd/math3-handbook/tree/71da642a2c97b36b0f2e2cb32bba8946bb9c0d1e)
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 6 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。仅下表中的卷已发布中文稿。
+当前发布 6 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
