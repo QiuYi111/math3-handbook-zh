@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 83 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
+当前发布 84 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -68,6 +68,7 @@
 | N13 | [调和分析](https://qiuyi111.github.io/math3-handbook-zh/N13/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N13/N13.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N13/N13.pdf) | 174 |
 | N16 | [遍历论](https://qiuyi111.github.io/math3-handbook-zh/N16/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N16/N16.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N16/N16.pdf) | 177 |
 | N20 | [几何测度论](https://qiuyi111.github.io/math3-handbook-zh/N20/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N20/N20.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N20/N20.pdf) | 172 |
+| N23 | [特殊函数、渐近与逼近](https://qiuyi111.github.io/math3-handbook-zh/N23/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N23/N23.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N23/N23.pdf) | 4 |
 | G1 | [拓扑学](https://qiuyi111.github.io/math3-handbook-zh/G1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G1/G1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G1/G1.pdf) | 131 |
 | G2 | [经典几何](https://qiuyi111.github.io/math3-handbook-zh/G2/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G2/G2.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G2/G2.pdf) | 150 |
 | G3 | [曲线与曲面](https://qiuyi111.github.io/math3-handbook-zh/G3/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G3/G3.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G3/G3.pdf) | 145 |
