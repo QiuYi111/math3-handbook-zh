@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 100 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
+当前发布 101 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -95,6 +95,7 @@
 | P4 | [随机过程](https://qiuyi111.github.io/math3-handbook-zh/P4/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P4/P4.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P4/P4.pdf) | 174 |
 | P5 | [信息论](https://qiuyi111.github.io/math3-handbook-zh/P5/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P5/P5.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P5/P5.pdf) | 60 |
 | P6 | [随机微积分](https://qiuyi111.github.io/math3-handbook-zh/P6/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P6/P6.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P6/P6.pdf) | 41 |
+| P7 | [数理统计](https://qiuyi111.github.io/math3-handbook-zh/P7/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P7/P7.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/P7/P7.pdf) | 34 |
 | T1 | [初等数论（节选）](https://qiuyi111.github.io/math3-handbook-zh/T1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T1/T1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T1/T1.pdf) | 145 |
 | T2 | [代数数论](https://qiuyi111.github.io/math3-handbook-zh/T2/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T2/T2.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T2/T2.pdf) | 156 |
 | T3 | [解析数论](https://qiuyi111.github.io/math3-handbook-zh/T3/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T3/T3.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T3/T3.pdf) | 182 |
