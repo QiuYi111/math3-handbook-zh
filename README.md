@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 66 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
+当前发布 67 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -51,6 +51,7 @@
 | N3 | [实分析](https://qiuyi111.github.io/math3-handbook-zh/N3/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N3/N3.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N3/N3.pdf) | 171 |
 | N4 | [常微分方程](https://qiuyi111.github.io/math3-handbook-zh/N4/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N4/N4.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N4/N4.pdf) | 148 |
 | N5 | [复分析](https://qiuyi111.github.io/math3-handbook-zh/N5/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N5/N5.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N5/N5.pdf) | 170 |
+| N8 | [傅里叶分析](https://qiuyi111.github.io/math3-handbook-zh/N8/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N8/N8.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N8/N8.pdf) | 155 |
 | G1 | [拓扑学](https://qiuyi111.github.io/math3-handbook-zh/G1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G1/G1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G1/G1.pdf) | 131 |
 | G2 | [经典几何](https://qiuyi111.github.io/math3-handbook-zh/G2/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G2/G2.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G2/G2.pdf) | 150 |
 | G3 | [曲线与曲面](https://qiuyi111.github.io/math3-handbook-zh/G3/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G3/G3.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G3/G3.pdf) | 145 |
