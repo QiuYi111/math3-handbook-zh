@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 38 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
+当前发布 39 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -42,6 +42,7 @@
 | G6 | [黎曼曲面](https://qiuyi111.github.io/math3-handbook-zh/G6/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G6/G6.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G6/G6.pdf) | 134 |
 | G7 | [代数簇](https://qiuyi111.github.io/math3-handbook-zh/G7/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G7/G7.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G7/G7.pdf) | 164 |
 | G8 | [黎曼几何](https://qiuyi111.github.io/math3-handbook-zh/G8/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G8/G8.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G8/G8.pdf) | 177 |
+| G9 | [微分拓扑](https://qiuyi111.github.io/math3-handbook-zh/G9/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G9/G9.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/G9/G9.pdf) | 157 |
 | T1 | [初等数论（节选）](https://qiuyi111.github.io/math3-handbook-zh/T1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T1/T1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T1/T1.pdf) | 145 |
 | T4 | [椭圆曲线（节选）](https://qiuyi111.github.io/math3-handbook-zh/T4/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T4/T4.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T4/T4.pdf) | 140 |
 | T8 | [丢番图逼近（节选）](https://qiuyi111.github.io/math3-handbook-zh/T8/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T8/T8.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/T8/T8.pdf) | 124 |
