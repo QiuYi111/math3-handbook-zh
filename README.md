@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 35 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
+当前发布 36 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -30,6 +30,7 @@
 | S20 | [数列与级数](https://qiuyi111.github.io/math3-handbook-zh/S20/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S20/S20.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S20/S20.pdf) | 115 |
 | S21 | [计数与概率](https://qiuyi111.github.io/math3-handbook-zh/S21/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S21/S21.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S21/S21.pdf) | 119 |
 | S22 | [统计](https://qiuyi111.github.io/math3-handbook-zh/S22/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S22/S22.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S22/S22.pdf) | 118 |
+| S23 | [向量与复数](https://qiuyi111.github.io/math3-handbook-zh/S23/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S23/S23.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/S23/S23.pdf) | 105 |
 | A1 | [线性代数](https://qiuyi111.github.io/math3-handbook-zh/A1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/A1/A1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/A1/A1.pdf) | 171 |
 | F1 | [数学证明](https://qiuyi111.github.io/math3-handbook-zh/F1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/F1/F1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/F1/F1.pdf) | 146 |
 | D2 | [组合数学](https://qiuyi111.github.io/math3-handbook-zh/D2/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D2/D2.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D2/D2.pdf) | 139 |
