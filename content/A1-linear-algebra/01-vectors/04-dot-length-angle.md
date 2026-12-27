@@ -71,7 +71,7 @@ $\mathbb{R}^n$中的两个向量$\mathbf{u}$和$\mathbf{v}$**正交**，是指$\
 
 现在取两个不正交的向量 $\mathbf{u} = (4, 2)$ 和 $\mathbf{v} = (1, 3)$，如图 @fig:dot-shadow 所示。让光线垂直照向 $\mathbf{u}$ 所在的直线。向量 $\mathbf{v}$ 的影子是该直线上的一个向量 $\mathbf{p} = t\mathbf{u}$，而光线截下的部分 $\mathbf{v} - \mathbf{p}$ 必须与 $\mathbf{u}$ 正交。这个条件确定了 $t$：
 $$ \mathbf{u} \cdot (\mathbf{v} - t\mathbf{u}) = 0 \quad\Longleftrightarrow\quad t = \frac{\mathbf{u} \cdot \mathbf{v}}{\mathbf{u} \cdot \mathbf{u}} . $$
-这里 $\mathbf{u} \cdot \mathbf{v} = 4 + 6 = 10$ 且 $\mathbf{u} \cdot \mathbf{u} = 20$，所以 $t = \tfrac12$ 且 $\mathbf{p} = (2, 1)$。截下的部分是 $\mathbf{v} - \mathbf{p} = (-1, 2)$，且 $\mathbf{u} \cdot (-1, 2) = -4 + 4 = 0$。向量 $\mathbf{p}$ 是 $\mathbf{v}$ 在 $\mathbf{u}$ 所在直线上的[投影]。应保留原文的 [projection]{.idx} 标记。
+这里 $\mathbf{u} \cdot \mathbf{v} = 4 + 6 = 10$，而 $\mathbf{u} \cdot \mathbf{u} = 20$，所以 $t = \tfrac12$，$\mathbf{p} = (2, 1)$。减去投影后剩下的部分是 $\mathbf{v} - \mathbf{p} = (-1, 2)$，而且 $\mathbf{u} \cdot (-1, 2) = -4 + 4 = 0$。向量 $\mathbf{p}$ 称为 $\mathbf{v}$ 在 $\mathbf{u}$ 所在直线上的投影。
 
 ::: figure fig:dot-shadow {fig=a1-dot-projection width=0.7}
 点积即影子。向量 $\mathbf{v} = (1, 3)$ 在 $\mathbf{u} = (4, 2)$ 所在直线上的投影 $\mathbf{p} = (2, 1)$ 长度为 $\sqrt5$，且 $\mathbf{u} \cdot \mathbf{v} = 10 = \lVert \mathbf{u} \rVert \cdot \sqrt5$：即 $\mathbf{u}$ 的长度乘以影子的长度。
