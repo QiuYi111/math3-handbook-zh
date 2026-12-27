@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 59 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
+当前发布 60 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -66,6 +66,7 @@
 | C1 | [数值分析](https://qiuyi111.github.io/math3-handbook-zh/C1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C1/C1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C1/C1.pdf) | 145 |
 | C3 | [数值线性代数](https://qiuyi111.github.io/math3-handbook-zh/C3/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C3/C3.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C3/C3.pdf) | 159 |
 | C4 | [最优化](https://qiuyi111.github.io/math3-handbook-zh/C4/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C4/C4.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C4/C4.pdf) | 152 |
+| C6 | [信号处理](https://qiuyi111.github.io/math3-handbook-zh/C6/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C6/C6.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C6/C6.pdf) | 143 |
 | C9 | [密码学（节选）](https://qiuyi111.github.io/math3-handbook-zh/C9/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C9/C9.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/C9/C9.pdf) | 29 |
 
 ## 版本与许可
