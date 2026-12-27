@@ -4,7 +4,7 @@
 
 这套书从数数讲到大学数学和研究专题。每卷都可单独阅读。iPhone 上可用 Safari 下载 EPUB，再用“分享”菜单里的“图书”打开。
 
-当前发布 71 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
+当前发布 72 / 102 卷。分母按原仓库已有正文目录统计，部分英文卷仍在写作中。另有 [四册补译选读](https://qiuyi111.github.io/math3-handbook-zh/excerpts/)，收录 16 篇全文和 35 篇节选，详见[复核清单](supplement/README.md)。
 
 | 卷 | 在线阅读 | 下载 | 译文文件 |
 |---|---|---|---|
@@ -47,6 +47,7 @@
 | D2 | [组合数学](https://qiuyi111.github.io/math3-handbook-zh/D2/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D2/D2.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D2/D2.pdf) | 139 |
 | D3 | [图论](https://qiuyi111.github.io/math3-handbook-zh/D3/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D3/D3.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D3/D3.pdf) | 144 |
 | D4 | [概率方法](https://qiuyi111.github.io/math3-handbook-zh/D4/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D4/D4.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D4/D4.pdf) | 148 |
+| D5 | [编码理论](https://qiuyi111.github.io/math3-handbook-zh/D5/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D5/D5.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/D5/D5.pdf) | 161 |
 | N1 | [微积分](https://qiuyi111.github.io/math3-handbook-zh/N1/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N1/N1.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N1/N1.pdf) | 204 |
 | N2 | [多元微积分](https://qiuyi111.github.io/math3-handbook-zh/N2/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N2/N2.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N2/N2.pdf) | 184 |
 | N3 | [实分析](https://qiuyi111.github.io/math3-handbook-zh/N3/) | [EPUB](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N3/N3.epub) · [PDF](https://raw.githubusercontent.com/QiuYi111/math3-handbook-zh/downloads/N3/N3.pdf) | 171 |
